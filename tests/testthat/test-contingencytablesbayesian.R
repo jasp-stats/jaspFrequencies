@@ -20,16 +20,8 @@ test_that("Main table results match", {
   options$columns.types <- "nominal"
   options$counts.types <- "scale"
   results <- jaspTools::runAnalysis("ContingencyTablesBayesian", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabMain"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list( 320, 495, "control", "f", 815, 334, 202, "experimental",
-         "f", 536,  654, 697, "Total", "f", 1351,
-          253, 182, "control", "m", 435, 494, 270, "experimental",
-         "m", 764,  747, 452, "Total", "m", 1199,
-          573, 677, "control", "Total", 1250, 828, 472,
-         "experimental", "Total", 1300,  1401, 1149,
-         "Total", "Total", 2550)
-  )
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabMain"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-contingency-tables")
 })
 
 test_that("Multiple row and column variables give multiple main tables", {
@@ -131,10 +123,8 @@ test_that("Log Odds Ratio table results match", {
   options$oddsRatio <- TRUE
   options$oddsRatioCiLevel <- 0.90
   results <- jaspTools::runAnalysis("ContingencyTablesBayesian", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_contTabBasLogOdds"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(-0.322626350332064, -0.98462219921522, 0.339369498551093)
-  )
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_contTabBasLogOdds"]]
+  jaspTools::expect_snapshot_table(table, "log-odds-ratio")
 })
 
 test_that("Cramer's V table results match", {
@@ -147,10 +137,8 @@ test_that("Cramer's V table results match", {
   options$cramersV <- TRUE
   options$cramersVCiLevel <- 0.90
   results <- jaspTools::runAnalysis("ContingencyTablesBayesian", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_contTabBasCramersV"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.0698837782777569, 1.02065076979155e-16, 0.216657039422164)
-  )
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_contTabBasCramersV"]]
+  jaspTools::expect_snapshot_table(table, "cramer-s-v")
 })
 
 test_that("Log Odds Ratio Plot matches", {
@@ -211,9 +199,7 @@ test_that("Total layer excludes rows without a layer value", {
   options$layers  <- list(list(name = "Layer 1", variables = "layer"))
 
   results <- jaspTools::runAnalysis("ContingencyTablesBayesian", df, options)
-  table <- results[["results"]][["container_a_b"]][["collection"]][["container_a_b_contTabBasBF"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("m", "BF<unicode><unicode> Independent multinomial", "N", 1.25, 4,
-                                      "n", "BF<unicode><unicode> Independent multinomial", "N", 1.25, 4,
-                                      "Total", "BF<unicode><unicode> Independent multinomial", "N", 1.575, 8))
+  snapshotTableNode <- results[["results"]][["container_a_b"]][["collection"]][["container_a_b_contTabBasBF"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "total-layer-excludes-rows-without-a-layer-value")
 })

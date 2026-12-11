@@ -1,0 +1,188 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Fruit Consumption": "Low",
+      "Low[col.proportions]": 0.6388888888888888,
+      "Low[counts]": 69,
+      "Low[expected]": 51.902027027027025,
+      "Moderate[col.proportions]": 0.4650112866817156,
+      "Moderate[counts]": 206,
+      "Moderate[expected]": 212.89442567567568,
+      "Vigorous[col.proportions]": 0.46445497630331756,
+      "Vigorous[counts]": 294,
+      "Vigorous[expected]": 304.2035472972973,
+      "total[col.proportions]": 0.48057432432432434,
+      "total[counts]": 569,
+      "total[expected]": 569,
+      "type[col.proportions]": " % within column",
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Fruit Consumption": "Medium",
+      "Low[col.proportions]": 0.23148148148148148,
+      "Low[counts]": 25,
+      "Low[expected]": 29.280405405405407,
+      "Moderate[col.proportions]": 0.28442437923250563,
+      "Moderate[counts]": 126,
+      "Moderate[expected]": 120.10388513513513,
+      "Vigorous[col.proportions]": 0.2685624012638231,
+      "Vigorous[counts]": 170,
+      "Vigorous[expected]": 171.61570945945945,
+      "total[col.proportions]": 0.27111486486486486,
+      "total[counts]": 321,
+      "total[expected]": 321,
+      "type[col.proportions]": " % within column",
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Fruit Consumption": "High",
+      "Low[col.proportions]": 0.12962962962962962,
+      "Low[counts]": 14,
+      "Low[expected]": 26.81756756756757,
+      "Moderate[col.proportions]": 0.2505643340857788,
+      "Moderate[counts]": 111,
+      "Moderate[expected]": 110.0016891891892,
+      "Vigorous[col.proportions]": 0.2669826224328594,
+      "Vigorous[counts]": 169,
+      "Vigorous[expected]": 157.18074324324326,
+      "total[col.proportions]": 0.2483108108108108,
+      "total[counts]": 294,
+      "total[expected]": 294,
+      "type[col.proportions]": " % within column",
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Fruit Consumption": "Total",
+      "Low[col.proportions]": 1,
+      "Low[counts]": 108,
+      "Low[expected]": 108,
+      "Moderate[col.proportions]": 1,
+      "Moderate[counts]": 443,
+      "Moderate[expected]": 443,
+      "Vigorous[col.proportions]": 1,
+      "Vigorous[counts]": 633,
+      "Vigorous[expected]": 633,
+      "total[col.proportions]": 1,
+      "total[counts]": 1184,
+      "total[expected]": 1184,
+      "type[col.proportions]": " % within column",
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Fruit Consumption_Physical Activity_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Fruit Consumption",
+        "title": "Fruit Consumption",
+        "type": "string"
+      },
+      {
+        "name": "type[counts]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[expected]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[col.proportions]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Low[counts]",
+        "overTitle": "Physical Activity",
+        "title": "Low",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Low[expected]",
+        "overTitle": "Physical Activity",
+        "title": "Low",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "Low[col.proportions]",
+        "overTitle": "Physical Activity",
+        "title": "Low",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Moderate[counts]",
+        "overTitle": "Physical Activity",
+        "title": "Moderate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Moderate[expected]",
+        "overTitle": "Physical Activity",
+        "title": "Moderate",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "Moderate[col.proportions]",
+        "overTitle": "Physical Activity",
+        "title": "Moderate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Vigorous[counts]",
+        "overTitle": "Physical Activity",
+        "title": "Vigorous",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Vigorous[expected]",
+        "overTitle": "Physical Activity",
+        "title": "Vigorous",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "Vigorous[col.proportions]",
+        "overTitle": "Physical Activity",
+        "title": "Vigorous",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "total[expected]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "total[col.proportions]",
+        "title": "Total",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

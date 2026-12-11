@@ -22,12 +22,9 @@ test_that("Main table results match", {
   options$y2 <- "y2"
 
   results  <- jaspTools::runAnalysis("ABTestBayesian", "ab_data.csv", options)
-  table    <- results[["results"]][["abTestBayesianTable"]][["data"]]
-  refTable <- list("Log odds ratio = 0", 1                , 0.517752872701024, 0.5,
-                   "Log odds ratio &gt; 0", 1.23201979244712 , 0.318940893382007, 0.25,
-                   "Log odds ratio &lt; 0", 0.630826954431096, 0.163306233916969, 0.25)
+  table    <- results[["results"]][["abTestBayesianTable"]]
 
-  jaspTools::expect_equal_tables(table, refTable)
+  jaspTools::expect_snapshot_table(table, "ab-test-bayesian")
 })
 
 
@@ -40,12 +37,10 @@ test_that("Descriptives table results match", {
   options$descriptivesTable <- TRUE
 
   results  <- jaspTools::runAnalysis("ABTestBayesian", "ab_data.csv", options)
-  table    <- results[["results"]][["abTestBayesianDescriptivesTable"]][["data"]]
+  table    <- results[["results"]][["abTestBayesianDescriptivesTable"]]
 
-  refTable <- list("Group 1", 2, 4, 0.500,
-                   "Group 2", 3, 4, 0.750)
 
-  jaspTools::expect_equal_tables(table, refTable)
+  jaspTools::expect_snapshot_table(table, "descriptives")
 })
 
 
@@ -63,14 +58,10 @@ test_that("Main table results, log odds neq 0", {
   options$priorModelProbabilityTwoSided  <- 0.168
 
   results  <- jaspTools::runAnalysis("ABTestBayesian", "ab_data.csv", options)
-  table    <- results[["results"]][["abTestBayesianTable"]][["data"]]
+  table    <- results[["results"]][["abTestBayesianTable"]]
 
-  refTable <- list("Log odds ratio = 0"        , 1                , 0.51649969761886 , 0.495495495495495,
-                   "Log odds ratio &gt; 0"     , 1.23201979244712 , 0.215969209785004, 0.168168168168168,
-                   "Log odds ratio <unicode> 0", 0.895333193589823, 0.15694910382065 , 0.168168168168168,
-                   "Log odds ratio &lt; 0"     , 0.630826954431096, 0.110581988775487, 0.168168168168168)
 
-  jaspTools::expect_equal_tables(table, refTable)
+  jaspTools::expect_snapshot_table(table, "main-table-results-log-odds-neq-0")
 })
 
 
@@ -88,12 +79,10 @@ test_that("Main table results, only 2 hypotheses", {
   options$priorModelProbabilityTwoSided  <- 0
 
   results  <- jaspTools::runAnalysis("ABTestBayesian", "ab_data.csv", options)
-  table    <- results[["results"]][["abTestBayesianTable"]][["data"]]
+  table    <- results[["results"]][["abTestBayesianTable"]]
 
-  refTable <- list("Log odds ratio &gt; 0", 1                , 0.55197529906147, 0.5,
-                   "Log odds ratio = 0"   , 0.811675271883202, 0.44802470093853, 0.5)
 
-  jaspTools::expect_equal_tables(table, refTable)
+  jaspTools::expect_snapshot_table(table, "main-table-results-only-2-hypotheses")
 })
 
 

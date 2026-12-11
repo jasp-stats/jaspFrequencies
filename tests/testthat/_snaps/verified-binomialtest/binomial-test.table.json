@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "counts": 3,
+      "level": "0",
+      "p": 0.7184324264526372,
+      "proportion": 0.3,
+      "total": 10,
+      "variable": "Guesses"
+    },
+    {
+      ".isNewGroup": false,
+      "counts": 7,
+      "level": "1",
+      "p": 0.003505706787109375,
+      "proportion": 0.7,
+      "total": 10,
+      "variable": "Guesses"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Proportions tested against value: 0.25."
+    }
+  ],
+  "name": "binomialTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "counts",
+        "title": "Counts",
+        "type": "integer"
+      },
+      {
+        "name": "total",
+        "title": "Total",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Binomial Test"
+}

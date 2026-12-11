@@ -1,0 +1,44 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "MPR[kTauB]": 1,
+      "p[kTauB]": 0.4200246327113939,
+      "statistic[kTauB]": -0.806378512498144,
+      "value[kTauB]": -0.08104408984731078
+    }
+  ],
+  "footnotes": [],
+  "name": "container_facExperim_contBinom_crossTabKendallTau",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[kTauB]",
+        "title": "Kendall's Tau-b ",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "statistic[kTauB]",
+        "title": "Z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[kTauB]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[kTauB]",
+        "title": "VS-MPR*",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Kendall's Tau"
+}

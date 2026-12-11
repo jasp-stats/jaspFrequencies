@@ -1,0 +1,39 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "low[CramerV]": 1.0206507697915471e-16,
+      "up[CramerV]": 0.21665703942216422,
+      "value[CramerV]": 0.06988377827775694
+    }
+  ],
+  "footnotes": [],
+  "name": "container_facExperim_contBinom_contTabBasCramersV",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[CramerV]",
+        "title": "Cramer's V",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[CramerV]",
+        "overTitle": "90% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[CramerV]",
+        "overTitle": "90% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cramer's V"
+}

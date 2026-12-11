@@ -18,9 +18,9 @@ test_that("BinomialTestBayesian (analysis 1) results match", {
           priorPosteriorPlot = TRUE,
           testValue = 1))
 
-  table <- results[["results"]][["binomTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("TRUE", 13, "Outcome", 12, "Hungry", 1, 12))
+  snapshotTableNode <- results[["results"]][["binomTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-binom")
 
   plotName <- results[["results"]][["inferentialPlots"]][["collection"]][["inferentialPlots_Outcome - Hungry"]][["collection"]][["inferentialPlots_Outcome - Hungry_OutcomeHungrypriorposterior"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -48,9 +48,9 @@ test_that("BinomialTestBayesian (analysis 2) results match", {
           priorPosteriorPlot = TRUE,
           testValue = 1))
 
-  table <- results[["results"]][["binomTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("TRUE", 7, "Outcome", 12, "Hungry", 1, 12))
+  snapshotTableNode <- results[["results"]][["binomTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-binom")
 
   plotName <- results[["results"]][["inferentialPlots"]][["collection"]][["inferentialPlots_Outcome - Hungry"]][["collection"]][["inferentialPlots_Outcome - Hungry_OutcomeHungrypriorposterior"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]

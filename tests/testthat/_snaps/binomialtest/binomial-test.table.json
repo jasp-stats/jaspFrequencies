@@ -1,0 +1,111 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "counts": 58,
+      "level": "0",
+      "lowerCI": 0.4928414606601755,
+      "p": 0.6967398701565544,
+      "proportion": 0.58,
+      "total": 100,
+      "upperCI": 1,
+      "variable": "contBinom",
+      "vovkSellke": 1
+    },
+    {
+      ".isNewGroup": false,
+      "counts": 42,
+      "level": "1",
+      "lowerCI": 0.3364797450775577,
+      "p": 0.9999039179247381,
+      "proportion": 0.42,
+      "total": 100,
+      "upperCI": 1,
+      "variable": "contBinom",
+      "vovkSellke": 1
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "For all tests, the alternative hypothesis specifies that the proportion is greater than 0.6."
+    },
+    {
+      "cols": [
+        "vovkSellke"
+      ],
+      "myOrder": 26,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "binomialTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "counts",
+        "title": "Counts",
+        "type": "integer"
+      },
+      {
+        "name": "total",
+        "title": "Total",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "vovkSellke",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI for Proportion",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI for Proportion",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Binomial Test"
+}

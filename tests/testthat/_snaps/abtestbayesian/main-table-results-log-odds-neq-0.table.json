@@ -1,0 +1,69 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 1,
+      "Models": "Log odds ratio = 0",
+      "P(M)": 0.4954954954954955,
+      "P(M|data)": 0.5164996976188597
+    },
+    {
+      "BF": 1.232019792447117,
+      "Models": "Log odds ratio &gt; 0",
+      "P(M)": 0.16816816816816818,
+      "P(M|data)": 0.21596920978500386
+    },
+    {
+      "BF": 0.895333193589823,
+      "Models": "Log odds ratio ≠ 0",
+      "P(M)": 0.16816816816816818,
+      "P(M|data)": 0.15694910382064978
+    },
+    {
+      "BF": 0.6308269544310964,
+      "Models": "Log odds ratio &lt; 0",
+      "P(M)": 0.16816816816816818,
+      "P(M|data)": 0.11058198877548667
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "A positive log odds ratio means that the success rate in Group 2 is higher than in Group 1."
+    }
+  ],
+  "name": "abTestBayesianTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M)",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "P(M|data)",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian A/B Test"
+}

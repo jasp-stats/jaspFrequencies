@@ -15,11 +15,9 @@ test_that("BinomialTest results match", {
           ci = TRUE,
           descriptivesPlot = TRUE))
 
-  table <- results[["results"]][["binomialTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("TRUE", 7, "Theirs", 0.153909204784541, 0.263175964355469, 0.35,
-     20, 0.592188534532828, "Product", "FALSE", 13, "Yours", 0.407811465467172,
-     0.263175964355469, 0.65, 20, 0.846090795215459, "Product"))
+  snapshotTableNode <- results[["results"]][["binomialTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "binomial")
 
   plotName <- results[["results"]][["containerPlots"]][["collection"]][["containerPlots_Product"]][["collection"]][["containerPlots_Product_Theirs"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]

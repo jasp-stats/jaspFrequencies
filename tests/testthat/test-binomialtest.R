@@ -8,11 +8,8 @@ test_that("Main table results match", {
   options$ci <- TRUE
   options$vovkSellke <- TRUE
   results <- jaspTools::runAnalysis("BinomialTest", "test.csv", options)
-  table <- results[["results"]][["binomialTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-      list("TRUE", 1, 58, 0, 0.492841460660175, 0.696739870156555, 0.58, 100, 1, "contBinom",
-           "FALSE", 1, 42, 1, 0.336479745077558, 0.999903917924738, 0.42, 100, 1, "contBinom")
-  )
+  table <- results[["results"]][["binomialTable"]]
+  jaspTools::expect_snapshot_table(table, "binomial-test")
 })
 
 test_that("Descriptives plots match", {

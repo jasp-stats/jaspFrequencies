@@ -1,0 +1,114 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "R Core Team (2015). R: A language and environment for\n  statistical computing. R Foundation for Statistical Computing, Vienna, Austria.\n  URL https://www.R-project.org/."
+  ],
+  "data": [
+    {
+      "dev": " ",
+      "df": " ",
+      "name": "NULL",
+      "p": " ",
+      "resDev": 200.1630687561606,
+      "resDf": 7
+    },
+    {
+      "dev": 65.26790014937302,
+      "df": 1,
+      "name": "Animal",
+      "p": 6.537763966185197e-16,
+      "resDev": 134.8951686067876,
+      "resDf": 6
+    },
+    {
+      "dev": 61.14528493659603,
+      "df": 1,
+      "name": "Training",
+      "p": 5.301458301993735e-15,
+      "resDev": 73.74988367019156,
+      "resDf": 5
+    },
+    {
+      "dev": 1.482839270789924,
+      "df": 1,
+      "name": "Dance",
+      "p": 0.22333081989910936,
+      "resDev": 72.26704439940164,
+      "resDf": 4
+    },
+    {
+      "dev": 21.681552056886176,
+      "df": 1,
+      "name": "Animal ✻ Training",
+      "p": 3.21871844136876e-06,
+      "resDev": 50.585492342515465,
+      "resDf": 3
+    },
+    {
+      "dev": 21.669985318252238,
+      "df": 1,
+      "name": "Animal ✻ Dance",
+      "p": 3.2381855312066903e-06,
+      "resDev": 28.915507024263228,
+      "resDf": 2
+    },
+    {
+      "dev": 8.610598217346055,
+      "df": 1,
+      "name": "Training ✻ Dance",
+      "p": 0.0033421251376080383,
+      "resDev": 20.304908806917172,
+      "resDf": 1
+    },
+    {
+      "dev": 20.30490880691719,
+      "df": 1,
+      "name": "Animal ✻ Training ✻ Dance",
+      "p": 6.603095888777074e-06,
+      "resDev": 0,
+      "resDf": 0
+    }
+  ],
+  "footnotes": [],
+  "name": "AnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dev",
+        "title": "Deviance",
+        "type": "number"
+      },
+      {
+        "name": "resDf",
+        "title": "Residual df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "resDev",
+        "title": "Residual Deviance",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA"
+}

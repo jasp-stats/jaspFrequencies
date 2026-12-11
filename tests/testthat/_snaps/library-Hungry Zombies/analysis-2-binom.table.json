@@ -1,0 +1,69 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Haldane, J. B. S. (1932). A note on inverse probability. Mathematical Proceedings of the Cambridge Philosophical Society, 28, 55-61.",
+    "Jeffreys, H. (1961). Theory of Probability. Oxford, Oxford University Press.",
+    "O'Hagan, A., & Forster, J. (2004). Kendall's advanced theory of statistics vol. 2B: Bayesian inference (2nd ed.). London: Arnold."
+  ],
+  "data": [
+    {
+      ".isNewGroup": true,
+      "BF01": 6.999999999999997,
+      "case": "Outcome",
+      "counts": 12,
+      "level": "Hungry",
+      "proportion": 1,
+      "total": 12
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "For all tests, the alternative hypothesis specifies that the proportion is less than 1. The shape of the prior distribution under the alternative hypothesis is specified by Beta(2, 1)."
+    }
+  ],
+  "name": "binomTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "counts",
+        "title": "Counts",
+        "type": "integer"
+      },
+      {
+        "name": "total",
+        "title": "Total",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF01",
+        "title": "BF₀₋",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Binomial Test"
+}
