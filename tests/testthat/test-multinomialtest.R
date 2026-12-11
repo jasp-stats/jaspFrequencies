@@ -69,7 +69,7 @@ test_that("Analysis handles errors - wrong levels", {
   options$factor.types <- "nominal"
   options$count  <- "debSame"
   options$count.types <- "scale"
-  options$testValluesCustom <- list(
+  options$testValuesCustom <- list(
     list(
       levels = list("control", "experimental"),
       name = "H1",

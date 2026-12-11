@@ -69,7 +69,6 @@ test_that("Submodel summary statistics table matches", {
   )
   options$regressionCoefficientsSubmodel <- TRUE
   options$regressionCoefficientsSubmodelCi <- TRUE
-  options$regressionCoefficientsSubmodelEstimates <- TRUE
   options$regressionCoefficientsSubmodelNo <- 2
   results <- jaspTools::runAnalysis("RegressionLogLinearBayesian", "test.csv", options)
   snapshotTableNode <- results[["results"]][["Container"]][["collection"]][["Container_SubSummaryTable"]]
