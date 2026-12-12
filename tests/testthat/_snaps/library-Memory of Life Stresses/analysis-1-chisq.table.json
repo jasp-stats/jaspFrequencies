@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "case": "H₀ (a)",
+      "chisquare": 45.36734693877551,
+      "df": 17,
+      "p": 0.00021465184864373962
+    },
+    {
+      "case": "H₀ (b)",
+      "chisquare": 84.67259570494865,
+      "df": 17,
+      "p": 5.6092457303628367e-11
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Chi-squared approximation may be incorrect"
+    }
+  ],
+  "name": "chisqTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chisquare",
+        "title": "χ²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Multinomial Test"
+}

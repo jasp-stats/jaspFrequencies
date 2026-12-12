@@ -1,0 +1,70 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "layer": "m",
+      "type[BF]": "BF₁₀ Independent multinomial",
+      "type[N]": "N",
+      "value[BF]": 1.2500000000000004,
+      "value[N]": 4
+    },
+    {
+      "layer": "n",
+      "type[BF]": "BF₁₀ Independent multinomial",
+      "type[N]": "N",
+      "value[BF]": 1.2500000000000004,
+      "value[N]": 4
+    },
+    {
+      "layer": "Total",
+      "type[BF]": "BF₁₀ Independent multinomial",
+      "type[N]": "N",
+      "value[BF]": 1.574999999999997,
+      "value[N]": 8
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "For all tests, the alternative hypothesis specifies that group <em>x<\/em> is not equal to <em>y<\/em>."
+    }
+  ],
+  "name": "container_a_b_contTabBasBF",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "layer",
+        "title": "layer",
+        "type": "string"
+      },
+      {
+        "name": "type[BF]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[BF]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "type[N]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "value[N]",
+        "title": "Value",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Contingency Tables Tests"
+}

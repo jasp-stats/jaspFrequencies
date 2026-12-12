@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Sigma[gammaCoef]": 0.19793846139524507,
+      "low[gammaCoef]": -0.5510843925209472,
+      "up[gammaCoef]": 0.224820118458957,
+      "value[gammaCoef]": -0.1631321370309951
+    }
+  ],
+  "footnotes": [],
+  "name": "container_facExperim_contBinom_crossTabGamma",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[gammaCoef]",
+        "title": "Gamma",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "Sigma[gammaCoef]",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[gammaCoef]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[gammaCoef]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Ordinal Gamma"
+}

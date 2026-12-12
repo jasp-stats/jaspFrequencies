@@ -1,0 +1,91 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "counts": 7,
+      "level": "Theirs",
+      "lowerCI": 0.15390920478454115,
+      "p": 0.26317596435546875,
+      "proportion": 0.35,
+      "total": 20,
+      "upperCI": 0.5921885345328282,
+      "variable": "Product"
+    },
+    {
+      ".isNewGroup": false,
+      "counts": 13,
+      "level": "Yours",
+      "lowerCI": 0.4078114654671719,
+      "p": 0.26317596435546875,
+      "proportion": 0.65,
+      "total": 20,
+      "upperCI": 0.8460907952154588,
+      "variable": "Product"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Proportions tested against value: 0.5."
+    }
+  ],
+  "name": "binomialTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "counts",
+        "title": "Counts",
+        "type": "integer"
+      },
+      {
+        "name": "total",
+        "title": "Total",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI for Proportion",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI for Proportion",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Binomial Test"
+}

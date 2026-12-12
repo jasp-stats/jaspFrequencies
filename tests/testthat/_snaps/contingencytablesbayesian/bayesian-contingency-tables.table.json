@@ -1,0 +1,114 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "0[counts]": 320,
+      "1[counts]": 495,
+      "facExperim": "control",
+      "facGender": "f",
+      "total[counts]": 815
+    },
+    {
+      "0[counts]": 334,
+      "1[counts]": 202,
+      "facExperim": "experimental",
+      "facGender": "f",
+      "total[counts]": 536
+    },
+    {
+      "0[counts]": 654,
+      "1[counts]": 697,
+      "facExperim": "Total",
+      "facGender": "f",
+      "total[counts]": 1351
+    },
+    {
+      "0[counts]": 253,
+      "1[counts]": 182,
+      "facExperim": "control",
+      "facGender": "m",
+      "total[counts]": 435
+    },
+    {
+      "0[counts]": 494,
+      "1[counts]": 270,
+      "facExperim": "experimental",
+      "facGender": "m",
+      "total[counts]": 764
+    },
+    {
+      "0[counts]": 747,
+      "1[counts]": 452,
+      "facExperim": "Total",
+      "facGender": "m",
+      "total[counts]": 1199
+    },
+    {
+      "0[counts]": 573,
+      "1[counts]": 677,
+      "facExperim": "control",
+      "facGender": "Total",
+      "total[counts]": 1250
+    },
+    {
+      "0[counts]": 828,
+      "1[counts]": 472,
+      "facExperim": "experimental",
+      "facGender": "Total",
+      "total[counts]": 1300
+    },
+    {
+      "0[counts]": 1401,
+      "1[counts]": 1149,
+      "facExperim": "Total",
+      "facGender": "Total",
+      "total[counts]": 2550
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Each cell displays the observed counts"
+    }
+  ],
+  "name": "container_facExperim_contBinom_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "facGender",
+        "title": "facGender",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "facExperim",
+        "title": "facExperim",
+        "type": "string"
+      },
+      {
+        "name": "0[counts]",
+        "overTitle": "contBinom",
+        "title": "0",
+        "type": "integer"
+      },
+      {
+        "name": "1[counts]",
+        "overTitle": "contBinom",
+        "title": "1",
+        "type": "integer"
+      },
+      {
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

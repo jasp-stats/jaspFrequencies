@@ -1,0 +1,184 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Animal": "Cat",
+      "No[counts]": 114,
+      "No[expected]": 100.44,
+      "Training": "Affection as Reward",
+      "Yes[counts]": 48,
+      "Yes[expected]": 61.56,
+      "total[counts]": 162,
+      "total[expected]": 162,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Cat",
+      "No[counts]": 10,
+      "No[expected]": 23.56,
+      "Training": "Food as Reward",
+      "Yes[counts]": 28,
+      "Yes[expected]": 14.44,
+      "total[counts]": 38,
+      "total[expected]": 38,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Cat",
+      "No[counts]": 124,
+      "No[expected]": 124,
+      "Training": "Total",
+      "Yes[counts]": 76,
+      "Yes[expected]": 76,
+      "total[counts]": 200,
+      "total[expected]": 200,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Dog",
+      "No[counts]": 7,
+      "No[expected]": 10.8,
+      "Training": "Affection as Reward",
+      "Yes[counts]": 29,
+      "Yes[expected]": 25.2,
+      "total[counts]": 36,
+      "total[expected]": 36,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Dog",
+      "No[counts]": 14,
+      "No[expected]": 10.2,
+      "Training": "Food as Reward",
+      "Yes[counts]": 20,
+      "Yes[expected]": 23.8,
+      "total[counts]": 34,
+      "total[expected]": 34,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Dog",
+      "No[counts]": 21,
+      "No[expected]": 21,
+      "Training": "Total",
+      "Yes[counts]": 49,
+      "Yes[expected]": 49,
+      "total[counts]": 70,
+      "total[expected]": 70,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Total",
+      "No[counts]": 121,
+      "No[expected]": 106.33333333333333,
+      "Training": "Affection as Reward",
+      "Yes[counts]": 77,
+      "Yes[expected]": 91.66666666666667,
+      "total[counts]": 198,
+      "total[expected]": 198,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Total",
+      "No[counts]": 24,
+      "No[expected]": 38.666666666666664,
+      "Training": "Food as Reward",
+      "Yes[counts]": 48,
+      "Yes[expected]": 33.333333333333336,
+      "total[counts]": 72,
+      "total[expected]": 72,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    },
+    {
+      "Animal": "Total",
+      "No[counts]": 145,
+      "No[expected]": 145,
+      "Training": "Total",
+      "Yes[counts]": 125,
+      "Yes[expected]": 125,
+      "total[counts]": 270,
+      "total[expected]": 270,
+      "type[counts]": "Count",
+      "type[expected]": "Expected count"
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Training_Dance_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Animal",
+        "title": "Animal",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "Training",
+        "title": "Training",
+        "type": "string"
+      },
+      {
+        "name": "type[counts]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[expected]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "No[counts]",
+        "overTitle": "Dance",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "No[expected]",
+        "overTitle": "Dance",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Yes[counts]",
+        "overTitle": "Dance",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Yes[expected]",
+        "overTitle": "Dance",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "total[expected]",
+        "title": "Total",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

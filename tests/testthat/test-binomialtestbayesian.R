@@ -10,11 +10,8 @@ test_that("Main table results match", {
   options$priorB <- 2
   options$testValue <- 0.2
   results <- jaspTools::runAnalysis("BinomialTestBayesian", "test.csv", options)
-  table <- results[["results"]][["binomTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("TRUE", 4.32337507642424e-15, "contBinom", 58, 0, 0.58, 100,
-         "FALSE", 3.43240614623212e-05, "contBinom", 42, 1, 0.42, 100)
-  )
+  table <- results[["results"]][["binomTable"]]
+  jaspTools::expect_snapshot_table(table, "binomial-test-bayesian")
 })
 
 test_that("Prior posterior plots match", {

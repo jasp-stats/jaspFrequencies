@@ -1,0 +1,67 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df[N]": "",
+      "df[chiSquared]": 1,
+      "p[N]": "",
+      "p[chiSquared]": 0.02822142334502279,
+      "type[N]": "N",
+      "type[chiSquared]": "Χ²",
+      "value[N]": 100,
+      "value[chiSquared]": 4.8144898985235125
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Preference_Sex_crossTabChisq",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[chiSquared]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[chiSquared]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[chiSquared]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[chiSquared]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[N]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "value[N]",
+        "title": "Value",
+        "type": "integer"
+      },
+      {
+        "name": "df[N]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[N]",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Chi-Squared Tests"
+}

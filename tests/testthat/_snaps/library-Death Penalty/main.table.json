@@ -1,0 +1,71 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Overstall, A., & King, R. (2014). conting: an R package for\n                Bayesian analysis of complete and incomplete contingency tables.\n                Journal of Statistical Software, 58(7), 1-27."
+  ],
+  "data": [
+    {
+      "bf": 1,
+      "model": "RaceVictim + RaceDefendant + Death + RaceVictim ✻ RaceDefendant + RaceVictim ✻ Death",
+      "number": 1,
+      "pMdata": 0.500625
+    },
+    {
+      "bf": 1.3462184873949579,
+      "model": "RaceVictim + RaceDefendant + Death + RaceVictim ✻ RaceDefendant + RaceVictim ✻ Death + RaceDefendant ✻ Death",
+      "number": 2,
+      "pMdata": 0.371875
+    },
+    {
+      "bf": 3.985074626865672,
+      "model": "RaceVictim + RaceDefendant + Death + RaceVictim ✻ RaceDefendant + RaceVictim ✻ Death + RaceDefendant ✻ Death + RaceVictim ✻ RaceDefendant ✻ Death",
+      "number": 3,
+      "pMdata": 0.125625
+    },
+    {
+      "bf": 267,
+      "model": "RaceVictim + RaceDefendant + Death + RaceVictim ✻ RaceDefendant",
+      "number": 4,
+      "pMdata": 0.001875
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Total number of models visited = 4"
+    }
+  ],
+  "name": "Container_MainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": " ",
+        "type": "integer"
+      },
+      {
+        "name": "model",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "pMdata",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF<sub>01<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

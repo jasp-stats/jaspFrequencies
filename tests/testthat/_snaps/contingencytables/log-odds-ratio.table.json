@@ -1,0 +1,96 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "low[FisherTest]": -1.0737047878870936,
+      "low[oddsRatio]": -0.9981676492050547,
+      "p[FisherTest]": 0.54356169743103,
+      "p[oddsRatio]": "",
+      "type[FisherTest]": "Fisher's exact test ",
+      "type[oddsRatio]": "Log Odds Ratio",
+      "up[FisherTest]": 0.4153684618688185,
+      "up[oddsRatio]": 0.3397564987180012,
+      "value[FisherTest]": -0.3258829687509271,
+      "value[oddsRatio]": -0.32920557524352656
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Log odds ratio indicates the following:<br>(Ratio > 0): Group <em>0<\/em> is more likely in group <em>control<\/em> <br>(Ratio < 0): Group <em>0<\/em> is less likely in group <em>control<\/em>"
+    }
+  ],
+  "name": "container_facExperim_contBinom_crossTabLogOdds",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[oddsRatio]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[oddsRatio]",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[oddsRatio]",
+        "overTitle": "90% Confidence Intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[oddsRatio]",
+        "overTitle": "90% Confidence Intervals",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[oddsRatio]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[FisherTest]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[FisherTest]",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[FisherTest]",
+        "overTitle": "90% Confidence Intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[FisherTest]",
+        "overTitle": "90% Confidence Intervals",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[FisherTest]",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Log Odds Ratio"
+}
