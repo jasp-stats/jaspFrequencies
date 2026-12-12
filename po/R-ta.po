@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspFrequencies 0.19.2\n"
-"POT-Creation-Date: 2026-04-11 04:09\n"
+"POT-Creation-Date: 2026-12-12 03:34\n"
 "PO-Revision-Date: 2026-01-01 19:01+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/jasp/"
@@ -675,6 +675,12 @@ msgstr "<em> மாதிரி சூத்திரம்: </em>"
 
 msgid "<em>Posterior model probability =</em>"
 msgstr "<em> பின்புற மாதிரி நிகழ்தகவு = </em>"
+
+msgid ""
+"R package 'conting' error: %s <br> The submodel may be visited too rarely "
+"after the burn-in. Try to increase the number of MCMC samples or change the "
+"seed."
+msgstr ""
 
 msgid "Model Comparison"
 msgstr "மாதிரி ஒப்பீடு"
