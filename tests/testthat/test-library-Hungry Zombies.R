@@ -1,12 +1,20 @@
 context("Library: Hungry Zombies")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's inst/examples/ folder.
+# The JASP file is stored in inst/examples/.
+
+libraryExamplePath <- function(filename) {
+  path <- testthat::test_path("..", "..", "inst", "examples", filename)
+  if (file.exists(path))
+    return(path)
+
+  system.file("examples", filename, package = "jaspFrequencies", mustWork = TRUE)
+}
 
 test_that("BinomialTestBayesian (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Hungry Zombies.jasp")
+  jaspFile <- libraryExamplePath("Hungry Zombies.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::BinomialTestBayesian(
           data = NULL,
@@ -35,7 +43,7 @@ test_that("BinomialTestBayesian (analysis 1) results match", {
 test_that("BinomialTestBayesian (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Hungry Zombies.jasp")
+  jaspFile <- libraryExamplePath("Hungry Zombies.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::BinomialTestBayesian(
           data = NULL,

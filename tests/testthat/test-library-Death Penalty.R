@@ -1,12 +1,20 @@
 context("Library: Death Penalty")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's inst/examples/ folder.
+# The JASP file is stored in inst/examples/.
+
+libraryExamplePath <- function(filename) {
+  path <- testthat::test_path("..", "..", "inst", "examples", filename)
+  if (file.exists(path))
+    return(path)
+
+  system.file("examples", filename, package = "jaspFrequencies", mustWork = TRUE)
+}
 
 test_that("RegressionLogLinearBayesian results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Death Penalty.jasp")
+  jaspFile <- libraryExamplePath("Death Penalty.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::RegressionLogLinearBayesian(
           data = NULL,

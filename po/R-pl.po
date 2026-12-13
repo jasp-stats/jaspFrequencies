@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspFrequencies 0.17.0\n"
-"POT-Creation-Date: 2026-04-11 04:09\n"
+"POT-Creation-Date: 2026-12-12 03:34\n"
 "PO-Revision-Date: 2025-06-30 11:54+0000\n"
 "Last-Translator: Tomasz Misiuro <tomaszmisiuro@gmail.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/jasp/"
@@ -683,6 +683,12 @@ msgstr "<em>Formuła modelu:</em>"
 
 msgid "<em>Posterior model probability =</em>"
 msgstr "<em>Prawdopodobieństwo modelu a posteriori =</em>"
+
+msgid ""
+"R package 'conting' error: %s <br> The submodel may be visited too rarely "
+"after the burn-in. Try to increase the number of MCMC samples or change the "
+"seed."
+msgstr ""
 
 msgid "Model Comparison"
 msgstr "Porównanie modeli"

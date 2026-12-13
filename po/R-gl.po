@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2026-04-11 04:09\n"
+"POT-Creation-Date: 2026-12-12 03:34\n"
 "PO-Revision-Date: 2026-07-30 10:01+0000\n"
 "Last-Translator: ecadrian <ecadrian@hotmail.com>\n"
 "Language-Team: Galician <https://hosted.weblate.org/projects/jasp/"
@@ -685,6 +685,12 @@ msgstr "<em>Fórmula do modelo:</em>"
 
 msgid "<em>Posterior model probability =</em>"
 msgstr "<em>Probabilidade do modelo posterior =</em>"
+
+msgid ""
+"R package 'conting' error: %s <br> The submodel may be visited too rarely "
+"after the burn-in. Try to increase the number of MCMC samples or change the "
+"seed."
+msgstr ""
 
 msgid "Model Comparison"
 msgstr "Cotexo de Modelos"
