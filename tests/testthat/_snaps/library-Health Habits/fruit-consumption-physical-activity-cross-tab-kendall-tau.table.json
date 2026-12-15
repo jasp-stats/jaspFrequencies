@@ -1,0 +1,44 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "MPR[kTauB]": 4.426538976171645,
+      "p[kTauB]": 0.021695435247695186,
+      "statistic[kTauB]": 2.295658147208669,
+      "value[kTauB]": 0.061173217942938084
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Fruit Consumption_Physical Activity_crossTabKendallTau",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[kTauB]",
+        "title": "Kendall's Tau-b ",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "statistic[kTauB]",
+        "title": "Z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[kTauB]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[kTauB]",
+        "title": "VS-MPR*",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Kendall's Tau"
+}

@@ -1,0 +1,39 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "low[oddsRatio]": -0.9846221992152204,
+      "up[oddsRatio]": 0.33936949855109283,
+      "value[oddsRatio]": -0.3226263503320636
+    }
+  ],
+  "footnotes": [],
+  "name": "container_facExperim_contBinom_contTabBasLogOdds",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[oddsRatio]",
+        "title": "Log Odds Ratio",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[oddsRatio]",
+        "overTitle": "90% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[oddsRatio]",
+        "overTitle": "90% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Log Odds Ratio"
+}

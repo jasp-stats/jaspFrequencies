@@ -1,0 +1,68 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "type[ContCoef]": "Contingency coefficient",
+      "type[CramerV]": "Cramer's V ",
+      "type[PhiCoef]": "Phi-coefficient",
+      "value[ContCoef]": 0.6382847385042254,
+      "value[CramerV]": 0.82915619758885,
+      "value[PhiCoef]": "NaN"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "value[PhiCoef]"
+      ],
+      "myOrder": 15,
+      "rows": null,
+      "symbol": 0,
+      "text": "Phi coefficient is only available for 2 by 2 contingency Tables"
+    }
+  ],
+  "name": "container_V1_V2_crossTabNominal",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[ContCoef]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[ContCoef]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "type[PhiCoef]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "sf:4;dp:3",
+        "name": "value[PhiCoef]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "type[CramerV]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[CramerV]",
+        "title": "Value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Nominal"
+}

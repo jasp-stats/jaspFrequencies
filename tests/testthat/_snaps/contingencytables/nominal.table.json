@@ -1,0 +1,55 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "type[ContCoef]": "Contingency coefficient",
+      "type[CramerV]": "Cramer's V ",
+      "type[PhiCoef]": "Phi-coefficient",
+      "value[ContCoef]": 0.08077923917220194,
+      "value[CramerV]": 0.08104408984731078,
+      "value[PhiCoef]": -0.08104408984731078
+    }
+  ],
+  "footnotes": [],
+  "name": "container_facExperim_contBinom_crossTabNominal",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[ContCoef]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[ContCoef]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "type[PhiCoef]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[PhiCoef]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "type[CramerV]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[CramerV]",
+        "title": "Value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Nominal"
+}

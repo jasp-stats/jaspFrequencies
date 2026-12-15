@@ -1,0 +1,155 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "MPR[N]": "",
+      "MPR[chiSquared-cc]": 4.446834724035523e+16,
+      "MPR[chiSquared]": 63462127883801176,
+      "MPR[likelihood]": "∞",
+      "df[N]": "",
+      "df[chiSquared-cc]": 1,
+      "df[chiSquared]": 1,
+      "df[likelihood]": 1,
+      "p[N]": "",
+      "p[chiSquared-cc]": 1.9195852909964413e-19,
+      "p[chiSquared]": 1.3337987845299084e-19,
+      "p[likelihood]": 0,
+      "type[N]": "N",
+      "type[chiSquared-cc]": "Χ² continuity correction",
+      "type[chiSquared]": "Χ²",
+      "type[likelihood]": "Likelihood ratio",
+      "value[N]": 2550,
+      "value[chiSquared-cc]": 81.32015826213134,
+      "value[chiSquared]": 82.03970853172187,
+      "value[likelihood]": 82.46438946803832
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum  <em>p<\/em>-Ratio: Based the <em>p<\/em>-value,\n      the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37\n      (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "container_facExperim_contBinom_crossTabChisq",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[chiSquared]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[chiSquared]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[chiSquared]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[chiSquared]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[chiSquared]",
+        "title": "VS-MPR*",
+        "type": "number"
+      },
+      {
+        "name": "type[chiSquared-cc]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[chiSquared-cc]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[chiSquared-cc]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[chiSquared-cc]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[chiSquared-cc]",
+        "title": "VS-MPR*",
+        "type": "number"
+      },
+      {
+        "name": "type[likelihood]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[likelihood]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[likelihood]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[likelihood]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[likelihood]",
+        "title": "VS-MPR*",
+        "type": "number"
+      },
+      {
+        "name": "type[N]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "value[N]",
+        "title": "Value",
+        "type": "integer"
+      },
+      {
+        "name": "df[N]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[N]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[N]",
+        "title": "VS-MPR*",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Chi-Squared Tests"
+}

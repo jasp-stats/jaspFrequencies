@@ -1,0 +1,214 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "No[col.proportions]": 0.08064516129032258,
+      "No[counts]": 10,
+      "No[expected]": 23.56,
+      "No[row.proportions]": 0.2631578947368421,
+      "No[total.proportions]": 0.05,
+      "Training": "Food as Reward",
+      "Yes[col.proportions]": 0.3684210526315789,
+      "Yes[counts]": 28,
+      "Yes[expected]": 14.44,
+      "Yes[row.proportions]": 0.7368421052631579,
+      "Yes[total.proportions]": 0.14,
+      "total[col.proportions]": 0.19,
+      "total[counts]": 38,
+      "total[expected]": 38,
+      "total[row.proportions]": 1,
+      "total[total.proportions]": 0.19,
+      "type[col.proportions]": " % within column",
+      "type[counts]": "Count",
+      "type[expected]": "Expected count",
+      "type[row.proportions]": " % within row",
+      "type[total.proportions]": " % of total"
+    },
+    {
+      "No[col.proportions]": 0.9193548387096774,
+      "No[counts]": 114,
+      "No[expected]": 100.44,
+      "No[row.proportions]": 0.7037037037037037,
+      "No[total.proportions]": 0.57,
+      "Training": "Affection as Reward",
+      "Yes[col.proportions]": 0.631578947368421,
+      "Yes[counts]": 48,
+      "Yes[expected]": 61.56,
+      "Yes[row.proportions]": 0.2962962962962963,
+      "Yes[total.proportions]": 0.24,
+      "total[col.proportions]": 0.81,
+      "total[counts]": 162,
+      "total[expected]": 162,
+      "total[row.proportions]": 1,
+      "total[total.proportions]": 0.8099999999999999,
+      "type[col.proportions]": " % within column",
+      "type[counts]": "Count",
+      "type[expected]": "Expected count",
+      "type[row.proportions]": " % within row",
+      "type[total.proportions]": " % of total"
+    },
+    {
+      "No[col.proportions]": 1,
+      "No[counts]": 124,
+      "No[expected]": 124,
+      "No[row.proportions]": 0.62,
+      "No[total.proportions]": 0.62,
+      "Training": "Total",
+      "Yes[col.proportions]": 1,
+      "Yes[counts]": 76,
+      "Yes[expected]": 76,
+      "Yes[row.proportions]": 0.38,
+      "Yes[total.proportions]": 0.38,
+      "total[col.proportions]": 1,
+      "total[counts]": 200,
+      "total[expected]": 200,
+      "total[row.proportions]": 1,
+      "total[total.proportions]": 1,
+      "type[col.proportions]": " % within column",
+      "type[counts]": "Count",
+      "type[expected]": "Expected count",
+      "type[row.proportions]": " % within row",
+      "type[total.proportions]": " % of total"
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Training_Dance_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Training",
+        "title": "Training",
+        "type": "string"
+      },
+      {
+        "name": "type[counts]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[expected]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[row.proportions]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[col.proportions]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[total.proportions]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "No[counts]",
+        "overTitle": "Dance",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "No[expected]",
+        "overTitle": "Dance",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "No[row.proportions]",
+        "overTitle": "Dance",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "No[col.proportions]",
+        "overTitle": "Dance",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "No[total.proportions]",
+        "overTitle": "Dance",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Yes[counts]",
+        "overTitle": "Dance",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Yes[expected]",
+        "overTitle": "Dance",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "Yes[row.proportions]",
+        "overTitle": "Dance",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "Yes[col.proportions]",
+        "overTitle": "Dance",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "Yes[total.proportions]",
+        "overTitle": "Dance",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "total[expected]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "total[row.proportions]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "total[col.proportions]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "total[total.proportions]",
+        "title": "Total",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

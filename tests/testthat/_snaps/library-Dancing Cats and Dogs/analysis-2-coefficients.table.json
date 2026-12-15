@@ -1,0 +1,102 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "R Core Team (2015). R: A language and environment for\n  statistical computing. R Foundation for Statistical Computing, Vienna, Austria.\n  URL https://www.R-project.org/."
+  ],
+  "data": [
+    {
+      "Coeff": 2.3025850929940512,
+      "SE": 0.3162277658243756,
+      "Z": 7.281413404643427,
+      "name": "(Intercept)",
+      "p": 3.303406698178035e-13
+    },
+    {
+      "Coeff": 0.33647223662120695,
+      "SE": 0.4140393354308777,
+      "Z": 0.8126576579277206,
+      "name": "Animal = Dog",
+      "p": 0.4164143639847377
+    },
+    {
+      "Coeff": 2.4336133554004458,
+      "SE": 0.3298058970104036,
+      "Z": 7.3789261424991395,
+      "name": "Training = Affection as Reward",
+      "p": 1.5957131538599456e-13
+    },
+    {
+      "Coeff": 1.0296194171811524,
+      "SE": 0.3683941986403183,
+      "Z": 2.794884992709729,
+      "name": "Dance = Yes",
+      "p": 0.005191818131394363
+    },
+    {
+      "Coeff": -3.126760535960391,
+      "SE": 0.5683816000273545,
+      "Z": -5.50116424565804,
+      "name": "Animal = Dog*Training = Affection as Reward",
+      "p": 3.772915324335923e-08
+    },
+    {
+      "Coeff": -0.6729444732424198,
+      "SE": 0.5070925526900928,
+      "Z": -1.3270643981507781,
+      "name": "Animal = Dog*Dance = Yes",
+      "p": 0.1844873809769913
+    },
+    {
+      "Coeff": -1.8946168546677589,
+      "SE": 0.40659506729630635,
+      "Z": -4.659714312980231,
+      "name": "Training = Affection as Reward*Dance = Yes",
+      "p": 3.1664855823702975e-06
+    },
+    {
+      "Coeff": 2.9593275916601876,
+      "SE": 0.6812400611478583,
+      "Z": 4.3440304826963,
+      "name": "Animal = Dog*Training = Affection as Reward*Dance = Yes",
+      "p": 1.398920912615018e-05
+    }
+  ],
+  "footnotes": [],
+  "name": "CoefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "Coeff",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Z",
+        "title": "Z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

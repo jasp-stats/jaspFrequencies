@@ -1,0 +1,204 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 17,
+      "factor": "1",
+      "lowerCI": 8.56208708277594,
+      "observed": 15,
+      "upperCI": 23.918705746765784
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 5.000000000000001,
+      "factor": "2",
+      "lowerCI": 5.577981835603491,
+      "observed": 11,
+      "upperCI": 19.102045148808504
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 7,
+      "factor": "3",
+      "lowerCI": 7.7985296496181,
+      "observed": 14,
+      "upperCI": 22.73057402897499
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 15,
+      "factor": "4",
+      "lowerCI": 10.118121730586365,
+      "observed": 17,
+      "upperCI": 26.26818408708111
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 4,
+      "factor": "5",
+      "lowerCI": 1.6367979566228157,
+      "observed": 5,
+      "upperCI": 11.405632264384636
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 10.000000000000002,
+      "factor": "6",
+      "lowerCI": 5.577981835603491,
+      "observed": 11,
+      "upperCI": 19.102045148808504
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 9,
+      "factor": "7",
+      "lowerCI": 4.86590903941694,
+      "observed": 10,
+      "upperCI": 17.86716234130478
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 2,
+      "factor": "8",
+      "lowerCI": 1.0970267869527441,
+      "observed": 4,
+      "upperCI": 10.025901581990302
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 10.000000000000002,
+      "factor": "9",
+      "lowerCI": 3.496442929833596,
+      "observed": 8,
+      "upperCI": 15.349041029280535
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 15,
+      "factor": "10",
+      "lowerCI": 4.86590903941694,
+      "observed": 10,
+      "upperCI": 17.86716234130478
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 5.999999999999999,
+      "factor": "11",
+      "lowerCI": 2.845469873299143,
+      "observed": 7,
+      "upperCI": 14.06068086425756
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 5.000000000000001,
+      "factor": "12",
+      "lowerCI": 4.171140158677078,
+      "observed": 9,
+      "upperCI": 16.61690593170812
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 2,
+      "factor": "13",
+      "lowerCI": 5.577981835603491,
+      "observed": 11,
+      "upperCI": 19.102045148808504
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 15,
+      "factor": "14",
+      "lowerCI": 0.6216028821150201,
+      "observed": 3,
+      "upperCI": 8.596751357661857
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 4,
+      "factor": "15",
+      "lowerCI": 2.2232117480774884,
+      "observed": 6,
+      "upperCI": 12.747982739469206
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 2,
+      "factor": "16",
+      "lowerCI": 0.025315627866591268,
+      "observed": 1,
+      "upperCI": 5.485772690288151
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 7,
+      "factor": "17",
+      "lowerCI": 0.025315627866591268,
+      "observed": 1,
+      "upperCI": 5.485772690288151
+    },
+    {
+      "H₀ (a)": 8.166666666666666,
+      "H₀ (b)": 11.999999999999998,
+      "factor": "18",
+      "lowerCI": 1.0970267869527441,
+      "observed": 4,
+      "upperCI": 10.025901581990302
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Confidence intervals are based on independent binomial distributions."
+    }
+  ],
+  "name": "descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "factor",
+        "title": "Month",
+        "type": "string"
+      },
+      {
+        "name": "observed",
+        "title": "Observed",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H₀ (a)",
+        "overTitle": "Expected",
+        "title": "H₀ (a)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H₀ (b)",
+        "overTitle": "Expected",
+        "title": "H₀ (b)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

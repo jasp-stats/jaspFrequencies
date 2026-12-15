@@ -1,0 +1,150 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "R Core Team (2015). R: A language and environment for\n  statistical computing. R Foundation for Statistical Computing, Vienna, Austria.\n  URL https://www.R-project.org/."
+  ],
+  "data": [
+    {
+      "Coeff": 3.364418130158861,
+      "Lower": 3.2592017506615387,
+      "SE": 0.05368281270842523,
+      "Upper": 3.4696345096561836,
+      "Z": 62.67216564140339,
+      "name": "(Intercept)",
+      "p": 0
+    },
+    {
+      "Coeff": -0.6316753164593796,
+      "Lower": -0.8373491919802842,
+      "SE": 0.10493757902861175,
+      "Upper": -0.4260014409384749,
+      "Z": -6.0195339201331315,
+      "name": "contBinom = 1",
+      "p": 1.7492000009231147e-09
+    },
+    {
+      "Coeff": -0.3798591572029929,
+      "Lower": -0.5605570132124253,
+      "SE": 0.0921944777734459,
+      "Upper": -0.19916130119356046,
+      "Z": -4.120194249990111,
+      "name": "facFive = 2",
+      "p": 3.78553110593983e-05
+    },
+    {
+      "Coeff": -0.34399324401449227,
+      "Lower": -0.507352270069434,
+      "SE": 0.08334797340333645,
+      "Upper": -0.18063421795955054,
+      "Z": -4.12719385928971,
+      "name": "facFive = 3",
+      "p": 3.67216813648199e-05
+    },
+    {
+      "Coeff": -0.25090282094848426,
+      "Lower": -0.41866347434087625,
+      "SE": 0.085593742903271,
+      "Upper": -0.0831421675560923,
+      "Z": -2.9313219919828497,
+      "name": "facFive = 4",
+      "p": 0.00337522739489267
+    },
+    {
+      "Coeff": -0.06858126415452936,
+      "Lower": -0.21195340236568075,
+      "SE": 0.07315039426339083,
+      "Upper": 0.07479087405662202,
+      "Z": -0.9375378608020961,
+      "name": "facFive = 5",
+      "p": 0.348481958057894
+    },
+    {
+      "Coeff": 0.9922242585146254,
+      "Lower": 0.7161892250393447,
+      "SE": 0.14083678866173555,
+      "Upper": 1.268259291989906,
+      "Z": 7.045206497130294,
+      "name": "contBinom = 1*facFive = 2",
+      "p": 1.8518666623975774e-12
+    },
+    {
+      "Coeff": 1.1077579917814935,
+      "Lower": 0.8385584220710481,
+      "SE": 0.13734924306459573,
+      "Upper": 1.3769575614919387,
+      "Z": 8.065264628073063,
+      "name": "contBinom = 1*facFive = 3",
+      "p": 7.307739996471466e-16
+    },
+    {
+      "Coeff": 0.9358866908623711,
+      "Lower": 0.6676147388562588,
+      "SE": 0.1368759600289635,
+      "Upper": 1.2041586428684834,
+      "Z": 6.837480377593946,
+      "name": "contBinom = 1*facFive = 4",
+      "p": 8.0598123955309e-12
+    },
+    {
+      "Coeff": 0.7031342804415236,
+      "Lower": 0.4233492812388471,
+      "SE": 0.14275007163885917,
+      "Upper": 0.9829192796442001,
+      "Z": 4.925631716811816,
+      "name": "contBinom = 1*facFive = 5",
+      "p": 8.408824392283292e-07
+    }
+  ],
+  "footnotes": [],
+  "name": "CoefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "Coeff",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Lower",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Upper",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Z",
+        "title": "Z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

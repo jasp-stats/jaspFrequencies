@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Negative[counts]": 183,
+      "Positive[counts]": 219,
+      "jaspColumn3": "Negative",
+      "total[counts]": 402
+    },
+    {
+      "Negative[counts]": 7,
+      "Positive[counts]": 2,
+      "jaspColumn3": "Positive",
+      "total[counts]": 9
+    },
+    {
+      "Negative[counts]": 190,
+      "Positive[counts]": 221,
+      "jaspColumn3": "Total",
+      "total[counts]": 411
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Each cell displays the observed counts"
+    }
+  ],
+  "name": "container_jaspColumn3_jaspColumn1_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "jaspColumn3",
+        "title": "jaspColumn3",
+        "type": "string"
+      },
+      {
+        "name": "Negative[counts]",
+        "overTitle": "jaspColumn1",
+        "title": "Negative",
+        "type": "integer"
+      },
+      {
+        "name": "Positive[counts]",
+        "overTitle": "jaspColumn1",
+        "title": "Positive",
+        "type": "integer"
+      },
+      {
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

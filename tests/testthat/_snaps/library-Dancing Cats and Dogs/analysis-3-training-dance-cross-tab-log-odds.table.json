@@ -1,0 +1,129 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Animal": "Cat",
+      "low[FisherTest]": 1.043019683101909,
+      "low[oddsRatio]": 1.0977051661801291,
+      "p[FisherTest]": 1.3117092613005325e-06,
+      "p[oddsRatio]": "",
+      "type[FisherTest]": "Fisher's exact test ",
+      "type[oddsRatio]": "Log Odds Ratio",
+      "up[FisherTest]": 2.799089803564171,
+      "up[oddsRatio]": 2.6915285431553957,
+      "value[FisherTest]": 1.88392309014989,
+      "value[oddsRatio]": 1.8946168546677624
+    },
+    {
+      "Animal": "Dog",
+      "low[FisherTest]": -2.300725826471027,
+      "low[oddsRatio]": -2.136021516174463,
+      "p[FisherTest]": 0.06797422475273167,
+      "p[oddsRatio]": "",
+      "type[FisherTest]": "Fisher's exact test ",
+      "type[oddsRatio]": "Log Odds Ratio",
+      "up[FisherTest]": 0.11958116010531893,
+      "up[oddsRatio]": 0.006600042189606192,
+      "value[FisherTest]": -1.0490574213048156,
+      "value[oddsRatio]": -1.0647107369924285
+    },
+    {
+      "Animal": "Total",
+      "low[FisherTest]": 0.5435781143211383,
+      "low[oddsRatio]": 0.5779217213214539,
+      "p[FisherTest]": 5.886843955052686e-05,
+      "p[oddsRatio]": "",
+      "type[FisherTest]": "Fisher's exact test ",
+      "type[oddsRatio]": "Log Odds Ratio",
+      "up[FisherTest]": 1.758462061471884,
+      "up[oddsRatio]": 1.7123428872845512,
+      "value[FisherTest]": 1.1408019482147929,
+      "value[oddsRatio]": 1.1451323043030026
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Log odds ratio indicates the following:<br>(Ratio > 0): Group <em>No<\/em> is more likely in group <em>Affection as Reward<\/em> <br>(Ratio < 0): Group <em>No<\/em> is less likely in group <em>Affection as Reward<\/em>"
+    }
+  ],
+  "name": "container_Training_Dance_crossTabLogOdds",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Animal",
+        "title": "Animal",
+        "type": "string"
+      },
+      {
+        "name": "type[oddsRatio]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[oddsRatio]",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[oddsRatio]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[oddsRatio]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[oddsRatio]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[FisherTest]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[FisherTest]",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[FisherTest]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[FisherTest]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[FisherTest]",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Log Odds Ratio"
+}

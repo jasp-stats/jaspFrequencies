@@ -1,0 +1,119 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df[N]": "",
+      "df[chiSquared-cc]": 1,
+      "df[chiSquared]": 1,
+      "df[likelihood]": 1,
+      "p[N]": "",
+      "p[chiSquared-cc]": 1.236041338201705e-06,
+      "p[chiSquared]": 4.7674340817690547e-07,
+      "p[likelihood]": 5.940113293467775e-07,
+      "type[N]": "N",
+      "type[chiSquared-cc]": "Χ² continuity correction",
+      "type[chiSquared]": "Χ²",
+      "type[likelihood]": "Likelihood ratio",
+      "value[N]": 200,
+      "value[chiSquared-cc]": 23.52027808942592,
+      "value[chiSquared]": 25.35569257041869,
+      "value[likelihood]": 24.931587581940317
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Training_Dance_crossTabChisq",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[chiSquared]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[chiSquared]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[chiSquared]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[chiSquared]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[chiSquared-cc]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[chiSquared-cc]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[chiSquared-cc]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[chiSquared-cc]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[likelihood]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[likelihood]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[likelihood]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[likelihood]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[N]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "value[N]",
+        "title": "Value",
+        "type": "integer"
+      },
+      {
+        "name": "df[N]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[N]",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Chi-Squared Tests"
+}

@@ -1,0 +1,89 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "MPR[N]": "",
+      "MPR[chiSquared]": 10.809430653463268,
+      "df[N]": "",
+      "df[chiSquared]": 4,
+      "p[N]": "",
+      "p[chiSquared]": 0.006823948167042821,
+      "type[N]": "N",
+      "type[chiSquared]": "Χ²",
+      "value[N]": 1184,
+      "value[chiSquared]": 14.152487948590288
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum  <em>p<\/em>-Ratio: Based the <em>p<\/em>-value,\n      the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37\n      (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "container_Fruit Consumption_Physical Activity_crossTabChisq",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[chiSquared]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[chiSquared]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[chiSquared]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[chiSquared]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[chiSquared]",
+        "title": "VS-MPR*",
+        "type": "number"
+      },
+      {
+        "name": "type[N]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "value[N]",
+        "title": "Value",
+        "type": "integer"
+      },
+      {
+        "name": "df[N]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[N]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MPR[N]",
+        "title": "VS-MPR*",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Chi-Squared Tests"
+}

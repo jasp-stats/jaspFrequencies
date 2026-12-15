@@ -19,10 +19,9 @@ test_that("Main table results match", {
                                    name   = c('Counts'),
                                    values = rep(1, 2)))
   results <- jaspTools::runAnalysis("MultinomialTestBayesian", "test.csv", options)
-  table <- results[["results"]][["multinomialTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.44414455326433, "Multinomial", 2)
-  )
+  snapshotTableNode <- results[["results"]][["multinomialTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "multinomial-test-bayesian")
 })
 
 test_that("Descriptives table results match", {
@@ -74,9 +73,8 @@ test_that("Bayesian Multinomial Test table results match in short data format", 
                                               1, 1)))
   set.seed(1)
   results <- jaspTools::runAnalysis("MultinomialTestBayesian", memoryOfLifeStressesPath(), options)
-  table <- results[["results"]][["multinomialTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(27.1062505863656, "Multinomial", 18))
+  table <- results[["results"]][["multinomialTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-multinomial-test-table-results-match-in-short-data-format")
 })
 
 test_that("Descriptives table correctly shows reordered factor levels", {

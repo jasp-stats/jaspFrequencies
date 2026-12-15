@@ -26,13 +26,12 @@ test_that("RegressionLogLinearBayesian results match", {
           modelCutOffPosteriorProbability = 0,
           regressionCoefficientsSubmodelNo = 3))
 
-  table <- results[["results"]][["Container"]][["collection"]][["Container_MainTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1, "RaceVictim + RaceDefendant + Death + RaceVictim<unicode><unicode><unicode>RaceDefendant + RaceVictim<unicode><unicode><unicode>Death",
-     1, 0.500625, 1.34621848739496, "RaceVictim + RaceDefendant + Death + RaceVictim<unicode><unicode><unicode>RaceDefendant + RaceVictim<unicode><unicode><unicode>Death + RaceDefendant<unicode><unicode><unicode>Death",
-     2, 0.371875, 3.98507462686567, "RaceVictim + RaceDefendant + Death + RaceVictim<unicode><unicode><unicode>RaceDefendant + RaceVictim<unicode><unicode><unicode>Death + RaceDefendant<unicode><unicode><unicode>Death + RaceVictim<unicode><unicode><unicode>RaceDefendant<unicode><unicode><unicode>Death",
-     3, 0.125625, 267, "RaceVictim + RaceDefendant + Death + RaceVictim<unicode><unicode><unicode>RaceDefendant",
-     4, 0.001875))
+  snapshotTableNode <- results[["results"]][["Container"]][["collection"]][["Container_MainTable"]]
+  # With seed 1, the 1,600 draws after burn-in visit the four models this many times.
+  visitsAfterBurnin <- c(801L, 595L, 201L, 3L)
+  posterior <- vapply(snapshotTableNode[["data"]], `[[`, numeric(1L), "pMdata")
+  testthat::expect_equal(posterior, visitsAfterBurnin / 1600L)
+  jaspTools::expect_snapshot_table(snapshotTableNode, "main")
 
 })
 

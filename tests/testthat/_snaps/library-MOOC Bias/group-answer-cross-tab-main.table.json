@@ -1,0 +1,169 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Group": "BF",
+      "No[counts]": 115,
+      "No[row.proportions]": 0.9274193548387096,
+      "Yes[counts]": 9,
+      "Yes[row.proportions]": 0.07258064516129033,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "BM",
+      "No[counts]": 116,
+      "No[row.proportions]": 0.9354838709677419,
+      "Yes[counts]": 8,
+      "Yes[row.proportions]": 0.06451612903225806,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "CF",
+      "No[counts]": 113,
+      "No[row.proportions]": 0.9112903225806451,
+      "Yes[counts]": 11,
+      "Yes[row.proportions]": 0.08870967741935484,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "CM",
+      "No[counts]": 117,
+      "No[row.proportions]": 0.9435483870967742,
+      "Yes[counts]": 7,
+      "Yes[row.proportions]": 0.056451612903225805,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "IF",
+      "No[counts]": 116,
+      "No[row.proportions]": 0.9354838709677419,
+      "Yes[counts]": 8,
+      "Yes[row.proportions]": 0.06451612903225806,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "IM",
+      "No[counts]": 120,
+      "No[row.proportions]": 0.967741935483871,
+      "Yes[counts]": 4,
+      "Yes[row.proportions]": 0.03225806451612903,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "WF",
+      "No[counts]": 117,
+      "No[row.proportions]": 0.9435483870967742,
+      "Yes[counts]": 7,
+      "Yes[row.proportions]": 0.056451612903225805,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "WM",
+      "No[counts]": 109,
+      "No[row.proportions]": 0.8790322580645161,
+      "Yes[counts]": 15,
+      "Yes[row.proportions]": 0.12096774193548387,
+      "total[counts]": 124,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    },
+    {
+      "Group": "Total",
+      "No[counts]": 923,
+      "No[row.proportions]": 0.9304435483870968,
+      "Yes[counts]": 69,
+      "Yes[row.proportions]": 0.06955645161290322,
+      "total[counts]": 992,
+      "total[row.proportions]": 1,
+      "type[counts]": "Count",
+      "type[row.proportions]": " % within row"
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Group_Answer_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Group",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "name": "type[counts]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[row.proportions]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "Yes[counts]",
+        "overTitle": "Answer",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "Yes[row.proportions]",
+        "overTitle": "Answer",
+        "title": "Yes",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "No[counts]",
+        "overTitle": "Answer",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "No[row.proportions]",
+        "overTitle": "Answer",
+        "title": "No",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:2",
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "number"
+      },
+      {
+        "format": "dp:1;pc",
+        "name": "total[row.proportions]",
+        "title": "Total",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

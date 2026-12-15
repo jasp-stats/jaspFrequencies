@@ -1,0 +1,78 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Haldane, J. B. S. (1932). A note on inverse probability. Mathematical Proceedings of the Cambridge Philosophical Society, 28, 55-61.",
+    "Jeffreys, H. (1961). Theory of Probability. Oxford, Oxford University Press.",
+    "O'Hagan, A., & Forster, J. (2004). Kendall's advanced theory of statistics vol. 2B: Bayesian inference (2nd ed.). London: Arnold."
+  ],
+  "data": [
+    {
+      ".isNewGroup": true,
+      "BF01": 16.95492243148464,
+      "case": "Outcome",
+      "counts": 70,
+      "level": "Correct",
+      "proportion": 0.4666666666666667,
+      "total": 150
+    },
+    {
+      ".isNewGroup": false,
+      "BF01": 4.450855090382505,
+      "case": "Outcome",
+      "counts": 80,
+      "level": "Incorrect",
+      "proportion": 0.5333333333333333,
+      "total": 150
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "For all tests, the alternative hypothesis specifies that the proportion is greater than 0.5. The shape of the prior distribution under the alternative hypothesis is specified by Beta(1, 1)."
+    }
+  ],
+  "name": "binomTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "Level",
+        "type": "string"
+      },
+      {
+        "name": "counts",
+        "title": "Counts",
+        "type": "integer"
+      },
+      {
+        "name": "total",
+        "title": "Total",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF01",
+        "title": "BF₀₊",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Binomial Test"
+}

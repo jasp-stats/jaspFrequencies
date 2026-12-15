@@ -1,0 +1,93 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df[N]": "",
+      "df[mcNemarChiSquared-cc]": 1,
+      "df[mcNemarChiSquared]": 1,
+      "p[N]": "",
+      "p[mcNemarChiSquared-cc]": 9.451242318409255e-45,
+      "p[mcNemarChiSquared]": 3.689990776236664e-45,
+      "type[N]": "N",
+      "type[mcNemarChiSquared-cc]": "McNemar's Χ² continuity correction",
+      "type[mcNemarChiSquared]": "McNemar's Χ²",
+      "value[N]": 411,
+      "value[mcNemarChiSquared-cc]": 196.99557522123894,
+      "value[mcNemarChiSquared]": 198.86725663716814
+    }
+  ],
+  "footnotes": [],
+  "name": "container_jaspColumn3_jaspColumn1_crossTabChisq",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type[mcNemarChiSquared]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[mcNemarChiSquared]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[mcNemarChiSquared]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[mcNemarChiSquared]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[mcNemarChiSquared-cc]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[mcNemarChiSquared-cc]",
+        "title": "Value",
+        "type": "number"
+      },
+      {
+        "name": "df[mcNemarChiSquared-cc]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[mcNemarChiSquared-cc]",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "type[N]",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "value[N]",
+        "title": "Value",
+        "type": "integer"
+      },
+      {
+        "name": "df[N]",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p[N]",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Chi-Squared Tests"
+}

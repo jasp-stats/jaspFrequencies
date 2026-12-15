@@ -1,0 +1,134 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Overstall, A., & King, R. (2014). conting: an R package for\n                Bayesian analysis of complete and incomplete contingency tables.\n                Journal of Statistical Software, 58(7), 1-27."
+  ],
+  "data": [
+    {
+      "Name": "(Intercept)",
+      "lower_lim": 2.1217746618341766,
+      "post_mean": 2.289413555971283,
+      "post_prob": 1,
+      "post_var": 0.011447756546920257,
+      "upper_lim": 2.4549575028160193
+    },
+    {
+      "Name": "contBinom = 0",
+      "lower_lim": -0.03785644656310719,
+      "post_mean": 0.030356657191570744,
+      "post_prob": 1,
+      "post_var": 0.00356265251723889,
+      "upper_lim": 0.14427103110965095
+    },
+    {
+      "Name": "facFive = 1",
+      "lower_lim": -0.1303456708754893,
+      "post_mean": -0.0055221417285379,
+      "post_prob": 1,
+      "post_var": 0.007201623440719716,
+      "upper_lim": 0.13858085095390138
+    },
+    {
+      "Name": "facFive = 2",
+      "lower_lim": -0.12170531717514502,
+      "post_mean": -0.0024069229806843325,
+      "post_prob": 1,
+      "post_var": 0.007841624727326304,
+      "upper_lim": 0.1655371410292557
+    },
+    {
+      "Name": "facFive = 3",
+      "lower_lim": -0.09008985634422204,
+      "post_mean": 0.0029354807617661765,
+      "post_prob": 1,
+      "post_var": 0.007450205261064481,
+      "upper_lim": 0.18755838434240626
+    },
+    {
+      "Name": "facFive = 4",
+      "lower_lim": -0.12284244131520457,
+      "post_mean": 0.0013844820787565144,
+      "post_prob": 1,
+      "post_var": 0.0077948581956959724,
+      "upper_lim": 0.1558511553126018
+    },
+    {
+      "Name": "contBinom = 0*facFive = 1",
+      "lower_lim": -0.1255009142901673,
+      "post_mean": 0.001975194104322291,
+      "post_prob": 0.5714285714285714,
+      "post_var": 0.0056909480860215834,
+      "upper_lim": 0.10358463276500517
+    },
+    {
+      "Name": "contBinom = 0*facFive = 2",
+      "lower_lim": -0.1807463323534808,
+      "post_mean": -0.027036768615536097,
+      "post_prob": 0.5714285714285714,
+      "post_var": 0.006248208197877671,
+      "upper_lim": 0.06108714105553065
+    },
+    {
+      "Name": "contBinom = 0*facFive = 3",
+      "lower_lim": -0.14537096422994206,
+      "post_mean": 0.0034330953939685255,
+      "post_prob": 0.5714285714285714,
+      "post_var": 0.0059895385554750045,
+      "upper_lim": 0.09730207460278546
+    },
+    {
+      "Name": "contBinom = 0*facFive = 4",
+      "lower_lim": -0.1314137075339836,
+      "post_mean": -0.021884477850003376,
+      "post_prob": 0.5714285714285714,
+      "post_var": 0.005010034807749674,
+      "upper_lim": 0.10100086707793159
+    }
+  ],
+  "footnotes": [],
+  "name": "Container_SummaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Name",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "post_prob",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "post_mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "post_var",
+        "title": "Variance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower_lim",
+        "overTitle": "90% Credible intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper_lim",
+        "overTitle": "90% Credible intervals",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Summary Statistics"
+}

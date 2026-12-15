@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 27.10625058636564,
+      "case": "Multinomial",
+      "level": 18
+    }
+  ],
+  "footnotes": [],
+  "name": "multinomialTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "case",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "Levels",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Multinomial Test"
+}

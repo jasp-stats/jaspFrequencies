@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "R Core Team (2015). R: A language and environment for\n  statistical computing. R Foundation for Statistical Computing, Vienna, Austria.\n  URL https://www.R-project.org/."
+  ],
+  "data": [
+    {
+      "dev": " ",
+      "df": " ",
+      "name": "NULL",
+      "p": " ",
+      "resDev": 936.356249443911,
+      "resDf": 99
+    },
+    {
+      "dev": 9.735452928146515,
+      "df": 1,
+      "name": "contBinom",
+      "p": 0.0018074747090148279,
+      "resDev": 926.6207965157645,
+      "resDf": 98
+    },
+    {
+      "dev": 7.025467921504287,
+      "df": 1,
+      "name": "facGender",
+      "p": 0.008035847027586095,
+      "resDev": 919.5953285942602,
+      "resDf": 97
+    },
+    {
+      "dev": 0.7695094169021104,
+      "df": 1,
+      "name": "contBinom ✻ facGender",
+      "p": 0.38036886092235317,
+      "resDev": 918.8258191773581,
+      "resDf": 96
+    }
+  ],
+  "footnotes": [],
+  "name": "AnovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dev",
+        "title": "Deviance",
+        "type": "number"
+      },
+      {
+        "name": "resDf",
+        "title": "Residual df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "resDev",
+        "title": "Residual Deviance",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA"
+}

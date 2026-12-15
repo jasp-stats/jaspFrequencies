@@ -1,0 +1,53 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Overstall, A., & King, R. (2014). conting: an R package for\n                Bayesian analysis of complete and incomplete contingency tables.\n                Journal of Statistical Software, 58(7), 1-27."
+  ],
+  "data": [
+    {
+      "bf": 1,
+      "model": "facGender + facExperim + facGender ✻ facExperim",
+      "number": 1,
+      "pMdata": 1
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Total number of models visited = 1"
+    }
+  ],
+  "name": "Container_MainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": " ",
+        "type": "integer"
+      },
+      {
+        "name": "model",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "pMdata",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF<sub>10<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison"
+}

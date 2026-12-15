@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Female[counts]": 32,
+      "Male[counts]": 19,
+      "Preference": "Fiction",
+      "total[counts]": 51
+    },
+    {
+      "Female[counts]": 20,
+      "Male[counts]": 29,
+      "Preference": "Nonfiction",
+      "total[counts]": 49
+    },
+    {
+      "Female[counts]": 52,
+      "Male[counts]": 48,
+      "Preference": "Total",
+      "total[counts]": 100
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Each cell displays the observed counts"
+    }
+  ],
+  "name": "container_Preference_Sex_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Preference",
+        "title": "Preference",
+        "type": "string"
+      },
+      {
+        "name": "Female[counts]",
+        "overTitle": "Sex",
+        "title": "Female",
+        "type": "integer"
+      },
+      {
+        "name": "Male[counts]",
+        "overTitle": "Sex",
+        "title": "Male",
+        "type": "integer"
+      },
+      {
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

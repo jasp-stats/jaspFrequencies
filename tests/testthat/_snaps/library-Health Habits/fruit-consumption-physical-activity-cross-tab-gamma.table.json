@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Sigma[gammaCoef]": 0.04412204735544919,
+      "low[gammaCoef]": 0.016216086669283883,
+      "up[gammaCoef]": 0.18917133415098614,
+      "value[gammaCoef]": 0.102693710410135
+    }
+  ],
+  "footnotes": [],
+  "name": "container_Fruit Consumption_Physical Activity_crossTabGamma",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "value[gammaCoef]",
+        "title": "Gamma",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "Sigma[gammaCoef]",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "low[gammaCoef]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "up[gammaCoef]",
+        "overTitle": "95% Confidence Intervals",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Ordinal Gamma"
+}

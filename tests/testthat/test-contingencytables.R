@@ -23,60 +23,8 @@ test_that("Main table results match", {
   options$residualsPearson         <- TRUE
   options$residualsStandardized    <- TRUE
   results <- jaspTools::runAnalysis("ContingencyTables", "test.csv", options)
-  table   <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabMain"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.489296636085627, 320, 394.529977794227, -3.75224327419637, 0.392638036809816,
-                                      -8.29368531337046, 0.236861584011843, -74.5299777942265, 0.710186513629842,
-                                      495, 420.470022205773, 3.63465733359156, 0.607361963190184,
-                                      8.29368531337046, 0.36639526276832, 74.5299777942265, "control",
-                                      "f", 0.603256846780163, 815, 815, 1, 0.603256846780163, " % within column",
-                                      "Count", "Expected count", "Pearson residuals", " % within row",
-                                      "Standardized residuals", " % of total", "Unstandardized residuals",
-                                      0.510703363914373, 334, 259.470022205773, 4.62687106461469,
-                                      0.623134328358209, 8.29368531337046, 0.247224278312361, 74.5299777942265,
-                                      0.289813486370158, 202, 276.529977794227, -4.48187647166511,
-                                      0.376865671641791, -8.29368531337046, 0.149518874907476, -74.5299777942265,
-                                      "experimental", "f", 0.396743153219837, 536, 536, 1, 0.396743153219837,
-                                      " % within column", "Count", "Expected count", "Pearson residuals",
-                                      " % within row", "Standardized residuals", " % of total", "Unstandardized residuals",
-                                      1, 654, 654, 0.484085862324204, 0.484085862324204, 1, 697, 697,
-                                      0.515914137675796, 0.515914137675796, "Total", "f", 1, 1351,
-                                      1351, 1, 1, " % within column", "Count", "Expected count", " % within row",
-                                      " % of total", 0.338688085676037, 253, 271.013344453711, -1.09420580859867,
-                                      0.581609195402299, -2.23255569694362, 0.211009174311927, -18.0133444537115,
-                                      0.402654867256637, 182, 163.986655546289, 1.40666311404823,
-                                      0.418390804597701, 2.23255569694361, 0.151793160967473, 18.0133444537114,
-                                      "control", "m", 0.362802335279399, 435, 435, 1, 0.3628023352794,
-                                      " % within column", "Count", "Expected count", "Pearson residuals",
-                                      " % within row", "Standardized residuals", " % of total", "Unstandardized residuals",
-                                      0.661311914323963, 494, 475.986655546289, 0.82565186283563,
-                                      0.646596858638743, 2.23255569694362, 0.412010008340284, 18.0133444537115,
-                                      0.597345132743363, 270, 288.013344453711, -1.06142191109686,
-                                      0.353403141361257, -2.23255569694362, 0.225187656380317, -18.0133444537115,
-                                      "experimental", "m", 0.6371976647206, 764, 764, 1, 0.6371976647206,
-                                      " % within column", "Count", "Expected count", "Pearson residuals",
-                                      " % within row", "Standardized residuals", " % of total", "Unstandardized residuals",
-                                      1, 747, 747, 0.62301918265221, 0.62301918265221, 1, 452, 452,
-                                      0.37698081734779, 0.37698081734779, "Total", "m", 1, 1199, 1199,
-                                      1, 1, " % within column", "Count", "Expected count", " % within row",
-                                      " % of total", 0.408993576017131, 573, 686.764705882353, -4.34113772648338,
-                                      0.4584, -9.05757740964558, 0.224705882352941, -113.764705882353,
-                                      0.589208006962576, 677, 563.235294117647, 4.79360911772348,
-                                      0.5416, 9.05757740964558, 0.265490196078431, 113.764705882353,
-                                      "control", "Total", 0.490196078431373, 1250, 1250, 1, 0.490196078431373,
-                                      " % within column", "Count", "Expected count", "Pearson residuals",
-                                      " % within row", "Standardized residuals", " % of total", "Unstandardized residuals",
-                                      0.591006423982869, 828, 714.235294117647, 4.25683576510241,
-                                      0.636923076923077, 9.05757740964558, 0.324705882352941, 113.764705882353,
-                                      0.410791993037424, 472, 585.764705882353, -4.70052046765545,
-                                      0.363076923076923, -9.05757740964558, 0.185098039215686, -113.764705882353,
-                                      "experimental", "Total", 0.509803921568627, 1300, 1300, 1, 0.509803921568627,
-                                      " % within column", "Count", "Expected count", "Pearson residuals",
-                                      " % within row", "Standardized residuals", " % of total", "Unstandardized residuals",
-                                      1, 1401, 1401, 0.549411764705882, 0.549411764705882, 1, 1149,
-                                      1149, 0.450588235294118, 0.450588235294118, "Total", "Total",
-                                      1, 2550, 2550, 1, 1, " % within column", "Count", "Expected count",
-                                      " % within row", " % of total"))
+  table   <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabMain"]]
+  jaspTools::expect_snapshot_table(table, "contingency-tables")
 })
 
 test_that("Multiple row and column variables give multiple main tables", {
@@ -111,13 +59,8 @@ test_that("Chi-Squared test table results match", {
   options$likelihoodRatio <- TRUE
   options$vovkSellke <- TRUE
   results <- jaspTools::runAnalysis("ContingencyTables", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabChisq"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("", 44468347240355080, 63462127883801120, "<unicode>", "", 1,
-         1, 1, "", 1.91958529099645e-19, 1.33379878452991e-19, 0, "N",
-         "<unicode><unicode> continuity correction", "<unicode><unicode>",
-         "Likelihood ratio", 2550, 81.3201582621313, 82.0397085317219,
-         82.4643894680383))
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabChisq"]]
+  jaspTools::expect_snapshot_table(table, "chi-squared-test")
 })
 
 test_that("Nominal table results match", {
@@ -129,11 +72,8 @@ test_that("Nominal table results match", {
   options$contingencyCoefficient <- TRUE
   options$phiAndCramersV <- TRUE
   results <- jaspTools::runAnalysis("ContingencyTables", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabNominal"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Contingency coefficient", 0.0807792391722019, "Phi-coefficient",
-         -0.0810440898473108, "Cramer's V ", 0.0810440898473108)
-  )
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabNominal"]]
+  jaspTools::expect_snapshot_table(table, "nominal")
 })
 
 test_that("Log Odds Ratio table results match", {
@@ -145,12 +85,8 @@ test_that("Log Odds Ratio table results match", {
   options$oddsRatio <- TRUE
   options$oddsRatioCiLevel <- 0.90
   results <- jaspTools::runAnalysis("ContingencyTables", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabLogOdds"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Log Odds Ratio", -0.329205575243527, -0.998167649205055, 0.339756498718001,"",
-         "Fisher's exact test ", -0.325882968750928, -1.07370478788709,
-         0.415368461868818, 0.5435617)
-  )
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabLogOdds"]]
+  jaspTools::expect_snapshot_table(table, "log-odds-ratio")
 })
 
 test_that("Ordinal Gamma table results match", {
@@ -161,10 +97,8 @@ test_that("Ordinal Gamma table results match", {
   options$columns.types <- "nominal"
   options$gamma <- TRUE
   results <- jaspTools::runAnalysis("ContingencyTables", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabGamma"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(-0.163132137030995, 0.197938461395245, -0.551084392520947, 0.224820118458957)
-  )
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabGamma"]]
+  jaspTools::expect_snapshot_table(table, "ordinal-gamma")
 })
 
 test_that("Kendall's Tau table results match", {
@@ -176,10 +110,8 @@ test_that("Kendall's Tau table results match", {
   options$kendallsTauB <- TRUE
   options$vovkSellke <- TRUE
   results <- jaspTools::runAnalysis("ContingencyTables", "test.csv", options)
-  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabKendallTau"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(-0.0810440898473108, 0.420024632711394, 1, -0.806378512498144)
-  )
+  table <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_crossTabKendallTau"]]
+  jaspTools::expect_snapshot_table(table, "kendall-s-tau")
 })
 
 test_that("Goodman-Kruskal lambda and Cramer's V results match", {
@@ -221,11 +153,9 @@ test_that("Total layer excludes rows without a layer value", {
   options$layers  <- list(list(name = "Layer 1", variables = "layer"))
 
   results <- jaspTools::runAnalysis("ContingencyTables", df, options)
-  table <- results[["results"]][["container_a_b"]][["collection"]][["container_a_b_crossTabChisq"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("", 1, "m", "", 0.248213078989924, "N", "<unicode><unicode>", 4, 1.33333333333333,
-                                      "", 1, "n", "", 0.248213078989924, "N", "<unicode><unicode>", 4, 1.33333333333333,
-                                      "", 1, "Total", "", 0.157299207050284, "N", "<unicode><unicode>", 8, 2))
+  snapshotTableNode <- results[["results"]][["container_a_b"]][["collection"]][["container_a_b_crossTabChisq"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "total-layer-excludes-rows-without-a-layer-value")
 })
 
 test_that("Partial totals of two layers exclude rows without a value on the other layer", {
@@ -279,12 +209,9 @@ results <- jaspTools::runAnalysis("ContingencyTables", dataset, options)
 
 test_that("Phi coefficient is only available for 2 by 2 contingency tables", {
   tb <- results[["results"]][["container_V1_V2"]][["collection"]][["container_V1_V2_crossTabNominal"]]
-  table <- tb[["data"]]
-  jaspTools::expect_equal_tables(
-    test  = table,
-    ref   = list("Contingency coefficient", "Cramer's V ", "Phi-coefficient", 0.638284738504225, 0.82915619758885, "NaN"),
-    label = "values in the table"
-  )
+  snapshotTableNode <- tb
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "values-in-the-table")
 
   footnote <- tb[["footnotes"]]
   jaspTools::expect_equal_tables(
@@ -323,16 +250,11 @@ dataset <- structure(
 results <- runAnalysis("ContingencyTables", dataset, options)
 
 test_that("McNemar's Chi-Squared Tests table results match", {
-  table <- results[["results"]][["container_jaspColumn3_jaspColumn1"]][["collection"]][["container_jaspColumn3_jaspColumn1_crossTabChisq"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("", 1, 1, "", 9.45124231840926e-45, 3.68999077623666e-45, "N",
-                                      "McNemar's <unicode><unicode> continuity correction", "McNemar's <unicode><unicode>",
-                                      411, 196.995575221239, 198.867256637168))
+  table <- results[["results"]][["container_jaspColumn3_jaspColumn1"]][["collection"]][["container_jaspColumn3_jaspColumn1_crossTabChisq"]]
+  jaspTools::expect_snapshot_table(table, "mc-nemar-s-chi-squared-tests")
 })
 
 test_that("McNemar's Contingency Tables results match", {
-  table <- results[["results"]][["container_jaspColumn3_jaspColumn1"]][["collection"]][["container_jaspColumn3_jaspColumn1_crossTabMain"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(183, 219, "Negative", 402, 7, 2, "Positive", 9, 190, 221, "Total",
-                                      411))
+  table <- results[["results"]][["container_jaspColumn3_jaspColumn1"]][["collection"]][["container_jaspColumn3_jaspColumn1_crossTabMain"]]
+  jaspTools::expect_snapshot_table(table, "mc-nemar-s-contingency-tables")
 })

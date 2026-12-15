@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Blood Poisoning[counts]": 3,
+      "Did Well[counts]": 7,
+      "Method": "Lister",
+      "total[counts]": 10
+    },
+    {
+      "Blood Poisoning[counts]": 5,
+      "Did Well[counts]": 9,
+      "Method": "Standard",
+      "total[counts]": 14
+    },
+    {
+      "Blood Poisoning[counts]": 8,
+      "Did Well[counts]": 16,
+      "Method": "Total",
+      "total[counts]": 24
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Each cell displays the observed counts"
+    }
+  ],
+  "name": "container_Method_Outcome_crossTabMain",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "Method",
+        "title": "Method",
+        "type": "string"
+      },
+      {
+        "name": "Did Well[counts]",
+        "overTitle": "Outcome",
+        "title": "Did Well",
+        "type": "integer"
+      },
+      {
+        "name": "Blood Poisoning[counts]",
+        "overTitle": "Outcome",
+        "title": "Blood Poisoning",
+        "type": "integer"
+      },
+      {
+        "name": "total[counts]",
+        "title": "Total",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Contingency Tables"
+}

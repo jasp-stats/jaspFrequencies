@@ -1,0 +1,47 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "counts": 2,
+      "group": "Group 1",
+      "proportion": 0.5,
+      "total": 4
+    },
+    {
+      "counts": 3,
+      "group": "Group 2",
+      "proportion": 0.75,
+      "total": 4
+    }
+  ],
+  "footnotes": [],
+  "name": "abTestBayesianDescriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "counts",
+        "title": "Counts",
+        "type": "integer"
+      },
+      {
+        "name": "total",
+        "title": "Total",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}
