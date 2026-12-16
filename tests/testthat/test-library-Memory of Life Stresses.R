@@ -3,18 +3,10 @@ context("Library: Memory of Life Stresses")
 # This test file was auto-generated from a JASP example file.
 # The JASP file is stored in inst/examples/.
 
-libraryExamplePath <- function(filename) {
-  path <- testthat::test_path("..", "..", "inst", "examples", filename)
-  if (file.exists(path))
-    return(path)
-
-  system.file("examples", filename, package = "jaspFrequencies", mustWork = TRUE)
-}
-
 test_that("MultinomialTest (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- libraryExamplePath("Memory of Life Stresses.jasp")
+  jaspFile <- jaspTools::examplePath("Memory of Life Stresses.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::MultinomialTest(
           data = NULL,
@@ -46,7 +38,7 @@ test_that("MultinomialTest (analysis 1) results match", {
 test_that("MultinomialTest (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- libraryExamplePath("Memory of Life Stresses.jasp")
+  jaspFile <- jaspTools::examplePath("Memory of Life Stresses.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::MultinomialTest(
           data = NULL,
