@@ -3,18 +3,10 @@ context("Library: Emily Rosa")
 # This test file was auto-generated from a JASP example file.
 # The JASP file is stored in inst/examples/.
 
-libraryExamplePath <- function(filename) {
-  path <- testthat::test_path("..", "..", "inst", "examples", filename)
-  if (file.exists(path))
-    return(path)
-
-  system.file("examples", filename, package = "jaspFrequencies", mustWork = TRUE)
-}
-
 test_that("BinomialTestBayesian results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- libraryExamplePath("Emily Rosa.jasp")
+  jaspFile <- jaspTools::examplePath("Emily Rosa.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::BinomialTestBayesian(
           data = NULL,

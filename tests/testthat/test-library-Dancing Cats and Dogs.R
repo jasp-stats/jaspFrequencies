@@ -3,18 +3,10 @@ context("Library: Dancing Cats and Dogs")
 # This test file was auto-generated from a JASP example file.
 # The JASP file is stored in inst/examples/.
 
-libraryExamplePath <- function(filename) {
-  path <- testthat::test_path("..", "..", "inst", "examples", filename)
-  if (file.exists(path))
-    return(path)
-
-  system.file("examples", filename, package = "jaspFrequencies", mustWork = TRUE)
-}
-
 test_that("RegressionLogLinear (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- libraryExamplePath("Dancing Cats and Dogs.jasp")
+  jaspFile <- jaspTools::examplePath("Dancing Cats and Dogs.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::RegressionLogLinear(
           data = NULL,
@@ -35,7 +27,7 @@ test_that("RegressionLogLinear (analysis 2) results match", {
 test_that("ContingencyTables (analysis 3) results match", {
 
   # Run the R syntax of analysis 3 of the JASP example file on the data of the file
-  jaspFile <- libraryExamplePath("Dancing Cats and Dogs.jasp")
+  jaspFile <- jaspTools::examplePath("Dancing Cats and Dogs.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspFrequencies::ContingencyTables(
           data = NULL,
