@@ -576,14 +576,16 @@ ContingencyTablesBayesianInternal <- function(jaspResults, dataset = NULL, optio
       message <- gettext("Odd ratio for this model not yet implemented")
       analysisContainer[["contTabBasLogOdds"]]$addFootnote(message)
 
-    } else if(ready){
-      bf.results.g      <- bf.results[[g]]
-      analysisSamples.g <- analysisContainer[["logOddsSamples"]][[g]]
-      result            <- try(.contTabBasOddsRatioSamples(analysisSamples.g, bf.results.g, options))
+    } else {
+      if (ready) {
+        bf.results.g      <- bf.results[[g]]
+        analysisSamples.g <- analysisContainer[["logOddsSamples"]][[g]]
+        result            <- try(.contTabBasOddsRatioSamples(analysisSamples.g, bf.results.g, options))
+      }
+      row[["value[oddsRatio]"]] <- result$median
+      row[["low[oddsRatio]"]]   <- result$lower
+      row[["up[oddsRatio]"]]    <- result$upper
     }
-    row[["value[oddsRatio]"]] <- result$median
-    row[["low[oddsRatio]"]]   <- result$lower
-    row[["up[oddsRatio]"]]    <- result$upper
 
     odds.ratio.rows[[length(odds.ratio.rows) + 1]] <- row
   }
@@ -609,9 +611,12 @@ ContingencyTablesBayesianInternal <- function(jaspResults, dataset = NULL, optio
       row[["low[CramerV]"]]   <- row[["up[CramerV]"]] <- ""
 
       message <- gettext("Cramer's V for this model not yet implemented")
-      analysisContainer[["contTabCramersV"]]$addFootnote(message)
+      analysisContainer[["contTabBasCramersV"]]$addFootnote(message)
+      cv.rows[[length(cv.rows) + 1]] <- row
+      next
+    }
 
-    } else if(ready){
+    if (ready) {
       result <- try({
         BF <- bf.results[[g]]$bfVal
         ch.result <- bf.results[[g]]$post.samples
