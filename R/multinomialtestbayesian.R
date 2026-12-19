@@ -396,12 +396,10 @@ MultinomialTestBayesianInternal <- function(jaspResults, dataset, options, ...) 
   lbeta.xa <- sum(lgamma(alphas + counts)) - lgamma(sum(alphas + counts))
   lbeta.a  <- sum(lgamma(alphas)) - lgamma(sum(alphas))
 
-  # in this case, counts*log(thetas) should be zero, omit to avoid numerical issue with log(0)
-  if (any(rowSums(cbind(thetas, counts)) == 0)) {
-    LogBF10 <- (lbeta.xa-lbeta.a)
-  } else {
-    LogBF10 <- (lbeta.xa-lbeta.a) + (0 - sum(counts * log(thetas)))
-  }
+  # omit zero-count terms so 0 * log(0) contributes 0 rather than NaN,
+  # while keeping theta == 0 with count > 0 as -Inf (LogBF10 = Inf)
+  nonzero <- counts > 0
+  LogBF10 <- (lbeta.xa - lbeta.a) - sum(counts[nonzero] * log(thetas[nonzero]))
 
   BF <- data.frame(LogBF10 = .clean(LogBF10),
                    BF10    = .clean(exp(LogBF10)),

@@ -203,3 +203,54 @@ test_that("Total layer excludes rows without a layer value", {
   table <- snapshotTableNode[["data"]]
   jaspTools::expect_snapshot_table(snapshotTableNode, "total-layer-excludes-rows-without-a-layer-value")
 })
+
+test_that("Hypergeometric sampling model handles Cramer's V and Log Odds Ratio without crashing or overwriting NaN", {
+  options <- jaspTools::analysisOptions("ContingencyTablesBayesian")
+  options$rows <- "facExperim"
+  options$columns <- "contBinom"
+  options$rows.types <- "nominal"
+  options$columns.types <- "nominal"
+  options$samplingModel <- "hypergeometric"
+  options$cramersV <- TRUE
+  options$oddsRatio <- TRUE
+
+  results <- jaspTools::runAnalysis("ContingencyTablesBayesian", "test.csv", options)
+  coll <- results[["results"]][["container_facExperim_contBinom"]][["collection"]]
+
+  cvTable <- coll[["container_facExperim_contBinom_contTabBasCramersV"]]
+  expect_equal(cvTable[["status"]], "complete")
+  expect_equal(cvTable[["data"]][[1]][["value[CramerV]"]], "NaN")
+  expect_equal(cvTable[["data"]][[1]][["low[CramerV]"]], "")
+  expect_equal(cvTable[["data"]][[1]][["up[CramerV]"]], "")
+  expect_equal(cvTable[["footnotes"]][[1]][["text"]], "Cramer's V for this model not yet implemented")
+
+  orTable <- coll[["container_facExperim_contBinom_contTabBasLogOdds"]]
+  expect_equal(orTable[["status"]], "complete")
+  expect_equal(orTable[["data"]][[1]][["value[oddsRatio]"]], "NaN")
+  expect_equal(orTable[["data"]][[1]][["low[oddsRatio]"]], "")
+  expect_equal(orTable[["data"]][[1]][["up[oddsRatio]"]], "")
+  expect_equal(orTable[["footnotes"]][[1]][["text"]], "Odd ratio for this model not yet implemented")
+})
+
+test_that("Hypergeometric sampling model with layers handles Cramer's V across all rows", {
+  options <- jaspTools::analysisOptions("ContingencyTablesBayesian")
+  options$rows <- "facExperim"
+  options$columns <- "contBinom"
+  options$rows.types <- "nominal"
+  options$columns.types <- "nominal"
+  options$layers <- list(list(name = "Layer 1", variables = "facGender"))
+  options$samplingModel <- "hypergeometric"
+  options$cramersV <- TRUE
+
+  results <- jaspTools::runAnalysis("ContingencyTablesBayesian", "test.csv", options)
+  cvTable <- results[["results"]][["container_facExperim_contBinom"]][["collection"]][["container_facExperim_contBinom_contTabBasCramersV"]]
+
+  expect_equal(cvTable[["status"]], "complete")
+  expect_length(cvTable[["data"]], 3)
+  for (row in cvTable[["data"]]) {
+    expect_equal(row[["value[CramerV]"]], "NaN")
+    expect_equal(row[["low[CramerV]"]], "")
+    expect_equal(row[["up[CramerV]"]], "")
+  }
+  expect_equal(cvTable[["footnotes"]][[1]][["text"]], "Cramer's V for this model not yet implemented")
+})
