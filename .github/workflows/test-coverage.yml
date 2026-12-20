@@ -9,7 +9,7 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
     paths: ['**.R', '**.qml', '**.js', 'tests/**', '**.c', '**.cpp', '**.h', '**.hpp',
-            'DESCRIPTION', 'NAMESPACE', 'MAKEVARS', 'MAKEVARS.win']
+            'DESCRIPTION', 'NAMESPACE', 'MAKEVARS', 'MAKEVARS.win', '**.yml']
 
 jobs:
   coverage:
