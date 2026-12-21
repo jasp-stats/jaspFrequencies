@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-02-12 11:09+0000\n"
-"Last-Translator: Jose Ramon Rueda <joseramon.rueda@ehu.eus>\n"
+"PO-Revision-Date: 2026-12-22 09:51+0000\n"
+"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
 "jaspfrequencies-qml/eu/>\n"
 "Language: eu\n"
@@ -9,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Qt-Contexts: true\n"
 
 msgctxt "Description|"
@@ -312,7 +313,6 @@ msgctxt "ContingencyTables|"
 msgid "χ² continuity correction"
 msgstr "χ² jarraitutasun-zuzenketa"
 
-#, fuzzy
 msgctxt "ContingencyTables|"
 msgid "Likelihood ratio"
 msgstr "Egiaztasun ratioa"
@@ -413,10 +413,9 @@ msgctxt "ContingencyTables|"
 msgid "Less than"
 msgstr "Baino gutxiago"
 
-#, fuzzy
 msgctxt "ContingencyTables|"
 msgid "Z-Test"
-msgstr "Z-Test"
+msgstr "Z-Proba"
 
 msgctxt "ContingencyTables|"
 msgid "Compare column proportions"
@@ -774,10 +773,9 @@ msgctxt "RegressionLogLinearBayesian|"
 msgid "Scale"
 msgstr "Eskala"
 
-#, fuzzy
 msgctxt "RegressionLogLinearBayesian|"
 msgid "Model Cut-offs"
-msgstr "Ereduaren Mozketak"
+msgstr "Ereduaren Mozketa-puntuak"
 
 msgctxt "RegressionLogLinearBayesian|"
 msgid "Display best"
@@ -923,10 +921,9 @@ msgctxt "MultinomialTestBayesian|"
 msgid "Custom expected proportions"
 msgstr "Espero diren proportzio pertsonalizatuak"
 
-#, fuzzy
 msgctxt "Description|"
 msgid "Informed Multinomial Test"
-msgstr "Informatutako Multinomial Testa"
+msgstr "Informatutako Multinomial Proba"
 
 msgctxt "Description|"
 msgid "Informed Bayesian Multinomial Test"
@@ -956,19 +953,17 @@ msgctxt "InformedBinomialTestBayesian|"
 msgid "Bayes Factor Comparison"
 msgstr "Bayes Faktorearen Konparaketa"
 
-#, fuzzy
 msgctxt "InformedBinomialTestBayesian|"
 msgid "Encompassing"
-msgstr "Inguruan"
+msgstr "Barne hartzen duena"
 
 msgctxt "InformedBinomialTestBayesian|"
 msgid "Null"
 msgstr "Nulua"
 
-#, fuzzy
 msgctxt "InformedBinomialTestBayesian|"
 msgid "vs."
-msgstr "vs."
+msgstr "aurka (vs)."
 
 msgctxt "InformedBinomialTestBayesian|"
 msgid "Table"
@@ -1052,10 +1047,9 @@ msgctxt "InformedBinomialTestBayesian|"
 msgid "Burnin (MCMC)"
 msgstr "Burnin (MCMC)"
 
-#, fuzzy
 msgctxt "InformedBinomialTestBayesian|"
 msgid "Iterations (MCMC)"
-msgstr "Iterazioen (MCMC)"
+msgstr "Iterazioak (MCMC)"
 
 msgctxt "InformedBinomialTestBayesian|"
 msgid "Maximum samples (bridgesampling)"
@@ -1073,19 +1067,17 @@ msgctxt "InformedMultinomialTestBayesian|"
 msgid "Bayes Factor Comparison"
 msgstr "Bayes faktorearen konparaketa"
 
-#, fuzzy
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Encompassing"
-msgstr "Inguruan"
+msgstr "Barne hartzen duena"
 
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Null"
 msgstr "Nulua"
 
-#, fuzzy
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "vs."
-msgstr "vs."
+msgstr "aurka (vs)."
 
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Table"
@@ -1161,7 +1153,6 @@ msgctxt "InformedMultinomialTestBayesian|"
 msgid "Estimation settings"
 msgstr "Estimazio-ezarpenak"
 
-#, fuzzy
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Burnin (MCMC)"
 msgstr "Burnin (MCMC)"
@@ -1218,10 +1209,9 @@ msgctxt "InformedBinomialTestBayesian|"
 msgid "Null model"
 msgstr "Eredu nulua"
 
-#, fuzzy
 msgctxt "InformedBinomialTestBayesian|"
 msgid "Encompassing model"
-msgstr "Inguruko??? eredua"
+msgstr "Barne hartzen duena"
 
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Sequential analysis plot"
@@ -1231,10 +1221,9 @@ msgctxt "InformedMultinomialTestBayesian|"
 msgid "Bayes factors"
 msgstr "Bayes faktoreak"
 
-#, fuzzy
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Posterior probability"
-msgstr "Atzeko ¿ondorengo? probabilitatea"
+msgstr "Ondorengo probabilitatea"
 
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Prior Distribution"
@@ -1264,10 +1253,9 @@ msgctxt "InformedMultinomialTestBayesian|"
 msgid "Null model"
 msgstr "Eredu nulua"
 
-#, fuzzy
 msgctxt "InformedMultinomialTestBayesian|"
 msgid "Encompassing model"
-msgstr "Eredu inguratzailea ????"
+msgstr "Barne hartzen duena"
 
 msgctxt "ContingencyTables|"
 msgid "Observed"
