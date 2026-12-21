@@ -2,585 +2,625 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspFrequencies 0.95.0\n"
 "POT-Creation-Date: 2026-12-12 03:34\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 09:51+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspfrequencies-r/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Bayesian A/B Test"
-msgstr ""
+msgstr "Bayesi A/B-test"
 
 msgid "Models"
-msgstr ""
+msgstr "Mudelid"
 
 msgid "P(M)"
-msgstr ""
+msgstr "P(M)"
 
 msgid "P(M|data)"
-msgstr ""
+msgstr "P(M|andmed)"
 
 msgid ""
 "A positive log odds ratio means that the success rate in Group 2 is higher "
 "than in Group 1."
 msgstr ""
+"Positiivne logaritmitud šansside suhe tähendab, et õnnestumiste määr on "
+"rühmas 2 suurem kui rühmas 1."
 
 msgid "Log odds ratio = 0"
-msgstr ""
+msgstr "Logaritmitud šansside suhe = 0"
 
 msgid "Log odds ratio > 0"
-msgstr ""
+msgstr "Logaritmitud šansside suhe > 0"
 
 msgid "Log odds ratio < 0"
-msgstr ""
+msgstr "Logaritmitud šansside suhe < 0"
 
 msgid "Log odds ratio %s 0"
-msgstr ""
+msgstr "Logaritmitud šansside suhe %s 0"
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Kirjeldav statistika"
 
 msgid "Counts"
-msgstr ""
+msgstr "Arv"
 
 msgid "Total"
-msgstr ""
+msgstr "Kokku"
 
 msgid "Proportion"
-msgstr ""
+msgstr "Osakaal"
 
 msgid "Group 1"
-msgstr ""
+msgstr "Rühm 1"
 
 msgid "Group 2"
-msgstr ""
+msgstr "Rühm 2"
 
 msgid "Prior and Posterior"
-msgstr ""
+msgstr "Eel- ja järeljaotus"
 
 msgid "Sequential Analysis"
-msgstr ""
+msgstr "Sekventsiaalanalüüs"
 
 msgid "Bayes Factor Robustness Check"
-msgstr ""
+msgstr "Bayesi faktori robustsuse kontroll"
 
 msgid "Prior"
-msgstr ""
+msgstr "Eeljaotus"
 
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "Posterior Probability"
-msgstr ""
+msgstr "Järeltõenäosus"
 
 msgid "P(%1$s | data) = %2$.3f"
-msgstr ""
+msgstr "P(%1$s | andmed) = %2$.3f"
 
 msgid "Cannot test the hypothesis that the test value is greater than 1."
-msgstr ""
+msgstr "Hüpoteesi, et testväärtus on suurem kui 1, ei saa testida."
 
 msgid "Cannot test the hypothesis that the test value is less than 0."
-msgstr ""
+msgstr "Hüpoteesi, et testväärtus on väiksem kui 0, ei saa testida."
 
 msgid "Binomial Test"
-msgstr ""
+msgstr "Binoomtest"
 
 msgid "Variable"
-msgstr ""
+msgstr "Tunnus"
 
 msgid "Level"
-msgstr ""
+msgstr "Tase"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "VS-MPR"
-msgstr ""
+msgstr "VS-MPR"
 
 msgid "Lower"
-msgstr ""
+msgstr "Alumine"
 
 msgid "%s%% CI for Proportion"
-msgstr ""
+msgstr "Osakaalu %s%% CI"
 
 msgid "Upper"
-msgstr ""
+msgstr "Ülemine"
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that the proportion is "
 "less than %s."
 msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et osakaal on väiksem kui "
+"%s."
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that the proportion is "
 "greater than %s."
 msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et osakaal on suurem kui "
+"%s."
 
 msgid "Proportions tested against value: %s."
-msgstr ""
+msgstr "Osakaale testiti väärtuse %s suhtes."
 
 msgid "Descriptives Plots"
-msgstr ""
+msgstr "Kirjeldavad graafikud"
 
 msgid "Bayesian Binomial Test"
-msgstr ""
+msgstr "Bayesi binoomtest"
 
 msgid ""
 "%1$s The shape of the prior distribution under the alternative hypothesis is "
 "specified by Beta(%2$s, %3$s)."
 msgstr ""
+"%1$s Eeljaotuse kuju alternatiivse hüpoteesi korral on määratud jaotusega "
+"Beta(%2$s, %3$s)."
 
 msgid "Inferential Plots"
-msgstr ""
+msgstr "Järeldavad graafikud"
 
 msgid "Population proportion"
-msgstr ""
+msgstr "Üldkogumi osakaal"
 
 msgid "One or more Bayes factors cannot be computed"
-msgstr ""
+msgstr "Ühte või mitut Bayesi faktorit ei saa arvutada"
 
 msgid "One or more Bayes factors are infinite"
-msgstr ""
+msgstr "Üks või mitu Bayesi faktorit on lõpmatud"
 
 msgid "Undefined hypothesis"
-msgstr ""
+msgstr "Määramata hüpotees"
 
 msgid "Contingency Tables"
-msgstr ""
+msgstr "Risttabelid"
 
 msgid "Chi-Squared Tests"
-msgstr ""
+msgstr "Hii-ruut-testid"
 
 msgid ""
 "Vovk-Sellke Maximum  <em>p</em>-Ratio: Based the <em>p</em>-value,\n"
 "      the maximum possible odds in favor of H%1$s over H%2$s equals %3$s\n"
 "      (Sellke, Bayarri, & Berger, 2001)."
 msgstr ""
+"Vovk-Sellke maksimaalne <em>p</em>-suhe: <em>p</em>-väärtuse põhjal\n"
+"      on suurimad võimalikud šansid H%1$s kasuks võrreldes H%2$s-ga %3$s\n"
+"      (Sellke, Bayarri ja Berger, 2001)."
 
 msgid "Continuity correction is available only for 2x2 tables."
-msgstr ""
+msgstr "Pidevuskorrektsioon on saadaval ainult 2x2 tabelite puhul."
 
 msgid "McNemar's test is available only for 2x2 tables."
-msgstr ""
+msgstr "McNemari test on saadaval ainult 2x2 tabelite puhul."
 
 msgid "Log Odds Ratio"
-msgstr ""
+msgstr "Logaritmitud šansside suhe"
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "Šansside suhe"
 
 msgid "%.0f%% Confidence Intervals"
-msgstr ""
+msgstr "%.0f%% usaldusvahemikud"
 
 msgid "Nominal"
-msgstr ""
+msgstr "Nominaalne"
 
 msgid "Ordinal Gamma"
-msgstr ""
+msgstr "Ordinaalne gamma"
 
 msgid "95%% Confidence Intervals"
-msgstr ""
+msgstr "95%% usaldusvahemikud"
 
 msgid "Gamma"
-msgstr ""
+msgstr "Gamma"
 
 msgid "Standard Error"
-msgstr ""
+msgstr "Standardviga"
 
 msgid "Kendall's Tau-b"
-msgstr ""
+msgstr "Kendalli tau-b"
 
 msgid "Z"
-msgstr ""
+msgstr "Z"
 
 msgid "VS-MPR%s"
-msgstr ""
+msgstr "VS-MPR%s"
 
 msgid "Value"
-msgstr ""
+msgstr "Väärtus"
 
 msgid "df"
-msgstr ""
+msgstr "df"
 
 msgid "Expected count"
-msgstr ""
+msgstr "Oodatav sagedus"
 
 msgid "%% within row"
-msgstr ""
+msgstr "%% reas"
 
 msgid "%% within column"
-msgstr ""
+msgstr "%% veerus"
 
 msgid "%% of total"
-msgstr ""
+msgstr "%% kogusummast"
 
 msgid "Unstandardized residuals"
-msgstr ""
+msgstr "Standardimata jäägid"
 
 msgid "Pearson residuals"
-msgstr ""
+msgstr "Pearsoni jäägid"
 
 msgid "Standardized residuals"
-msgstr ""
+msgstr "Standarditud jäägid"
 
 msgid "Contingency coefficient"
-msgstr ""
+msgstr "Kontingentsuskordaja"
 
 msgid "Phi-coefficient"
-msgstr ""
+msgstr "Phi-kordaja"
 
 msgid "Cramer's V"
-msgstr ""
+msgstr "Crameri V"
 
 msgid "Phi coefficient is only available for 2 by 2 contingency Tables"
-msgstr ""
+msgstr "Phi-kordaja on saadaval ainult 2 x 2 risttabelite puhul"
 
 msgid ""
 "Value could not be calculated - At least one row or column contains all zeros"
 msgstr ""
+"Väärtust ei saanud arvutada – vähemalt üks rida või veerg koosneb ainult "
+"nullidest"
 
 msgid "Lambda (rows)"
-msgstr ""
+msgstr "Lambda (read)"
 
 msgid "Lambda (columns)"
-msgstr ""
+msgstr "Lambda (veerud)"
 
 msgid "Lambda (symmetric)"
-msgstr ""
+msgstr "Lambda (sümmeetriline)"
 
 msgid ""
 "Odds ratio indicates the following: <br> (Ratio > 1): Group <em>%1$s</em> is "
 "more likely in group <em>%2$s</em><br>(Ratio < 1): Group <em>%1$s</em> is "
 "less likely in group <em>%2$s</em>"
 msgstr ""
+"Šansside suhe näitab järgmist: <br> (Suhe > 1): rühm <em>%1$s</em> on rühmas "
+"<em>%2$s</em> tõenäolisem<br>(Suhe < 1): rühm <em>%1$s</em> on rühmas <em>"
+"%2$s</em> vähem tõenäoline"
 
 msgid ""
 "Log odds ratio indicates the following:<br>(Ratio > 0): Group <em>%1$s</em> "
 "is more likely in group <em>%2$s</em> <br>(Ratio < 0): Group <em>%1$s</em> "
 "is less likely in group <em>%2$s</em>"
 msgstr ""
+"Logaritmitud šansside suhe näitab järgmist:<br>(Suhe > 0): rühm <em>%1$s</"
+"em> on rühmas <em>%2$s</em> tõenäolisem <br>(Suhe < 0): rühm <em>%1$s</em> "
+"on rühmas <em>%2$s</em> vähem tõenäoline"
 
 msgid "is less than"
-msgstr ""
+msgstr "on väiksem kui"
 
 msgid "is greater than"
-msgstr ""
+msgstr "on suurem kui"
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that group <em>%1$s</em> "
 "%2$s <em>%3$s</em>."
 msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et rühm <em>%1$s</em> "
+"%2$s <em>%3$s</em>."
 
 msgid "Each cell displays the observed counts"
-msgstr ""
+msgstr "Igas lahtris kuvatakse vaadeldud sagedused"
 
 msgid "Each cell displays the expected counts"
-msgstr ""
+msgstr "Igas lahtris kuvatakse oodatavad sagedused"
 
 msgid "Each cell displays the row percentages"
-msgstr ""
+msgstr "Igas lahtris kuvatakse reaprotsendid"
 
 msgid "Each cell displays column percentages"
-msgstr ""
+msgstr "Igas lahtris kuvatakse veeruprotsendid"
 
 msgid "Each cell displays total percentages"
-msgstr ""
+msgstr "Igas lahtris kuvatakse protsendid kogusummast"
 
 msgid "Each cell displays unstandardized residuals"
-msgstr ""
+msgstr "Igas lahtris kuvatakse standardimata jäägid"
 
 msgid "Each cell displays Pearson residuals"
-msgstr ""
+msgstr "Igas lahtris kuvatakse Pearsoni jäägid"
 
 msgid "Each cell displays standardized residuals"
-msgstr ""
+msgstr "Igas lahtris kuvatakse standarditud jäägid"
 
 msgid "Count"
-msgstr ""
+msgstr "Arv"
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid ""
 "%s could not be calculated - At least one row or column contains all zeros"
 msgstr ""
+"%s ei saanud arvutada – vähemalt üks rida või veerg koosneb ainult nullidest"
 
 msgid "%s continuity correction"
-msgstr ""
+msgstr "%s pidevuskorrektsiooniga"
 
 msgid "McNemar's %s continuity correction"
-msgstr ""
+msgstr "McNemari %s pidevuskorrektsiooniga"
 
 msgid "Likelihood ratio"
-msgstr ""
+msgstr "Tõepärasuhe"
 
 msgid "Odds ratio restricted to 2 x 2 tables"
-msgstr ""
+msgstr "Šansside suhe on piiratud 2 x 2 tabelitega"
 
 msgid "Fisher's exact test"
-msgstr ""
+msgstr "Fisheri täpne test"
 
 msgid "Bayesian Contingency Tables Tests"
-msgstr ""
+msgstr "Bayesi risttabelite testid"
 
 msgid "%.0f%% Credible Interval"
-msgstr ""
+msgstr "%.0f%% usutavusvahemik"
 
 msgid "Log Odds Ratio Plots"
-msgstr ""
+msgstr "Logaritmitud šansside suhte graafikud"
 
 msgid "Odds ratio restricted to 2 x 2 analyses"
-msgstr ""
+msgstr "Šansside suhe on piiratud 2 x 2 analüüsidega"
 
 msgid "Odds ratio for this model not yet implemented"
-msgstr ""
+msgstr "Selle mudeli šansside suhet pole veel realiseeritud"
 
 msgid "The Bayes factor is undefined"
-msgstr ""
+msgstr "Bayesi faktor on määramata"
 
 msgid "The Bayes factor is too small"
-msgstr ""
+msgstr "Bayesi faktor on liiga väike"
 
 msgid "The Bayes factor is infinite"
-msgstr ""
+msgstr "Bayesi faktor on lõpmatu"
 
 msgid "median Log OR ="
-msgstr ""
+msgstr "logaritmitud OR mediaan ="
 
 msgid "Poisson"
-msgstr ""
+msgstr "Poisson"
 
 msgid "Joint multinomial"
-msgstr ""
+msgstr "Ühine multinomiaalne"
 
 msgid "Independent multinomial"
-msgstr ""
+msgstr "Sõltumatu multinomiaalne"
 
 msgid "Hypergeometric"
-msgstr ""
+msgstr "Hüpergeomeetriline jaotus"
 
 msgid "Hypergeometric contingency tables test restricted to 2 x 2 tables"
-msgstr ""
+msgstr "Hüpergeomeetriline risttabelite test on piiratud 2 x 2 tabelitega"
 
 msgid "Proportion test restricted to 2 x 2 tables"
-msgstr ""
+msgstr "Osakaalude test on piiratud 2 x 2 tabelitega"
 
 msgid "is not equal to"
-msgstr ""
+msgstr "ei võrdu"
 
 msgid "Invalid sampling model selected"
-msgstr ""
+msgstr "Valitud on vigane valikumudel"
 
 msgid "Odds ratio"
-msgstr ""
+msgstr "Šansside suhe"
 
 msgid "Odd ratio for this model not yet implemented"
-msgstr ""
+msgstr "Selle mudeli šansside suhet pole veel realiseeritud"
 
 msgid "Cramer's V for this model not yet implemented"
-msgstr ""
+msgstr "Selle mudeli Crameri V-d pole veel realiseeritud"
 
 msgid "Posterior"
-msgstr ""
+msgstr "Järeljaotus"
 
 msgid ""
 "The `Success` must have two levels if the `Sample Size` is not specified."
 msgstr ""
+"Kui `Valimi maht` pole määratud, peab tunnusel `Õnnestumised` olema kaks "
+"taset."
 
 msgid "Invalid successes: variable must contain only integer values."
 msgstr ""
+"Vigased õnnestumised: tunnus peab sisaldama ainult täisarvulisi väärtusi."
 
 msgid "Invalid sample size: variable must contain only integer values."
-msgstr ""
+msgstr "Vigane valimi maht: tunnus peab sisaldama ainult täisarvulisi väärtusi."
 
 msgid "Sample size must be larger then the number of successes."
-msgstr ""
+msgstr "Valimi maht peab olema suurem kui õnnestumiste arv."
 
 msgid ""
 "Factor must contain unique levels that map the successes to sample size."
 msgstr ""
+"Faktoril peavad olema unikaalsed tasemed, mis seovad õnnestumised valimi "
+"mahuga."
 
 msgid "Performing sequential analysis."
-msgstr ""
+msgstr "Sekventsiaalanalüüsi tegemine."
 
 msgid "Observed counts"
-msgstr ""
+msgstr "Vaadeldud sagedused"
 
 msgid "Observed proportions"
-msgstr ""
+msgstr "Vaadeldud osakaalud"
 
 msgid "Sample size"
-msgstr ""
+msgstr "Valimi maht"
 
 msgid "Descriptives plot"
-msgstr ""
+msgstr "Kirjeldav graafik"
 
 msgid "Unrestricted posterior plot"
-msgstr ""
+msgstr "Piiranguteta järeljaotuse graafik"
 
 msgid "Sequential analysis"
-msgstr ""
+msgstr "Sekventsiaalanalüüs"
 
 msgid "At least two models need to be specified."
-msgstr ""
+msgstr "Määrata tuleb vähemalt kaks mudelit."
 
 msgid "vs."
-msgstr ""
+msgstr "vs"
 
 msgid "Observed"
-msgstr ""
+msgstr "Vaadeldud"
 
 msgid "Estimated"
-msgstr ""
+msgstr "Hinnatud"
 
 msgid "Proportions"
-msgstr ""
+msgstr "Osakaalud"
 
 msgid ""
 "Prior model probability input for the '%1$s' hypothesis (%2$s) could not be "
 "parsed into a positive number. Please, check the input."
 msgstr ""
+"Hüpoteesi '%1$s' mudeli eeltõenäosuse sisendit (%2$s) ei saanud tõlgendada "
+"positiivse arvuna. Kontrollige sisendit."
 
 msgid "Bayesian evaluation of %1$s order constraints"
-msgstr ""
+msgstr "%1$s järjestuspiirangu Bayesi hindamine"
 
 msgid "BF%1$s%2$s"
-msgstr ""
+msgstr "BF%1$s%2$s"
 
 msgid "Log(BF%1$s%2$s)"
-msgstr ""
+msgstr "Log(BF%1$s%2$s)"
 
 msgid "Log marglik"
-msgstr ""
+msgstr "Log marg. tõepära"
 
 msgid "Error"
-msgstr ""
+msgstr "Viga"
 
 msgid "Error %%"
-msgstr ""
+msgstr "Viga %%"
 
 msgid "P(M|Data)"
-msgstr ""
+msgstr "P(M|andmed)"
 
 msgid "BF<sub>M</sub>"
-msgstr ""
+msgstr "BF<sub>M</sub>"
 
 msgid ""
 "Please double check if the factor level names in the 'Order Restricted "
 "Hypotheses' section match the factor levels in your data set."
 msgstr ""
+"Kontrollige, kas jaotise 'Järjestuspiirangutega hüpoteesid' faktori tasemete "
+"nimed vastavad teie andmestiku faktori tasemetele."
 
 msgid ""
 "Model in each row (denoted as '1') is compared to the %1$s (denoted as 0)."
 msgstr ""
+"Iga rea mudelit (tähistatud '1') võrreldakse mudeliga %1$s (tähistatud 0)."
 
 msgid ""
 "Specify informed hypothesis tests in the `Order Restricted Hypotheses` "
 "section."
 msgstr ""
+"Määrake informatiivsete hüpoteeside testid jaotises `Järjestuspiirangutega "
+"hüpoteesid`."
 
 msgid "Expected counts not supported without observed counts."
-msgstr ""
+msgstr "Oodatavad sagedused ei ole ilma vaadeldud sagedusteta toetatud."
 
 msgid "No expected counts entered."
-msgstr ""
+msgstr "Oodatavaid sagedusi pole sisestatud."
 
 msgid ""
 "Invalid counts: variable does not match the number of levels of the factor. "
 "When counts are specified, each row of the data set must represent a unique "
 "level of the factor."
 msgstr ""
+"Vigased sagedused: tunnus ei vasta faktori tasemete arvule. Kui sagedused on "
+"määratud, peab andmestiku iga rida esindama faktori unikaalset taset."
 
 msgid ""
 "Invalid expected counts: variable does not match the number of levels of the "
 "factor."
-msgstr ""
+msgstr "Vigased oodatavad sagedused: tunnus ei vasta faktori tasemete arvule."
 
 msgid "Invalid counts: variable must contain only integer values."
-msgstr ""
+msgstr "Vigased sagedused: tunnus peab sisaldama ainult täisarvulisi väärtusi."
 
 msgid "Invalid counts: less than 1 observation."
-msgstr ""
+msgstr "Vigased sagedused: vähem kui 1 vaatlus."
 
 msgid "Invalid counts: maximum value (10e7) exceeded."
-msgstr ""
+msgstr "Vigased sagedused: maksimaalne väärtus (10e7) on ületatud."
 
 msgid "Confidence intervals are based on independent binomial distributions."
-msgstr ""
+msgstr "Usaldusvahemikud põhinevad sõltumatutel binoomjaotustel."
 
 msgid "Could not compute confidence intervals."
-msgstr ""
+msgstr "Usaldusvahemikke ei õnnestunud arvutada."
 
 msgid "Factor"
-msgstr ""
+msgstr "Faktor"
 
 msgid "Expected: %s"
-msgstr ""
+msgstr "Oodatav: %s"
 
 msgid "Expected"
-msgstr ""
+msgstr "Oodatav"
 
 msgid "%s%% Confidence Interval"
-msgstr ""
+msgstr "%s%% usaldusvahemik"
 
 msgid "Descriptives Plot"
-msgstr ""
+msgstr "Kirjeldav graafik"
 
 msgid "Bayesian Multinomial Test"
-msgstr ""
+msgstr "Bayesi multinomiaaltest"
 
 msgid "Levels"
-msgstr ""
+msgstr "Tasemed"
 
 msgid "Credible"
-msgstr ""
+msgstr "Usutavus"
 
 msgid ""
 "Credible intervals are based on independent binomial distributions with flat "
 "priors."
 msgstr ""
+"Usutavusvahemikud põhinevad ühtlase eeljaotusega sõltumatutel "
+"binoomjaotustel."
 
 msgid "Confidence"
-msgstr ""
+msgstr "Usaldusnivoo"
 
 msgid "%1$s%% %2$s Interval"
-msgstr ""
+msgstr "%1$s%% %2$svahemik"
 
 msgid "Could not compute %s Intervals."
-msgstr ""
+msgstr "%svahemikke ei õnnestunud arvutada."
 
 msgid "Observed Counts"
-msgstr ""
+msgstr "Vaadeldud sagedused"
 
 msgid "Observed Proportions"
-msgstr ""
+msgstr "Vaadeldud osakaalud"
 
 msgid "(Intercept)"
-msgstr ""
+msgstr "(Vabaliige)"
 
 msgid "ANOVA"
-msgstr ""
+msgstr "ANOVA"
 
 msgid "Deviance"
-msgstr ""
+msgstr "Hälbimus"
 
 msgid "Residual df"
-msgstr ""
+msgstr "Jääkide df"
 
 msgid "Residual Deviance"
-msgstr ""
+msgstr "Jääkhälbimus"
 
 msgid "Coefficients"
-msgstr ""
+msgstr "Kordajad"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Hinnang"
 
 msgid "%s%% Confidence Intervals"
-msgstr ""
+msgstr "%s%% usaldusvahemikud"
 
 msgid ""
 "Vovk-Sellke Maximum <em>p</em>-Ratio: Based the <em>p</em>-value, \n"
@@ -588,71 +628,83 @@ msgid ""
 "1/(-e <em>p</em> log(<em>p</em>)) for <em>p</em> %3$s .37 \n"
 "(Sellke, Bayarri, & Berger, 2001)."
 msgstr ""
+"Vovk-Sellke maksimaalne <em>p</em>-suhe: <em>p</em>-väärtuse põhjal \n"
+"on suurimad võimalikud šansid H%1$s kasuks võrreldes H%2$s-ga \n"
+"1/(-e <em>p</em> log(<em>p</em>)), kui <em>p</em> %3$s 0,37 \n"
+"(Sellke, Bayarri ja Berger, 2001)."
 
 msgid "variables cannot be read"
-msgstr ""
+msgstr "tunnuseid ei saa lugeda"
 
 msgid ""
 "Cannot compute the results; a numerical error occurred during sampling. Try "
 "to change (e.g., simplify) the model or adjust priors."
 msgstr ""
+"Tulemusi ei saa arvutada; väljavõtmisel tekkis numbriline viga. Proovige "
+"mudelit muuta (nt lihtsustada) või kohandada eeljaotusi."
 
 msgid ""
 "R package 'conting' error: %s <br> It is possible that a numerical error "
 "occured during sampling. Try to change (e.g., simplify) the model, adjust "
 "priors, change seed, or change the number of MCMC samples."
 msgstr ""
+"R-paketi 'conting' viga: %s <br> Võimalik, et väljavõtmisel tekkis "
+"numbriline viga. Proovige mudelit muuta (nt lihtsustada), kohandada "
+"eeljaotusi, muuta seemet või muuta MCMC-väljavõtete arvu."
 
 msgid "R Package error: Cannot retrieve table probabilities"
-msgstr ""
+msgstr "R-paketi viga: tabeli tõenäosusi ei saa leida"
 
 msgid "Total number of models visited = %i"
-msgstr ""
+msgstr "Läbitud mudelite koguarv = %i"
 
 msgid "Submodel specified is not within possible submodels"
-msgstr ""
+msgstr "Määratud alammudel ei kuulu võimalike alammudelite hulka"
 
 msgid "<em>Model formula:</em>"
-msgstr ""
+msgstr "<em>Mudeli valem:</em>"
 
 msgid "<em>Posterior model probability =</em>"
-msgstr ""
+msgstr "<em>Mudeli järeltõenäosus =</em>"
 
 msgid ""
 "R package 'conting' error: %s <br> The submodel may be visited too rarely "
 "after the burn-in. Try to increase the number of MCMC samples or change the "
 "seed."
 msgstr ""
+"R-paketi 'conting' viga: %s <br> Võimalik, et alammudelit külastatakse "
+"pärast sissetöötamist liiga harva. Proovige suurendada MCMC-väljavõtete arvu "
+"või muuta seemet."
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Mudelite võrdlus"
 
 msgid "BF<sub>10</sub>"
-msgstr ""
+msgstr "BF<sub>10</sub>"
 
 msgid "BF<sub>01</sub>"
-msgstr ""
+msgstr "BF<sub>01</sub>"
 
 msgid "Log(BF<sub>10</sub>)"
-msgstr ""
+msgstr "Log(BF<sub>10</sub>)"
 
 msgid "Posterior Summary Statistics"
-msgstr ""
+msgstr "Järeljaotuse kokkuvõtlikud statistikud"
 
 msgid "P(incl|data)"
-msgstr ""
+msgstr "P(incl|andmed)"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "Variance"
-msgstr ""
+msgstr "Dispersioon"
 
 msgid "%s%% Credible intervals"
-msgstr ""
+msgstr "%s%% usutavusvahemikud"
 
 msgid "Posterior Summary Statistics For Submodel %s"
-msgstr ""
+msgstr "Alammudeli %s järeljaotuse kokkuvõtlikud statistikud"
 
 msgid "%.0f%% Credible intervals"
-msgstr ""
+msgstr "%.0f%% usutavusvahemikud"
