@@ -2,8 +2,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspFrequencies 0.15.0\n"
 "POT-Creation-Date: 2026-12-12 03:34\n"
-"PO-Revision-Date: 2026-02-12 11:09+0000\n"
-"Last-Translator: Jose Ramon Rueda <joseramon.rueda@ehu.eus>\n"
+"PO-Revision-Date: 2026-12-22 09:51+0000\n"
+"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
 "jaspfrequencies-r/eu/>\n"
 "Language: eu\n"
@@ -11,11 +12,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
-#, fuzzy
 msgid "Bayesian A/B Test"
-msgstr "A/B proba bayesiarra"
+msgstr "A/B proba bayestarra"
 
 msgid "Models"
 msgstr "Modeloak"
@@ -42,7 +42,6 @@ msgstr "Log odds ratioa > 0"
 msgid "Log odds ratio < 0"
 msgstr "Log odds ratioa < 0"
 
-#, fuzzy
 msgid "Log odds ratio %s 0"
 msgstr "%s 0 log odds ratioa"
 
@@ -135,7 +134,7 @@ msgid "Proportions tested against value: %s."
 msgstr "Balioaren arabera probatutako proportzioak: %s."
 
 msgid "Descriptives Plots"
-msgstr "Deskribapen grafikoak"
+msgstr "Grafiko Deskriptiboak"
 
 msgid "Bayesian Binomial Test"
 msgstr "Bayesiar Binomial Testa"
@@ -168,22 +167,20 @@ msgstr "Kontingentzia-taulak"
 msgid "Chi-Squared Tests"
 msgstr "Chi-karratu-probak"
 
-#, fuzzy
 msgid ""
 "Vovk-Sellke Maximum  <em>p</em>-Ratio: Based the <em>p</em>-value,\n"
 "      the maximum possible odds in favor of H%1$s over H%2$s equals %3$s\n"
 "      (Sellke, Bayarri, & Berger, 2001)."
 msgstr ""
-"Vovk-Sellke Maximum  <em>p</em>-Ratio: Based the <em>p</em>-value,\n"
-"      the maximum possible odds in favor of H%1$s over H%2$s equals %3$s\n"
-"      (Sellke, Bayarri, & Berger, 2001)."
+"Vovk-Sellke-ren Maximoa  <em>p>/em>-Ratio : <em>p>/em>-balioan oinarrituta,\n"
+"       odds maximo posiblea H%1$saren alde H%2$s-ekin konparaturik 3$s da\n"
+"      (Sellke, Bayarri eta Berger, 2001)."
 
 msgid "Continuity correction is available only for 2x2 tables."
 msgstr "Jarraitutasun-zuzenketa 2x2 tauletarako bakarrik dago eskuragarri."
 
-#, fuzzy
 msgid "McNemar's test is available only for 2x2 tables."
-msgstr "Jarraitutasun-zuzenketa 2x2 tauletarako bakarrik dago eskuragarri."
+msgstr "McNemar-en proba 2x2 tauletarako soilik dago eskuragarri."
 
 msgid "Log Odds Ratio"
 msgstr "Log Odds Ratioa"
@@ -295,13 +292,12 @@ msgstr "baino gutxiago da"
 msgid "is greater than"
 msgstr "hau baino handiagoa da"
 
-#, fuzzy
 msgid ""
 "For all tests, the alternative hypothesis specifies that group <em>%1$s</em> "
 "%2$s <em>%3$s</em>."
 msgstr ""
-"Proba guztietarako, hipotesi alternatiboak zehazten du <em>%1$s</em> %2$s "
-"<em>%3$s</em> taldea dela."
+"Proba guztietarako, hipotesi alternatiboak zehazten du taldea <em>%1$s</em> "
+"%2$s <em>%3$s</em> dela."
 
 msgid "Each cell displays the observed counts"
 msgstr "Gelaxka bakoitzak behatutako zenbaketak erakusten ditu"
@@ -324,7 +320,6 @@ msgstr "Gelaxka bakoitzak hondakin estandarizatu gabeak erakusten ditu"
 msgid "Each cell displays Pearson residuals"
 msgstr "Gelaxka bakoitzak Pearsonen hondarrak erakusten ditu"
 
-#, fuzzy
 msgid "Each cell displays standardized residuals"
 msgstr "Gelaxka bakoitzak hondakin estandarizatuak erakusten ditu"
 
@@ -340,47 +335,36 @@ msgstr ""
 "%s ezin izan da kalkulatu - gutxienez errenkada edo zutabe batek ditu zero "
 "guztiak"
 
-#, fuzzy
 msgid "%s continuity correction"
 msgstr "%s jarraitutasun zuzenketa"
 
-#, fuzzy
 msgid "McNemar's %s continuity correction"
-msgstr "%s jarraitutasun zuzenketa"
+msgstr "McNemar-en %s jarraitutasun-zuzenketa"
 
-#, fuzzy
 msgid "Likelihood ratio"
-msgstr "Egiaztasun ratioa"
+msgstr "Egiaztasun-ratioa"
 
-#, fuzzy
 msgid "Odds ratio restricted to 2 x 2 tables"
-msgstr "Odds ratio murriztua bakarrik  2 x 2 taulentzat"
+msgstr "Odds ratio murriztua bakarrik 2 x 2 taulentzat"
 
-#, fuzzy
 msgid "Fisher's exact test"
 msgstr "Fisherren proba zehatza"
 
-#, fuzzy
 msgid "Bayesian Contingency Tables Tests"
-msgstr "Bayesiar kontingentzia-tauletako probak"
+msgstr "Bayestar kontingentzia-tauletako probak"
 
-#, fuzzy
 msgid "%.0f%% Credible Interval"
 msgstr "%.0f%% Tarte sinesgarria"
 
-#, fuzzy
 msgid "Log Odds Ratio Plots"
 msgstr "Log Odds Ratio Grafikoak"
 
-#, fuzzy
 msgid "Odds ratio restricted to 2 x 2 analyses"
 msgstr "Odds ratioa bakarrik 2 x 2 analisitan"
 
-#, fuzzy
 msgid "Odds ratio for this model not yet implemented"
-msgstr "Odds ratioa oraindik ezarri ez den eredu horrentzat??"
+msgstr "Eredu honetarako odds-ratioa oraindik ez dago ezarrita"
 
-#, fuzzy
 msgid "The Bayes factor is undefined"
 msgstr "Bayes faktorea ez dago zehaztuta"
 
@@ -390,18 +374,15 @@ msgstr "Bayes faktorea txikiegia da"
 msgid "The Bayes factor is infinite"
 msgstr "Bayes faktorea infinitua da"
 
-#, fuzzy
 msgid "median Log OR ="
 msgstr "mediana Log ORa ="
 
 msgid "Poisson"
 msgstr "Poisson"
 
-#, fuzzy
 msgid "Joint multinomial"
-msgstr "Multinomio bateratua"
+msgstr "Banaketa multinomiala"
 
-#, fuzzy
 msgid "Independent multinomial"
 msgstr "Multinomial independentea"
 
@@ -453,9 +434,8 @@ msgstr ""
 "Faktoreak arrakastak laginaren tamainarekin lotzen dituzten maila bakarrak "
 "izan behar ditu."
 
-#, fuzzy
 msgid "Performing sequential analysis."
-msgstr "Analisi sekuentziala"
+msgstr "Analisi sekuentziala egiten."
 
 msgid "Observed counts"
 msgstr "Behatutako zenbaketak"
@@ -472,7 +452,6 @@ msgstr "Grafiko deskriptiboa"
 msgid "Unrestricted posterior plot"
 msgstr "Atzeko grafiko mugagabea"
 
-#, fuzzy
 msgid "Sequential analysis"
 msgstr "Analisi sekuentziala"
 
@@ -570,7 +549,7 @@ msgid "Invalid counts: less than 1 observation."
 msgstr "Zenbaketa baliogabeak: behaketa 1 baino gutxiago."
 
 msgid "Invalid counts: maximum value (10e7) exceeded."
-msgstr ""
+msgstr "Zenbaketa baliogabeak: gehieneko balioa (10e7) gainditu da."
 
 msgid "Confidence intervals are based on independent binomial distributions."
 msgstr ""
@@ -626,7 +605,7 @@ msgid "Observed Proportions"
 msgstr "Behatutako proportzioak"
 
 msgid "(Intercept)"
-msgstr "(Ebakidura)  ???"
+msgstr "(Ebakidura) (Intercept)"
 
 msgid "ANOVA"
 msgstr "ANOVA"
@@ -700,6 +679,9 @@ msgid ""
 "after the burn-in. Try to increase the number of MCMC samples or change the "
 "seed."
 msgstr ""
+"R paketearen 'conting' errorea: %s <br> Baliteke azpimodelora oso gutxitan "
+"iristea 'burn-in' fasearen ondoren. Saiatu MCMC lagin kopurua handitzen edo "
+"hazia (seed) aldatzen."
 
 msgid "Model Comparison"
 msgstr "Ereduen Konparaketa"
