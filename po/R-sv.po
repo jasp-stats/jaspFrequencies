@@ -2,14 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspFrequencies 0.96.5.1\n"
 "POT-Creation-Date: 2026-12-26 03:33\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-30 20:14+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspfrequencies-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Bayesian A/B Test"
 msgstr ""
@@ -39,13 +42,13 @@ msgid "Log odds ratio %s 0"
 msgstr ""
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgid "Counts"
-msgstr ""
+msgstr "Antal"
 
 msgid "Total"
-msgstr ""
+msgstr "Totalt"
 
 msgid "Proportion"
 msgstr ""
@@ -57,19 +60,19 @@ msgid "Group 2"
 msgstr ""
 
 msgid "Prior and Posterior"
-msgstr ""
+msgstr "Prior- och posteriorfördelning"
 
 msgid "Sequential Analysis"
-msgstr ""
+msgstr "Sekventiell analys"
 
 msgid "Bayes Factor Robustness Check"
-msgstr ""
+msgstr "Robusthetskontroll av bayesfaktorn"
 
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "Posterior Probability"
 msgstr ""
@@ -87,25 +90,25 @@ msgid "Binomial Test"
 msgstr ""
 
 msgid "Variable"
-msgstr ""
+msgstr "Variabel"
 
 msgid "Level"
-msgstr ""
+msgstr "Nivå"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "VS-MPR"
-msgstr ""
+msgstr "VS-MPR"
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "%s%% CI for Proportion"
 msgstr ""
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "For all tests, the alternative hypothesis specifies that the proportion is less than %s."
 msgstr ""
@@ -117,7 +120,7 @@ msgid "Proportions tested against value: %s."
 msgstr ""
 
 msgid "Descriptives Plots"
-msgstr ""
+msgstr "Diagram för beskrivande statistik"
 
 msgid "Bayesian Binomial Test"
 msgstr ""
@@ -126,7 +129,7 @@ msgid "%1$s The shape of the prior distribution under the alternative hypothesis
 msgstr ""
 
 msgid "Inferential Plots"
-msgstr ""
+msgstr "Diagram för statistisk inferens"
 
 msgid "Population proportion"
 msgstr ""
@@ -177,13 +180,13 @@ msgid "Gamma"
 msgstr ""
 
 msgid "Standard Error"
-msgstr ""
+msgstr "Standardfel"
 
 msgid "Kendall's Tau-b"
 msgstr ""
 
 msgid "Z"
-msgstr ""
+msgstr "Z"
 
 msgid "VS-MPR%s"
 msgstr ""
@@ -192,7 +195,7 @@ msgid "Value"
 msgstr ""
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "Expected count"
 msgstr ""
@@ -282,7 +285,7 @@ msgid "Count"
 msgstr ""
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "%s could not be calculated - At least one row or column contains all zeros"
 msgstr ""
@@ -306,7 +309,7 @@ msgid "Bayesian Contingency Tables Tests"
 msgstr ""
 
 msgid "%.0f%% Credible Interval"
-msgstr ""
+msgstr "%.0f %% trovärdighetsintervall"
 
 msgid "Log Odds Ratio Plots"
 msgstr ""
@@ -321,7 +324,7 @@ msgid "The Bayes factor is undefined"
 msgstr ""
 
 msgid "The Bayes factor is too small"
-msgstr ""
+msgstr "Bayesfaktorn är för liten"
 
 msgid "The Bayes factor is infinite"
 msgstr ""
@@ -363,7 +366,7 @@ msgid "Cramer's V for this model not yet implemented"
 msgstr ""
 
 msgid "Posterior"
-msgstr ""
+msgstr "Posteriorfördelning"
 
 msgid "The `Success` must have two levels if the `Sample Size` is not specified."
 msgstr ""
@@ -525,7 +528,7 @@ msgid "(Intercept)"
 msgstr ""
 
 msgid "ANOVA"
-msgstr ""
+msgstr "ANOVA"
 
 msgid "Deviance"
 msgstr ""
@@ -594,10 +597,10 @@ msgid "P(incl|data)"
 msgstr ""
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "Variance"
-msgstr ""
+msgstr "Varians"
 
 msgid "%s%% Credible intervals"
 msgstr ""
