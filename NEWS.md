@@ -31,6 +31,9 @@
 * The Binomial Test help now explains that the two-sided p-value (minimum-likelihood method) and the Clopper-Pearson confidence interval can disagree when the test value is not 0.5 ([PR #360](https://github.com/jasp-stats/jaspFrequencies/pull/360)).
 
 ## Fixed
+- Localize A/B plot labels and match contingency percentage translation keys.
+- Format credible-interval percentages arithmetically instead of splitting decimal strings.
+
 * Fixed the Bayesian A/B test, which errored after the switch to preloaded data because the counts were passed to `abtest::ab_test()` in the wrong format; the robustness and sequential analysis plots now render again ([PR #323](https://github.com/jasp-stats/jaspFrequencies/pull/323)).
 * Fixed the error checks in (Bayesian) Log-Linear Regression: infinite, missing, and negative counts, and factors with fewer than two levels, are now caught before the model is fitted ([PR #304](https://github.com/jasp-stats/jaspFrequencies/pull/304)).
 * Fixed the Multinomial Test using the wrong counts column when rows were dropped for missing factor values, and added an upper bound on the counts ([PR #304](https://github.com/jasp-stats/jaspFrequencies/pull/304)).

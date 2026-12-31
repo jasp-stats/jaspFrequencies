@@ -673,8 +673,8 @@ abtest_plot_posterior <- function (x, what = "logor", hypothesis = "H1", ci = 0.
   yticks <- pretty(ylim)
   ylim <- range(yticks)
   ylabels <- as.character(yticks)
-  xlab <- switch(what, logor = "Log Odds Ratio", or = "Odds Ratio",
-                 rrisk = "Relative Risk", arisk = "Absolute Risk")
+  xlab <- switch(what, logor = gettext("Log Odds Ratio"), or = gettext("Odds Ratio"),
+                 rrisk = gettext("Relative Risk"), arisk = gettext("Absolute Risk"))
   op <- par(mar = c(5.6, 5, 7, 4) + 0.1, las = 1, xpd = TRUE)
   plot(1, 1, xlim = xlim, ylim = ylim, ylab = "", xlab = "",
        type = "n", axes = FALSE)
@@ -702,12 +702,11 @@ abtest_plot_posterior <- function (x, what = "logor", hypothesis = "H1", ci = 0.
     offsetTopPart <- 0.06
     yy <- grconvertY(0.756 + offsetTopPart, "ndc", "user")
     yy2 <- grconvertY(0.812 + offsetTopPart, "ndc", "user")
-    textci <- as.character(ci)
-    percentage <- strsplit(textci, split = "0.")[[1]][2]
-    CIText1 <- paste0(percentage, "% CI: [", bquote(.(formatC(CIlow1,
+    percentage <- 100 * ci
+    CIText1 <- paste0(gettextf("%s%% Credible Interval", format(percentage, trim = TRUE)), ": [", bquote(.(formatC(CIlow1,
                                                               3, format = "f"))), ", ", bquote(.(formatC(CIhigh1,
                                                                                                          3, format = "f"))), "]")
-    CIText2 <- paste0(percentage, "% CI: [", bquote(.(formatC(CIlow2,
+    CIText2 <- paste0(gettextf("%s%% Credible Interval", format(percentage, trim = TRUE)), ": [", bquote(.(formatC(CIlow2,
                                                               3, format = "f"))), ", ", bquote(.(formatC(CIhigh2,
                                                                                                          3, format = "f"))), "]")
     medianLegendText1 <- paste("median =", medianText1)
@@ -722,8 +721,8 @@ abtest_plot_posterior <- function (x, what = "logor", hypothesis = "H1", ci = 0.
                          1 - medianPosterior1, 1 - medianPosterior2))
     legendPosition <- switch(index, `1` = max(xticks), `2` = max(xticks),
                              `3` = min(xticks), `4` = min(xticks))
-    legend(legendPosition, max(yticks), legend = c("Posterior",
-                                                   "Prior"), lty = c(1, 3), bty = "n", lwd = rep(lwd,
+    legend(legendPosition, max(yticks), legend = c(gettext("Posterior"),
+                                                   gettext("Prior")), lty = c(1, 3), bty = "n", lwd = rep(lwd,
                                                                                                  2), cex = cexLegend, xjust = ifelse(all.equal(legendPosition,
                                                                                                                                                max(xticks)), 1, 0), yjust = 1, x.intersp = 0.6,
            seg.len = 1.2)
@@ -744,9 +743,8 @@ abtest_plot_posterior <- function (x, what = "logor", hypothesis = "H1", ci = 0.
     offsetTopPart <- 0.06
     yy <- grconvertY(0.756 + offsetTopPart, "ndc", "user")
     yy2 <- grconvertY(0.812 + offsetTopPart, "ndc", "user")
-    textci <- as.character(ci)
-    percentage <- strsplit(textci, split = "0.")[[1]][2]
-    CIText <- paste0(percentage, "% CI: [", bquote(.(formatC(CIlow,
+    percentage <- 100 * ci
+    CIText <- paste0(gettextf("%s%% Credible Interval", format(percentage, trim = TRUE)), ": [", bquote(.(formatC(CIlow,
                                                              3, format = "f"))), ", ", bquote(.(formatC(CIhigh,
                                                                                                         3, format = "f"))), "]")
     medianLegendText <- paste("median =", medianText)
@@ -755,15 +753,15 @@ abtest_plot_posterior <- function (x, what = "logor", hypothesis = "H1", ci = 0.
     text(max(xticks), yy, CIText, cex = 1.1, pos = 2)
     if (medianPosterior <= mean(xlim)) {
       legendPosition <- max(xticks)
-      legend(legendPosition, max(yticks), legend = c("Posterior",
-                                                     "Prior"), lty = c(1, 3), bty = "n", lwd = rep(lwd,
+      legend(legendPosition, max(yticks), legend = c(gettext("Posterior"),
+                                                     gettext("Prior")), lty = c(1, 3), bty = "n", lwd = rep(lwd,
                                                                                                    2), cex = cexLegend, xjust = 1, yjust = 1, x.intersp = 0.6,
              seg.len = 1.2)
     }
     else {
       legendPosition <- min(xticks)
-      legend(legendPosition, max(yticks), legend = c("Posterior",
-                                                     "Prior"), lty = c(1, 3), bty = "n", lwd = rep(lwd,
+      legend(legendPosition, max(yticks), legend = c(gettext("Posterior"),
+                                                     gettext("Prior")), lty = c(1, 3), bty = "n", lwd = rep(lwd,
                                                                                                    2), cex = cexLegend, xjust = 0, yjust = 1, x.intersp = 0.6,
              seg.len = 1.2)
     }
@@ -773,15 +771,15 @@ abtest_plot_posterior <- function (x, what = "logor", hypothesis = "H1", ci = 0.
   axis(2, at = yticks, labels = ylabels, cex.axis = cexAxis,
        lwd = lwdAxis)
   if (nchar(ylabels[length(ylabels)]) > 4) {
-    mtext(text = "Density", side = 2, las = 0, cex = cexYlab,
+    mtext(text = gettext("Density"), side = 2, las = 0, cex = cexYlab,
           line = 4)
   }
   else if (nchar(ylabels[length(ylabels)]) == 4) {
-    mtext(text = "Density", side = 2, las = 0, cex = cexYlab,
+    mtext(text = gettext("Density"), side = 2, las = 0, cex = cexYlab,
           line = 3.25)
   }
   else if (nchar(ylabels[length(ylabels)]) < 4) {
-    mtext(text = "Density", side = 2, las = 0, cex = cexYlab,
+    mtext(text = gettext("Density"), side = 2, las = 0, cex = cexYlab,
           line = 2.85)
   }
   par(op)

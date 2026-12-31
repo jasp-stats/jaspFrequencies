@@ -552,9 +552,9 @@ ContingencyTablesInternal <- function(jaspResults, dataset, options, ...) {
   row.title             <- paste0("type[", type, "]")
   row.type[[row.title]] <- switch(type,
                                   "expected" = gettext("Expected count"),
-                                  "row.proportions" = gettextf(" %% within row"),
-                                  "col.proportions" = gettextf(" %% within column"),
-                                  "total.proportions" = gettextf(" %% of total"),
+                                  "row.proportions" = paste0(" ", gettextf("%% within row")),
+                                  "col.proportions" = paste0(" ", gettextf("%% within column")),
+                                  "total.proportions" = paste0(" ", gettextf("%% of total")),
                                   "unstandardized.residuals" = gettext("Unstandardized residuals"),
                                   "pearson.residuals" = gettext("Pearson residuals"),
                                   "standardized.residuals" = gettext("Standardized residuals"))
@@ -595,9 +595,9 @@ ContingencyTablesInternal <- function(jaspResults, dataset, options, ...) {
   row.title             <- paste0("type[", type, "]")
   row.type[[row.title]] <- switch(type,
                                   "expected" = gettext("Expected count"),
-                                  "row.proportions" = gettextf(" %% within row"),
-                                  "col.proportions" = gettextf(" %% within column"),
-                                  "total.proportions" = gettextf(" %% of total"))
+                                  "row.proportions" = paste0(" ", gettextf("%% within row")),
+                                  "col.proportions" = paste0(" ", gettextf("%% within column")),
+                                  "total.proportions" = paste0(" ", gettextf("%% of total")))
   row                   <- c(row.type, row)
   return(row)
 }
