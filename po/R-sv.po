@@ -1,0 +1,665 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspFrequencies 0.96.5.1\n"
+"POT-Creation-Date: 2026-12-26 03:33\n"
+"PO-Revision-Date: 2026-12-30 21:51+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspfrequencies-r/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "Bayesian A/B Test"
+msgstr "Bayesianskt A/B-test"
+
+msgid "Models"
+msgstr "Modeller"
+
+msgid "P(M)"
+msgstr "P(M)"
+
+msgid "P(M|data)"
+msgstr "P(M|data)"
+
+msgid "A positive log odds ratio means that the success rate in Group 2 is higher than in Group 1."
+msgstr ""
+"En positiv logaritmerad oddskvot innebär att andelen lyckade utfall är högre "
+"i grupp 2 än i grupp 1."
+
+msgid "Log odds ratio = 0"
+msgstr "Logaritmerad oddskvot = 0"
+
+msgid "Log odds ratio > 0"
+msgstr "Logaritmerad oddskvot > 0"
+
+msgid "Log odds ratio < 0"
+msgstr "Logaritmerad oddskvot < 0"
+
+msgid "Log odds ratio %s 0"
+msgstr "Logaritmerad oddskvot %s 0"
+
+msgid "Descriptives"
+msgstr "Beskrivande statistik"
+
+msgid "Counts"
+msgstr "Antal"
+
+msgid "Total"
+msgstr "Totalt"
+
+msgid "Proportion"
+msgstr "Andel"
+
+msgid "Group 1"
+msgstr "Grupp 1"
+
+msgid "Group 2"
+msgstr "Grupp 2"
+
+msgid "Prior and Posterior"
+msgstr "Prior- och posteriorfördelning"
+
+msgid "Sequential Analysis"
+msgstr "Sekventiell analys"
+
+msgid "Bayes Factor Robustness Check"
+msgstr "Robusthetskontroll av bayesfaktorn"
+
+msgid "Prior"
+msgstr "Prior"
+
+msgid "n"
+msgstr "n"
+
+msgid "Posterior Probability"
+msgstr "Posteriorsannolikhet"
+
+msgid "P(%1$s | data) = %2$.3f"
+msgstr "P(%1$s | data) = %2$.3f"
+
+msgid "Cannot test the hypothesis that the test value is greater than 1."
+msgstr "Det går inte att testa hypotesen att testvärdet är större än 1."
+
+msgid "Cannot test the hypothesis that the test value is less than 0."
+msgstr "Det går inte att testa hypotesen att testvärdet är mindre än 0."
+
+msgid "Binomial Test"
+msgstr "Binomialtest"
+
+msgid "Variable"
+msgstr "Variabel"
+
+msgid "Level"
+msgstr "Nivå"
+
+msgid "p"
+msgstr "p"
+
+msgid "VS-MPR"
+msgstr "VS-MPR"
+
+msgid "Lower"
+msgstr "Nedre"
+
+msgid "%s%% CI for Proportion"
+msgstr "%s %% konfidensintervall för andelen"
+
+msgid "Upper"
+msgstr "Övre"
+
+msgid "For all tests, the alternative hypothesis specifies that the proportion is less than %s."
+msgstr ""
+"För samtliga test anger alternativhypotesen att andelen är mindre än %s."
+
+msgid "For all tests, the alternative hypothesis specifies that the proportion is greater than %s."
+msgstr ""
+"För samtliga test anger alternativhypotesen att andelen är större än %s."
+
+msgid "Proportions tested against value: %s."
+msgstr "Andelarna testas mot värdet %s."
+
+msgid "Descriptives Plots"
+msgstr "Diagram för beskrivande statistik"
+
+msgid "Bayesian Binomial Test"
+msgstr "Bayesianskt binomialtest"
+
+msgid "%1$s The shape of the prior distribution under the alternative hypothesis is specified by Beta(%2$s, %3$s)."
+msgstr ""
+"%1$s Priorfördelningens form enligt alternativhypotesen anges av Beta(%2$s, "
+"%3$s)."
+
+msgid "Inferential Plots"
+msgstr "Diagram för statistisk inferens"
+
+msgid "Population proportion"
+msgstr "Populationsandel"
+
+msgid "One or more Bayes factors cannot be computed"
+msgstr "En eller flera bayesfaktorer kan inte beräknas"
+
+msgid "One or more Bayes factors are infinite"
+msgstr "En eller flera bayesfaktorer är oändliga"
+
+msgid "Undefined hypothesis"
+msgstr "Odefinierad hypotes"
+
+msgid "Contingency Tables"
+msgstr "Kontingenstabeller"
+
+msgid "Chi-Squared Tests"
+msgstr "Chi-två-test"
+
+msgid "Vovk-Sellke Maximum  <em>p</em>-Ratio: Based the <em>p</em>-value,\n      the maximum possible odds in favor of H%1$s over H%2$s equals %3$s\n      (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk–Sellkes maximala <em>p</em>-kvot: Utifrån <em>p</em>-värdet\n"
+"      är högsta möjliga odds till förmån för H%1$s framför H%2$s lika med "
+"%3$s\n"
+"      (Sellke, Bayarri och Berger, 2001)."
+
+msgid "Continuity correction is available only for 2x2 tables."
+msgstr "Kontinuitetskorrektion är bara tillgänglig för 2 × 2-tabeller."
+
+msgid "McNemar's test is available only for 2x2 tables."
+msgstr "McNemars test är bara tillgängligt för 2 × 2-tabeller."
+
+msgid "Log Odds Ratio"
+msgstr "Logaritmerad oddskvot"
+
+msgid "Odds Ratio"
+msgstr "Oddskvot"
+
+msgid "%.0f%% Confidence Intervals"
+msgstr "%.0f %% konfidensintervall"
+
+msgid "Nominal"
+msgstr "Nominal"
+
+msgid "Ordinal Gamma"
+msgstr "Ordinal gamma"
+
+msgid "95%% Confidence Intervals"
+msgstr "95 %% konfidensintervall"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "Standard Error"
+msgstr "Standardfel"
+
+msgid "Kendall's Tau-b"
+msgstr "Kendalls tau-b"
+
+msgid "Z"
+msgstr "Z"
+
+msgid "VS-MPR%s"
+msgstr "VS-MPR%s"
+
+msgid "Value"
+msgstr "Värde"
+
+msgid "df"
+msgstr "fg"
+
+msgid "Expected count"
+msgstr "Förväntat antal"
+
+msgid "%% within row"
+msgstr "%% inom raden"
+
+msgid "%% within column"
+msgstr "%% inom kolumnen"
+
+msgid "%% of total"
+msgstr "%% av totalen"
+
+msgid "Unstandardized residuals"
+msgstr "Ostandardiserade residualer"
+
+msgid "Pearson residuals"
+msgstr "Pearson-residualer"
+
+msgid "Standardized residuals"
+msgstr "Standardiserade residualer"
+
+msgid "Contingency coefficient"
+msgstr "Kontingenskoefficient"
+
+msgid "Phi-coefficient"
+msgstr "Fi-koefficient"
+
+msgid "Cramer's V"
+msgstr "Cramérs V"
+
+msgid "Phi coefficient is only available for 2 by 2 contingency Tables"
+msgstr "Fi-koefficienten är bara tillgänglig för 2 × 2-kontingenstabeller"
+
+msgid "Value could not be calculated - At least one row or column contains all zeros"
+msgstr ""
+"Värdet kunde inte beräknas – minst en rad eller kolumn innehåller enbart "
+"nollor"
+
+msgid "Lambda (rows)"
+msgstr "Lambda (rader)"
+
+msgid "Lambda (columns)"
+msgstr "Lambda (kolumner)"
+
+msgid "Lambda (symmetric)"
+msgstr "Lambda (symmetrisk)"
+
+msgid "Odds ratio indicates the following: <br> (Ratio > 1): Group <em>%1$s</em> is more likely in group <em>%2$s</em><br>(Ratio < 1): Group <em>%1$s</em> is less likely in group <em>%2$s</em>"
+msgstr ""
+"Oddskvoten tolkas så här: <br> (Kvot > 1): Oddsen för grupp <em>%1$s</em> är "
+"högre i grupp <em>%2$s</em><br>(Kvot < 1): Oddsen för grupp <em>%1$s</em> är "
+"lägre i grupp <em>%2$s</em>"
+
+msgid "Log odds ratio indicates the following:<br>(Ratio > 0): Group <em>%1$s</em> is more likely in group <em>%2$s</em> <br>(Ratio < 0): Group <em>%1$s</em> is less likely in group <em>%2$s</em>"
+msgstr ""
+"Den logaritmerade oddskvoten tolkas så här:<br>(Värde > 0): Oddsen för grupp "
+"<em>%1$s</em> är högre i grupp <em>%2$s</em> <br>(Värde < 0): Oddsen för "
+"grupp <em>%1$s</em> är lägre i grupp <em>%2$s</em>"
+
+msgid "is less than"
+msgstr "har lägre andel än"
+
+msgid "is greater than"
+msgstr "har högre andel än"
+
+msgid "For all tests, the alternative hypothesis specifies that group <em>%1$s</em> %2$s <em>%3$s</em>."
+msgstr ""
+"För samtliga test anger alternativhypotesen att grupp <em>%1$s</em> %2$s <em>"
+"%3$s</em>."
+
+msgid "Each cell displays the observed counts"
+msgstr "Varje cell visar det observerade antalet"
+
+msgid "Each cell displays the expected counts"
+msgstr "Varje cell visar det förväntade antalet"
+
+msgid "Each cell displays the row percentages"
+msgstr "Varje cell visar radprocenten"
+
+msgid "Each cell displays column percentages"
+msgstr "Varje cell visar kolumnprocenten"
+
+msgid "Each cell displays total percentages"
+msgstr "Varje cell visar procentandelen av totalen"
+
+msgid "Each cell displays unstandardized residuals"
+msgstr "Varje cell visar ostandardiserade residualer"
+
+msgid "Each cell displays Pearson residuals"
+msgstr "Varje cell visar Pearson-residualer"
+
+msgid "Each cell displays standardized residuals"
+msgstr "Varje cell visar standardiserade residualer"
+
+msgid "Count"
+msgstr "Antal"
+
+msgid "N"
+msgstr "N"
+
+msgid "%s could not be calculated - At least one row or column contains all zeros"
+msgstr ""
+"%s kunde inte beräknas – minst en rad eller kolumn innehåller enbart nollor"
+
+msgid "%s continuity correction"
+msgstr "%s med kontinuitetskorrektion"
+
+msgid "McNemar's %s continuity correction"
+msgstr "McNemars %s med kontinuitetskorrektion"
+
+msgid "Likelihood ratio"
+msgstr "Likelihoodkvot"
+
+msgid "Odds ratio restricted to 2 x 2 tables"
+msgstr "Oddskvoten är begränsad till 2 × 2-tabeller"
+
+msgid "Fisher's exact test"
+msgstr "Fishers exakta test"
+
+msgid "Bayesian Contingency Tables Tests"
+msgstr "Bayesianska test för kontingenstabeller"
+
+msgid "%.0f%% Credible Interval"
+msgstr "%.0f %% trovärdighetsintervall"
+
+msgid "Log Odds Ratio Plots"
+msgstr "Diagram över logaritmerad oddskvot"
+
+msgid "Odds ratio restricted to 2 x 2 analyses"
+msgstr "Oddskvoten är begränsad till 2 × 2-analyser"
+
+msgid "Odds ratio for this model not yet implemented"
+msgstr "Oddskvoten är ännu inte implementerad för denna modell"
+
+msgid "The Bayes factor is undefined"
+msgstr "Bayesfaktorn är odefinierad"
+
+msgid "The Bayes factor is too small"
+msgstr "Bayesfaktorn är för liten"
+
+msgid "The Bayes factor is infinite"
+msgstr "Bayesfaktorn är oändlig"
+
+msgid "median Log OR ="
+msgstr "median för logaritmerad oddskvot ="
+
+msgid "Poisson"
+msgstr "Poisson"
+
+msgid "Joint multinomial"
+msgstr "Gemensam multinomialfördelning"
+
+msgid "Independent multinomial"
+msgstr "Oberoende multinomialfördelningar"
+
+msgid "Hypergeometric"
+msgstr "Hypergeometrisk"
+
+msgid "Hypergeometric contingency tables test restricted to 2 x 2 tables"
+msgstr ""
+"Det hypergeometriska kontingenstabellstestet är begränsat till 2 × 2-tabeller"
+
+msgid "Proportion test restricted to 2 x 2 tables"
+msgstr "Andelstestet är begränsat till 2 × 2-tabeller"
+
+msgid "is not equal to"
+msgstr "har en annan andel än"
+
+msgid "Invalid sampling model selected"
+msgstr "Ogiltig stickprovsmodell har valts"
+
+msgid "Odds ratio"
+msgstr "Oddskvot"
+
+msgid "Odd ratio for this model not yet implemented"
+msgstr "Oddskvoten är ännu inte implementerad för denna modell"
+
+msgid "Cramer's V for this model not yet implemented"
+msgstr "Cramérs V är ännu inte implementerat för denna modell"
+
+msgid "Posterior"
+msgstr "Posterior"
+
+msgid "The `Success` must have two levels if the `Sample Size` is not specified."
+msgstr ""
+"Variabeln för lyckade utfall måste ha två nivåer om stickprovsstorleken inte "
+"anges."
+
+msgid "Invalid successes: variable must contain only integer values."
+msgstr "Ogiltiga antal lyckade utfall: Variabeln får bara innehålla heltal."
+
+msgid "Invalid sample size: variable must contain only integer values."
+msgstr "Ogiltig stickprovsstorlek: Variabeln får bara innehålla heltal."
+
+msgid "Sample size must be larger then the number of successes."
+msgstr "Stickprovsstorleken får inte vara mindre än antalet lyckade utfall."
+
+msgid "Factor must contain unique levels that map the successes to sample size."
+msgstr ""
+"Faktorn måste ha unika nivåer som kopplar antalet lyckade utfall till "
+"stickprovsstorleken."
+
+msgid "Performing sequential analysis."
+msgstr "Utför sekventiell analys."
+
+msgid "Observed counts"
+msgstr "Observerade antal"
+
+msgid "Observed proportions"
+msgstr "Observerade andelar"
+
+msgid "Sample size"
+msgstr "Stickprovsstorlek"
+
+msgid "Descriptives plot"
+msgstr "Diagram med beskrivande statistik"
+
+msgid "Unrestricted posterior plot"
+msgstr "Diagram över posteriorfördelningen utan restriktioner"
+
+msgid "Sequential analysis"
+msgstr "Sekventiell analys"
+
+msgid "At least two models need to be specified."
+msgstr "Minst två modeller måste anges."
+
+msgid "vs."
+msgstr "mot"
+
+msgid "Observed"
+msgstr "Observerade"
+
+msgid "Estimated"
+msgstr "Skattade"
+
+msgid "Proportions"
+msgstr "Andelar"
+
+msgid "Prior model probability input for the '%1$s' hypothesis (%2$s) could not be parsed into a positive number. Please, check the input."
+msgstr ""
+"Inmatningen av priorsannolikheten för modellen med hypotesen ”%1$s” (%2$s) "
+"kunde inte tolkas som ett positivt tal. Kontrollera inmatningen."
+
+msgid "Bayesian evaluation of %1$s order constraints"
+msgstr "Bayesiansk utvärdering av ordningsrestriktioner (%1$s)"
+
+msgid "BF%1$s%2$s"
+msgstr "BF%1$s%2$s"
+
+msgid "Log(BF%1$s%2$s)"
+msgstr "Log(BF%1$s%2$s)"
+
+msgid "Log marglik"
+msgstr "Logaritmerad marginell likelihood"
+
+msgid "Error"
+msgstr "Fel"
+
+msgid "Error %%"
+msgstr "Fel %%"
+
+msgid "P(M|Data)"
+msgstr "P(M|Data)"
+
+msgid "BF<sub>M</sub>"
+msgstr "BF<sub>M</sub>"
+
+msgid "Please double check if the factor level names in the 'Order Restricted Hypotheses' section match the factor levels in your data set."
+msgstr ""
+"Kontrollera att faktornivåernas namn i avsnittet ”Hypoteser med "
+"ordningsrestriktioner” stämmer överens med faktornivåerna i datamängden."
+
+msgid "Model in each row (denoted as '1') is compared to the %1$s (denoted as 0)."
+msgstr "Modellen på varje rad (betecknad 1) jämförs med %1$s (betecknad 0)."
+
+msgid "Specify informed hypothesis tests in the `Order Restricted Hypotheses` section."
+msgstr ""
+"Ange informerade hypotestest i avsnittet ”Hypoteser med ordningsrestriktioner"
+"”."
+
+msgid "Expected counts not supported without observed counts."
+msgstr "Förväntade antal stöds inte utan observerade antal."
+
+msgid "No expected counts entered."
+msgstr "Inga förväntade antal har angetts."
+
+msgid "Invalid counts: variable does not match the number of levels of the factor. When counts are specified, each row of the data set must represent a unique level of the factor."
+msgstr ""
+"Ogiltiga antal: Variabeln stämmer inte överens med antalet nivåer i faktorn. "
+"När antal anges måste varje rad i datamängden motsvara en unik nivå i "
+"faktorn."
+
+msgid "Invalid expected counts: variable does not match the number of levels of the factor."
+msgstr ""
+"Ogiltiga förväntade antal: Variabeln stämmer inte överens med antalet nivåer "
+"i faktorn."
+
+msgid "Invalid counts: variable must contain only integer values."
+msgstr "Ogiltiga antal: Variabeln får bara innehålla heltal."
+
+msgid "Invalid counts: less than 1 observation."
+msgstr "Ogiltiga antal: Färre än 1 observation."
+
+msgid "Invalid counts: maximum value (10e7) exceeded."
+msgstr "Ogiltiga antal: Det högsta tillåtna värdet (10e7) har överskridits."
+
+msgid "Confidence intervals are based on independent binomial distributions."
+msgstr "Konfidensintervallen beräknas separat med binomialfördelningar."
+
+msgid "Could not compute confidence intervals."
+msgstr "Det gick inte att beräkna konfidensintervallen."
+
+msgid "Factor"
+msgstr "Faktor"
+
+msgid "Expected: %s"
+msgstr "Förväntat: %s"
+
+msgid "Expected"
+msgstr "Förväntade"
+
+msgid "%s%% Confidence Interval"
+msgstr "%s %% konfidensintervall"
+
+msgid "Descriptives Plot"
+msgstr "Diagram med beskrivande statistik"
+
+msgid "Bayesian Multinomial Test"
+msgstr "Bayesianskt multinomialtest"
+
+msgid "Levels"
+msgstr "Nivåer"
+
+msgid "Credible"
+msgstr "trovärdighets"
+
+msgid "Credible intervals are based on independent binomial distributions with flat priors."
+msgstr ""
+"Trovärdighetsintervallen beräknas separat med binomialfördelningar och "
+"likformiga priorfördelningar."
+
+msgid "Confidence"
+msgstr "konfidens"
+
+msgid "%1$s%% %2$s Interval"
+msgstr "%1$s %% %2$sintervall"
+
+msgid "Could not compute %s Intervals."
+msgstr "Det gick inte att beräkna %sintervall."
+
+msgid "Observed Counts"
+msgstr "Observerade antal"
+
+msgid "Observed Proportions"
+msgstr "Observerade andelar"
+
+msgid "(Intercept)"
+msgstr "(Intercept)"
+
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgid "Deviance"
+msgstr "Devians"
+
+msgid "Residual df"
+msgstr "Residualernas frihetsgrader"
+
+msgid "Residual Deviance"
+msgstr "Residualdevians"
+
+msgid "Coefficients"
+msgstr "Koefficienter"
+
+msgid "Estimate"
+msgstr "Skattning"
+
+msgid "%s%% Confidence Intervals"
+msgstr "%s %% konfidensintervall"
+
+msgid "Vovk-Sellke Maximum <em>p</em>-Ratio: Based the <em>p</em>-value, \nthe maximum possible odds in favor of H%1$s over H%2$s equals \n1/(-e <em>p</em> log(<em>p</em>)) for <em>p</em> %3$s .37 \n(Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk–Sellkes maximala <em>p</em>-kvot: Utifrån <em>p</em>-värdet \n"
+"är högsta möjliga odds till förmån för H%1$s framför H%2$s lika med \n"
+"1/(-e <em>p</em> log(<em>p</em>)) för <em>p</em> %3$s 0,37 \n"
+"(Sellke, Bayarri och Berger, 2001)."
+
+msgid "variables cannot be read"
+msgstr "variablerna kan inte läsas"
+
+msgid "Cannot compute the results; a numerical error occurred during sampling. Try to change (e.g., simplify) the model or adjust priors."
+msgstr ""
+"Resultaten kan inte beräknas. Ett numeriskt fel uppstod vid slumpdragningen. "
+"Prova att ändra (till exempel förenkla) modellen eller justera "
+"priorfördelningarna."
+
+msgid "R package 'conting' error: %s <br> It is possible that a numerical error occured during sampling. Try to change (e.g., simplify) the model, adjust priors, change seed, or change the number of MCMC samples."
+msgstr ""
+"Fel i R-paketet ”conting”: %s <br> Ett numeriskt fel kan ha uppstått vid "
+"slumpdragningen. Prova att ändra (till exempel förenkla) modellen, justera "
+"priorfördelningarna, ändra slumptalsfröet eller ändra antalet MCMC-"
+"dragningar."
+
+msgid "R Package error: Cannot retrieve table probabilities"
+msgstr "Fel i R-paketet: Tabellsannolikheterna kan inte hämtas"
+
+msgid "Total number of models visited = %i"
+msgstr "Totalt antal besökta modeller = %i"
+
+msgid "Submodel specified is not within possible submodels"
+msgstr "Den angivna delmodellen ingår inte bland de möjliga delmodellerna"
+
+msgid "<em>Model formula:</em>"
+msgstr "<em>Modellformel:</em>"
+
+msgid "<em>Posterior model probability =</em>"
+msgstr "<em>Modellens posteriorsannolikhet =</em>"
+
+msgid "R package 'conting' error: %s <br> The submodel may be visited too rarely after the burn-in. Try to increase the number of MCMC samples or change the seed."
+msgstr ""
+"Fel i R-paketet ”conting”: %s <br> Delmodellen kanske besöks alltför sällan "
+"efter inkörningen. Prova att öka antalet MCMC-dragningar eller ändra "
+"slumptalsfröet."
+
+msgid "Model Comparison"
+msgstr "Modelljämförelse"
+
+msgid "BF<sub>10</sub>"
+msgstr "BF<sub>10</sub>"
+
+msgid "BF<sub>01</sub>"
+msgstr "BF<sub>01</sub>"
+
+msgid "Log(BF<sub>10</sub>)"
+msgstr "Log(BF<sub>10</sub>)"
+
+msgid "Posterior Summary Statistics"
+msgstr "Sammanfattande posteriorstatistik"
+
+msgid "P(incl|data)"
+msgstr "P(incl|data)"
+
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgid "Variance"
+msgstr "Varians"
+
+msgid "%s%% Credible intervals"
+msgstr "%s %% trovärdighetsintervall"
+
+msgid "Posterior Summary Statistics For Submodel %s"
+msgstr "Sammanfattande posteriorstatistik för delmodellen %s"
+
+msgid "%.0f%% Credible intervals"
+msgstr "%.0f %% trovärdighetsintervall"
