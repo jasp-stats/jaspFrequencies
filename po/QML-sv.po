@@ -1,0 +1,2269 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Language: sv\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgctxt "Description|"
+msgid "Frequencies"
+msgstr "Frekvenser"
+
+msgctxt "Description|"
+msgid "Classical"
+msgstr "Klassisk"
+
+msgctxt "Description|"
+msgid "Binomial Test"
+msgstr "Binomialtest"
+
+msgctxt "Description|"
+msgid "Multinomial Test"
+msgstr "Multinomialtest"
+
+msgctxt "Description|"
+msgid "Contingency Tables"
+msgstr "Kontingenstabeller"
+
+msgctxt "Description|"
+msgid "Log-Linear Regression"
+msgstr "Loglinjär regression"
+
+msgctxt "Description|"
+msgid "Bayesian"
+msgstr "Bayesiansk"
+
+msgctxt "Description|"
+msgid "Bayesian Binomial Test"
+msgstr "Bayesianskt binomialtest"
+
+msgctxt "Description|"
+msgid "A/B Test"
+msgstr "A/B-test"
+
+msgctxt "Description|"
+msgid "Bayesian A/B Test"
+msgstr "Bayesianskt A/B-test"
+
+msgctxt "Description|"
+msgid "Bayesian Multinomial Test"
+msgstr "Bayesianskt multinomialtest"
+
+msgctxt "Description|"
+msgid "Bayesian Contingency Tables"
+msgstr "Bayesianska kontingenstabeller"
+
+msgctxt "Description|"
+msgid "Bayesian Log-Linear Regression"
+msgstr "Bayesiansk loglinjär regression"
+
+msgctxt "ABTestBayesian|"
+msgid "Successes Group 1"
+msgstr "Lyckade utfall i grupp 1"
+
+msgctxt "ABTestBayesian|"
+msgid "Sample Size Group 1"
+msgstr "Stickprovsstorlek i grupp 1"
+
+msgctxt "ABTestBayesian|"
+msgid "Successes Group 2"
+msgstr "Lyckade utfall i grupp 2"
+
+msgctxt "ABTestBayesian|"
+msgid "Sample Size Group 2"
+msgstr "Stickprovsstorlek i grupp 2"
+
+msgctxt "ABTestBayesian|"
+msgid "Normal Prior on Log Odds Ratio"
+msgstr "Normalprior för logaritmerad oddskvot"
+
+msgctxt "ABTestBayesian|"
+msgid "μ:"
+msgstr "μ:"
+
+msgctxt "ABTestBayesian|"
+msgid "σ:"
+msgstr "σ:"
+
+msgctxt "ABTestBayesian|"
+msgid "Descriptives"
+msgstr "Beskrivande statistik"
+
+msgctxt "ABTestBayesian|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior and posterior"
+msgstr "Prior- och posteriorfördelning"
+
+msgctxt "ABTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Sekventiell analys"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior"
+msgstr "Priorfördelning"
+
+msgctxt "ABTestBayesian|"
+msgid "Bayes factor robustness check"
+msgstr "Robusthetskontroll av bayesfaktorn"
+
+msgctxt "ABTestBayesian|"
+msgid "Order"
+msgstr "Ordning"
+
+msgctxt "ABTestBayesian|"
+msgid "Advanced Options"
+msgstr "Avancerade alternativ"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "Priorsannolikhet för modeller"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio = 0"
+msgstr "Logaritmerad oddskvot = 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio > 0"
+msgstr "Logaritmerad oddskvot > 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio < 0"
+msgstr "Logaritmerad oddskvot < 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio ≠ 0"
+msgstr "Logaritmerad oddskvot ≠ 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Sampling"
+msgstr "Slumpdragning"
+
+msgctxt "ABTestBayesian|"
+msgid "No. samples"
+msgstr "Antal dragningar"
+
+msgctxt "ABTestBayesian|"
+msgid "Robustness Plot"
+msgstr "Robusthetsdiagram"
+
+msgctxt "ABTestBayesian|"
+msgid "No. Steps"
+msgstr "Antal steg"
+
+msgctxt "ABTestBayesian|"
+msgid "Step Range"
+msgstr "Stegintervall"
+
+msgctxt "ABTestBayesian|"
+msgid "lower:"
+msgstr "nedre:"
+
+msgctxt "ABTestBayesian|"
+msgid "upper:"
+msgstr "övre:"
+
+msgctxt "BinomialTest|"
+msgid "Variables"
+msgstr "Variabler"
+
+msgctxt "BinomialTest|"
+msgid "Test value: "
+msgstr "Testvärde: "
+
+msgctxt "BinomialTest|"
+msgid "Alt. Hypothesis"
+msgstr "Alternativhypotes"
+
+msgctxt "BinomialTest|"
+msgid "≠ Test value"
+msgstr "≠ testvärdet"
+
+msgctxt "BinomialTest|"
+msgid "> Test value"
+msgstr "> testvärdet"
+
+msgctxt "BinomialTest|"
+msgid "< Test value"
+msgstr "< testvärdet"
+
+msgctxt "BinomialTest|"
+msgid "Additional Statisics"
+msgstr "Ytterligare statistik"
+
+msgctxt "BinomialTest|"
+msgid "Confidence interval"
+msgstr "Konfidensintervall"
+
+msgctxt "BinomialTest|"
+msgid "Interval"
+msgstr "Intervall"
+
+msgctxt "BinomialTest|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk–Sellkes maximala p-kvot"
+
+msgctxt "BinomialTest|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Test value: "
+msgstr "Testvärde: "
+
+msgctxt "BinomialTestBayesian|"
+msgid "Alt. Hypothesis"
+msgstr "Alternativhypotes"
+
+msgctxt "BinomialTestBayesian|"
+msgid "≠ Test value"
+msgstr "≠ testvärdet"
+
+msgctxt "BinomialTestBayesian|"
+msgid "> Test value"
+msgstr "> testvärdet"
+
+msgctxt "BinomialTestBayesian|"
+msgid "< Test value"
+msgstr "< testvärdet"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Prior and posterior"
+msgstr "Prior- och posteriorfördelning"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Additional info"
+msgstr "Ytterligare information"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Sekventiell analys"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Trovärdighetsintervall"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Prior"
+msgstr "Priorfördelning"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Beta prior: parameter a"
+msgstr "Betaprior: parameter a"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Beta prior: parameter b"
+msgstr "Betaprior: parameter b"
+
+msgctxt "ContingencyTables|"
+msgid "Rows"
+msgstr "Rader"
+
+msgctxt "ContingencyTables|"
+msgid "Columns"
+msgstr "Kolumner"
+
+msgctxt "ContingencyTables|"
+msgid "Counts"
+msgstr "Antal"
+
+msgctxt "ContingencyTables|"
+msgid "Layers"
+msgstr "Lager"
+
+msgctxt "ContingencyTables|"
+msgid "Statistics"
+msgstr "Statistik"
+
+msgctxt "ContingencyTables|"
+msgid "χ²"
+msgstr "χ²"
+
+msgctxt "ContingencyTables|"
+msgid "χ² continuity correction"
+msgstr "χ² med kontinuitetskorrektion"
+
+msgctxt "ContingencyTables|"
+msgid "Likelihood ratio"
+msgstr "Likelihoodkvot"
+
+msgctxt "ContingencyTables|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk–Sellkes maximala p-kvot"
+
+msgctxt "ContingencyTables|"
+msgid "Confidence interval"
+msgstr "Konfidensintervall"
+
+msgctxt "ContingencyTables|"
+msgid "Alt. Hypothesis (Fisher's exact test)"
+msgstr "Alternativhypotes (Fishers exakta test)"
+
+msgctxt "ContingencyTables|"
+msgid "Group one ≠ Group two"
+msgstr "Grupp 1 ≠ Grupp 2"
+
+msgctxt "ContingencyTables|"
+msgid "Group one > Group two"
+msgstr "Grupp 1 > Grupp 2"
+
+msgctxt "ContingencyTables|"
+msgid "Group one < Group two"
+msgstr "Grupp 1 < Grupp 2"
+
+msgctxt "ContingencyTables|"
+msgid "Nominal"
+msgstr "Nominal"
+
+msgctxt "ContingencyTables|"
+msgid "Contingency coefficient"
+msgstr "Kontingenskoefficient"
+
+msgctxt "ContingencyTables|"
+msgid "Phi and Cramer's V"
+msgstr "Fi och Cramérs V"
+
+msgctxt "ContingencyTables|"
+msgid "Lambda"
+msgstr "Lambda"
+
+msgctxt "ContingencyTables|"
+msgid "Uncertainty coefficient"
+msgstr "Osäkerhetskoefficient"
+
+msgctxt "ContingencyTables|"
+msgid "Ordinal"
+msgstr "Ordinal"
+
+msgctxt "ContingencyTables|"
+msgid "Gamma"
+msgstr "Gamma"
+
+msgctxt "ContingencyTables|"
+msgid "Somers' d"
+msgstr "Somers d"
+
+msgctxt "ContingencyTables|"
+msgid "Kendall's tau-b"
+msgstr "Kendalls tau-b"
+
+msgctxt "ContingencyTables|"
+msgid "Kendall's tau-c"
+msgstr "Kendalls tau-c"
+
+msgctxt "ContingencyTables|"
+msgid "Nominal By Interval"
+msgstr "Nominal- och intervallvariabel"
+
+msgctxt "ContingencyTables|"
+msgid "Eta"
+msgstr "Eta"
+
+msgctxt "ContingencyTables|"
+msgid "Cochran's and Mantel-Haenszel statistics"
+msgstr "Cochrans och Mantel–Haenszels teststorheter"
+
+msgctxt "ContingencyTables|"
+msgid "Test common odds ratio equals"
+msgstr "Pröva om den gemensamma oddskvoten är"
+
+msgctxt "ContingencyTables|"
+msgid "Cells"
+msgstr "Celler"
+
+msgctxt "ContingencyTables|"
+msgid "Expected"
+msgstr "Förväntade"
+
+msgctxt "ContingencyTables|"
+msgid "Hide small counts"
+msgstr "Dölj små antal"
+
+msgctxt "ContingencyTables|"
+msgid "Less than"
+msgstr "Mindre än"
+
+msgctxt "ContingencyTables|"
+msgid "Z-Test"
+msgstr "z-test"
+
+msgctxt "ContingencyTables|"
+msgid "Compare column proportions"
+msgstr "Jämför kolumnandelar"
+
+msgctxt "ContingencyTables|"
+msgid "Adjust p-values"
+msgstr "Justera p-värden"
+
+msgctxt "ContingencyTables|"
+msgid "Percentages"
+msgstr "Procentandelar"
+
+msgctxt "ContingencyTables|"
+msgid "Row"
+msgstr "Rad"
+
+msgctxt "ContingencyTables|"
+msgid "Column"
+msgstr "Kolumn"
+
+msgctxt "ContingencyTables|"
+msgid "Total"
+msgstr "Totalt"
+
+msgctxt "ContingencyTables|"
+msgid "Residuals"
+msgstr "Residualer"
+
+msgctxt "ContingencyTables|"
+msgid "Unstandardized"
+msgstr "Ostandardiserade"
+
+msgctxt "ContingencyTables|"
+msgid "Options"
+msgstr "Alternativ"
+
+msgctxt "ContingencyTables|"
+msgid "Row Order"
+msgstr "Radordning"
+
+msgctxt "ContingencyTables|"
+msgid "Ascending"
+msgstr "Stigande"
+
+msgctxt "ContingencyTables|"
+msgid "Descending"
+msgstr "Fallande"
+
+msgctxt "ContingencyTables|"
+msgid "Column Order"
+msgstr "Kolumnordning"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows"
+msgstr "Rader"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns"
+msgstr "Kolumner"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Counts"
+msgstr "Antal"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Layers"
+msgstr "Lager"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Statistics"
+msgstr "Statistik"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Sample"
+msgstr "Stickprovsmodell"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Poisson"
+msgstr "Poisson"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Joint multinomial"
+msgstr "Gemensam multinomialfördelning"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Indep. multinomial, rows fixed"
+msgstr "Oberoende multinomialfördelningar, fasta radsummor"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Indep. multinomial, columns fixed"
+msgstr "Oberoende multinomialfördelningar, fasta kolumnsummor"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Hypergeometric (2x2 only)"
+msgstr "Hypergeometrisk (bara 2×2)"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Additional Statistics"
+msgstr "Ytterligare statistik"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Log odds ratio (2x2 only)"
+msgstr "Logaritmerad oddskvot (bara 2×2)"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Credible interval"
+msgstr "Trovärdighetsintervall"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Cramer's V"
+msgstr "Cramérs V"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Alt. Hypothesis"
+msgstr "Alternativhypotes"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one ≠ Group two"
+msgstr "Grupp 1 ≠ Grupp 2"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one > Group two"
+msgstr "Grupp 1 > Grupp 2"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one < Group two"
+msgstr "Grupp 1 < Grupp 2"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Additional info"
+msgstr "Ytterligare information"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Prior"
+msgstr "Priorfördelning"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Prior concentration"
+msgstr "Priorfördelningens koncentration"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Cells"
+msgstr "Celler"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Percentages"
+msgstr "Procentandelar"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Row"
+msgstr "Rad"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Column"
+msgstr "Kolumn"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Total"
+msgstr "Totalt"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Options"
+msgstr "Alternativ"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Row Order"
+msgstr "Radordning"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Ascending"
+msgstr "Stigande"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Descending"
+msgstr "Fallande"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Column Order"
+msgstr "Kolumnordning"
+
+msgctxt "MultinomialTest|"
+msgid "Factor"
+msgstr "Faktor"
+
+msgctxt "MultinomialTest|"
+msgid "Counts"
+msgstr "Antal"
+
+msgctxt "MultinomialTest|"
+msgid "Expected Counts"
+msgstr "Förväntade antal"
+
+msgctxt "MultinomialTest|"
+msgid "Test Values"
+msgstr "Testvärden"
+
+msgctxt "MultinomialTest|"
+msgid "Equal proportions (multinomial test)"
+msgstr "Lika andelar (multinomialtest)"
+
+msgctxt "MultinomialTest|"
+msgid "Additional Statistics"
+msgstr "Ytterligare statistik"
+
+msgctxt "MultinomialTest|"
+msgid "Descriptives"
+msgstr "Beskrivande statistik"
+
+msgctxt "MultinomialTest|"
+msgid "Confidence interval"
+msgstr "Konfidensintervall"
+
+msgctxt "MultinomialTest|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk–Sellkes maximala p-kvot"
+
+msgctxt "MultinomialTest|"
+msgid "Display"
+msgstr "Visa"
+
+msgctxt "MultinomialTest|"
+msgid "Proportions"
+msgstr "Andelar"
+
+msgctxt "MultinomialTest|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "MultinomialTest|"
+msgid "Descriptives plot"
+msgstr "Diagram för beskrivande statistik"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Factor"
+msgstr "Faktor"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Counts"
+msgstr "Antal"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Expected Counts"
+msgstr "Förväntade antal"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Test Values"
+msgstr "Testvärden"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Equal proportions"
+msgstr "Lika andelar"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Additional Statistics"
+msgstr "Ytterligare statistik"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Descriptives"
+msgstr "Beskrivande statistik"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Trovärdighetsintervall"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Display"
+msgstr "Visa"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Proportions"
+msgstr "Andelar"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Descriptives plot"
+msgstr "Diagram för beskrivande statistik"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Prior"
+msgstr "Priorfördelning"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "Ingen faktor har angetts"
+
+msgctxt "RegressionLogLinear|"
+msgid "Counts (optional)"
+msgstr "Antal (valfritt)"
+
+msgctxt "RegressionLogLinear|"
+msgid "Factors"
+msgstr "Faktorer"
+
+msgctxt "RegressionLogLinear|"
+msgid "Model"
+msgstr "Modell"
+
+msgctxt "RegressionLogLinear|"
+msgid "Components"
+msgstr "Komponenter"
+
+msgctxt "RegressionLogLinear|"
+msgid "Model Terms"
+msgstr "Modelltermer"
+
+msgctxt "RegressionLogLinear|"
+msgid "Statistics"
+msgstr "Statistik"
+
+msgctxt "RegressionLogLinear|"
+msgid "Regression Coefficient"
+msgstr "Regressionskoefficient"
+
+msgctxt "RegressionLogLinear|"
+msgid "Estimates"
+msgstr "Skattningar"
+
+msgctxt "RegressionLogLinear|"
+msgid "Confidence intervals"
+msgstr "Konfidensintervall"
+
+msgctxt "RegressionLogLinear|"
+msgid "Interval"
+msgstr "Intervall"
+
+msgctxt "RegressionLogLinear|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk–Sellkes maximala p-kvot"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Counts (optional)"
+msgstr "Antal (valfritt)"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Factors"
+msgstr "Faktorer"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Prior"
+msgstr "Priorfördelning"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shape"
+msgstr "Formparameter"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Scale"
+msgstr "Skalparameter"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model Cut-offs"
+msgstr "Gränser för modellvisning"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Display best"
+msgstr "Visa de bästa"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "models"
+msgstr "modellerna"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Posterior prob."
+msgstr "Posterior sannolikhet"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model"
+msgstr "Modell"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Components"
+msgstr "Komponenter"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model Terms"
+msgstr "Modelltermer"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Statistics"
+msgstr "Statistik"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Regression Coefficients"
+msgstr "Regressionskoefficienter"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Estimates"
+msgstr "Skattningar"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Credible intervals"
+msgstr "Trovärdighetsintervall"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Interval"
+msgstr "Intervall"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Submodel"
+msgstr "Delmodell"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Advanced"
+msgstr "Avancerat"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Samples"
+msgstr "Dragningar"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Auto"
+msgstr "Automatiskt"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Manual"
+msgstr "Manuellt"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "No. samples"
+msgstr "Antal dragningar"
+
+msgctxt "ContingencyTables|"
+msgid "Odds ratio (2x2 only)"
+msgstr "Oddskvot (bara 2×2)"
+
+msgctxt "ContingencyTables|"
+msgid "Log Odds Ratio"
+msgstr "Logaritmerad oddskvot"
+
+msgctxt "Description|"
+msgid "Analyses for count data"
+msgstr "Analyser av antalsdata"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Level #"
+msgstr "Nivå #"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Direction"
+msgstr "Riktning"
+
+msgctxt "ContingencyTables|"
+msgid "Pearson"
+msgstr "Pearson"
+
+msgctxt "ABTestBayesian|"
+msgid "Log Odds Ratio"
+msgstr "Logaritmerad oddskvot"
+
+msgctxt "ABTestBayesian|"
+msgid "Odds Ratio"
+msgstr "Oddskvot"
+
+msgctxt "ABTestBayesian|"
+msgid "Relative Risk"
+msgstr "Relativ risk"
+
+msgctxt "ABTestBayesian|"
+msgid "Absolute Risk"
+msgstr "Absolut riskskillnad"
+
+msgctxt "ABTestBayesian|"
+msgid "p1 & p2"
+msgstr "p1 & p2"
+
+msgctxt "ABTestBayesian|"
+msgid "p1"
+msgstr "p1"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Expected"
+msgstr "Förväntade"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Residuals"
+msgstr "Residualer"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Unstandardized"
+msgstr "Ostandardiserade"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Pearson"
+msgstr "Pearson"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Standardized"
+msgstr "Standardiserade"
+
+msgctxt "MultinomialTest|"
+msgid "Custom expected proportions (χ² test)"
+msgstr "Egna förväntade andelar (χ²-test)"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Custom expected proportions"
+msgstr "Egna förväntade andelar"
+
+msgctxt "Description|"
+msgid "Informed Multinomial Test"
+msgstr "Informerat multinomialtest"
+
+msgctxt "Description|"
+msgid "Informed Bayesian Multinomial Test"
+msgstr "Informerat bayesianskt multinomialtest"
+
+msgctxt "Description|"
+msgid "Informed Multi-Binomial Test"
+msgstr "Informerat multibinomialtest"
+
+msgctxt "Description|"
+msgid "Informed Bayesian Multi-Binomial Test"
+msgstr "Informerat bayesianskt multibinomialtest"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Factor"
+msgstr "Faktor"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Successes"
+msgstr "Lyckade utfall"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sample Size"
+msgstr "Stickprovsstorlek"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Bayes Factor Comparison"
+msgstr "Bayesfaktorjämförelse"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Encompassing"
+msgstr "Övergripande"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Null"
+msgstr "Nollmodell"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "vs."
+msgstr "mot"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Table"
+msgstr "Tabell"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Plot"
+msgstr "Diagram"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Display"
+msgstr "Visa"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Counts"
+msgstr "Antal"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Proportions"
+msgstr "Andelar"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Posterior plot"
+msgstr "Posteriorfördelningsdiagram"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Trovärdighetsintervall"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "Ingen faktor har angetts"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Level #"
+msgstr "Nivå #"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Order Restricted Hypotheses"
+msgstr "Hypoteser med ordningsrestriktioner"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line,\n"
+"e.g., Low <= Mid <= High\n"
+"where 'Low'/'Mid'/'High' are the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr "Ange varje restriktion för en hypotes på en ny rad,\nt.ex. Low <= Mid <= High\ndär Low/Mid/High är faktornivåernas namn.\nKlicka på plusikonen för att lägga till fler hypoteser. \nKlicka på informationsikonen för fler exempel."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr "Klicka för mer information om syntaxen för ordningsrestriktioner."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Model 1"
+msgstr "Modell 1"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr "Ctrl + Retur för att tillämpa. Klicka på den blå knappen ovanför för hjälp med restriktionssyntaxen"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Advanced"
+msgstr "Avancerat"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Estimation settings"
+msgstr "Skattningsinställningar"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Burnin (MCMC)"
+msgstr "Inkörning (MCMC)"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Iterations (MCMC)"
+msgstr "Iterationer (MCMC)"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Maximum samples (bridgesampling)"
+msgstr "Högsta antal dragningar (bryggsampling)"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Factor"
+msgstr "Faktor"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Counts"
+msgstr "Antal"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Bayes Factor Comparison"
+msgstr "Bayesfaktorjämförelse"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Encompassing"
+msgstr "Övergripande"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Null"
+msgstr "Nollmodell"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "vs."
+msgstr "mot"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Table"
+msgstr "Tabell"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Plot"
+msgstr "Diagram"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Display"
+msgstr "Visa"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Proportions"
+msgstr "Andelar"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Posterior plot"
+msgstr "Posteriorfördelningsdiagram"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Trovärdighetsintervall"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "Ingen faktor har angetts"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Level #"
+msgstr "Nivå #"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Order Restricted Hypotheses"
+msgstr "Hypoteser med ordningsrestriktioner"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line,\n"
+"e.g., Low <= Mid <= High\n"
+"where 'Low'/'Mid'/'High' are the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr "Ange varje restriktion för en hypotes på en ny rad,\nt.ex. Low <= Mid <= High\ndär Low/Mid/High är faktornivåernas namn.\nKlicka på plusikonen för att lägga till fler hypoteser. \nKlicka på informationsikonen för fler exempel."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr "Klicka för mer information om syntaxen för ordningsrestriktioner."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Model 1"
+msgstr "Modell 1"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr "Ctrl + Retur för att tillämpa. Klicka på den blå knappen ovanför för hjälp med restriktionssyntaxen"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Advanced"
+msgstr "Avancerat"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Estimation settings"
+msgstr "Skattningsinställningar"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Burnin (MCMC)"
+msgstr "Inkörning (MCMC)"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Iterations (MCMC)"
+msgstr "Iterationer (MCMC)"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Maximum samples (bridgesampling)"
+msgstr "Högsta antal dragningar (bryggsampling)"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sequential analysis plot"
+msgstr "Diagram för sekventiell analys"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Bayes factors"
+msgstr "Bayesfaktorer"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Posterior probability"
+msgstr "Posterior sannolikhet"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Prior Distribution"
+msgstr "Priorfördelning"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "Priorsannolikhet för modeller"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Model"
+msgstr "Modell"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Sekventiell analys"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Number of steps"
+msgstr "Antal steg"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Include"
+msgstr "Inkludera"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Null model"
+msgstr "Nollmodell"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Encompassing model"
+msgstr "Övergripande modell"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Sequential analysis plot"
+msgstr "Diagram för sekventiell analys"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Bayes factors"
+msgstr "Bayesfaktorer"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Posterior probability"
+msgstr "Posterior sannolikhet"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Prior Distribution"
+msgstr "Priorfördelning"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "Priorsannolikhet för modeller"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Model"
+msgstr "Modell"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Sekventiell analys"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Number of steps"
+msgstr "Antal steg"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Include"
+msgstr "Inkludera"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Null model"
+msgstr "Nollmodell"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Encompassing model"
+msgstr "Övergripande modell"
+
+msgctxt "ContingencyTables|"
+msgid "Observed"
+msgstr "Observerade"
+
+msgctxt "ContingencyTables|"
+msgid "Margin"
+msgstr "Marginal"
+
+msgctxt "ContingencyTables|"
+msgid "Show totals"
+msgstr "Visa summor"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Observed"
+msgstr "Observerade"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Margin"
+msgstr "Marginal"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show totals"
+msgstr "Visa summor"
+
+msgctxt "BinomialTest|"
+msgid "Descriptives plots"
+msgstr "Diagram för beskrivande statistik"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Descriptives plots"
+msgstr "Diagram för beskrivande statistik"
+
+msgctxt "BinomialTest|"
+msgid "Counts (optional)"
+msgstr "Antal (valfritt)"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Variables"
+msgstr "Variabler"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Counts (optional)"
+msgstr "Antal (valfritt)"
+
+msgctxt "ContingencyTables|"
+msgid "Counts (optional)"
+msgstr "Antal (valfritt)"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Counts (optional)"
+msgstr "Antal (valfritt)"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"The Bayesian A/B test allows one to monitor the evidence for the hypotheses "
+"that an intervention or treatment has either a positive effect, a negative "
+"effect or no effect."
+msgstr "Med det bayesianska A/B-testet kan du följa evidensen för hypoteserna att en intervention eller behandling har en positiv effekt, en negativ effekt eller ingen effekt."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"**Input**\n"
+"1. Each of the below elements needs to be an integer.\n"
+"2. A cumulative sequence of successes/trials can also be given as input."
+msgstr "**Indata**\n1. Alla värden nedan måste vara heltal.\n2. Du kan även ange en kumulativ följd av lyckade utfall och försök."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of successes in group 1 (control condition)."
+msgstr "Antal lyckade utfall i grupp 1 (kontrollbetingelsen)."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of trials in group 1 (control condition)."
+msgstr "Antal försök i grupp 1 (kontrollbetingelsen)."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of successes in group 2 (experimental condition)."
+msgstr "Antal lyckade utfall i grupp 2 (experimentbetingelsen)."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of trials in group 2 (experimental condition)."
+msgstr "Antal försök i grupp 2 (experimentbetingelsen)."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the mean for the normal prior on the test-relevant log odds ratio."
+msgstr "Anger normalpriorfördelningens medelvärde för den logaritmerade oddskvot som testet gäller."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the standard deviation for the normal prior on the test-relevant "
+"log odds ratio."
+msgstr "Anger normalpriorfördelningens standardavvikelse för den logaritmerade oddskvot som testet gäller."
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the counts and proportion for each group."
+msgstr "Visar antal och andel för varje grupp."
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the prior and posterior density for the quantity of interest."
+msgstr "Visar prior- och posteriortätheten för den valda storheten."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Displays the development of posterior probabilities as the data come in. The "
+"probability wheels visualize prior and posterior probabilities of the "
+"hypotheses."
+msgstr "Visar hur de posteriora sannolikheterna utvecklas när data tillkommer. Sannolikhetshjulen visar hypotesernas priora och posteriora sannolikheter."
+
+msgctxt "ABTestBayesian|"
+msgid "Plots parameter prior distributions."
+msgstr "Ritar parametrarnas priorfördelningar."
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the prior sensitivity analysis."
+msgstr "Visar känslighetsanalysen för priorfördelningen."
+
+msgctxt "ABTestBayesian|"
+msgid "Compares each model against the model selected"
+msgstr "Jämför varje modell med den valda modellen"
+
+msgctxt "ABTestBayesian|"
+msgid "Compare to best model."
+msgstr "Jämför med den bästa modellen."
+
+msgctxt "ABTestBayesian|"
+msgid "Compare to null model."
+msgstr "Jämför med nollmodellen."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies the prior probabilities for the four hypotheses."
+msgstr "Anger priorsannolikheterna för de fyra hypoteserna."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability is identical (there is no effect)."
+msgstr "Anger att sannolikheten för ett lyckat utfall är densamma (ingen effekt)."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability in the experimental condition is "
+"higher than in the control condition."
+msgstr "Anger att sannolikheten för ett lyckat utfall är högre i experimentbetingelsen än i kontrollbetingelsen."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability in the experimental condition is "
+"lower than in the control condition."
+msgstr "Anger att sannolikheten för ett lyckat utfall är lägre i experimentbetingelsen än i kontrollbetingelsen."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability differs between the control and "
+"experimental condition, but does not specify which one is higher."
+msgstr "Anger att sannolikheten för ett lyckat utfall skiljer sig mellan kontroll- och experimentbetingelsen, utan att ange vilken som är högst."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the number of importance samples for obtaining log marginal "
+"likelihood for (H+) and (H-) and the number of posterior samples."
+msgstr "Anger antalet viktade dragningar (importance sampling) för att beräkna logaritmerad marginell likelihood för H+ och H− samt antalet posteriordragningar."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies in how many discrete steps the μ step range is partitioned."
+msgstr "Anger hur många diskreta steg som μ-intervallet delas in i."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies in how many discrete steps the σ step range is partitioned."
+msgstr "Anger hur många diskreta steg som σ-intervallet delas in i."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies the range of μ and σ values to consider."
+msgstr "Anger vilka μ- och σ-värden som ska undersökas."
+
+msgctxt "BinomialTest|"
+msgid ""
+"The binomial test allows the user to test whether a proportion of a "
+"dichotomous variable is equal to a test value (=presumed population value). "
+"The analysis returns a binomial test for each level of the dependent "
+"variable against all other levels, so it will also work for variables with "
+"more than two levels.\n"
+"## Assumptions\n"
+"- The variable should be a dichotomous scale.\n"
+"- Observations should be independent."
+msgstr "Med binomialtestet kan du pröva om en andel i en kategorisk variabel är lika med ett testvärde (antaget populationsvärde). För varje nivå i den beroende variabeln görs ett binomialtest mot alla övriga nivåer tillsammans, så analysen fungerar även för variabler med fler än två nivåer.\n## Antaganden\n- Utfallet ska kunna delas in i två kategorier.\n- Observationerna ska vara oberoende."
+
+msgctxt "BinomialTest|"
+msgid ""
+"The proportion of the variable under the null hypothesis - the baseline for "
+"comparison."
+msgstr "Variabelns andel enligt nollhypotesen, som används som jämförelsevärde."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion is not equal to test "
+"value."
+msgstr "Tvåsidig alternativhypotes: Andelen är inte lika med testvärdet."
+
+msgctxt "BinomialTest|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is larger than the test "
+"value."
+msgstr "Ensidig alternativhypotes: Andelen är större än testvärdet."
+
+msgctxt "BinomialTest|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is smaller than the "
+"test value."
+msgstr "Ensidig alternativhypotes: Andelen är mindre än testvärdet."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "Konfidensnivå i procent. Standardvärdet är 95."
+
+msgctxt "BinomialTest|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "En övre gräns för evidensen till förmån för alternativhypotesen framför nollhypotesen, beräknad från p-värdet."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Visualises the proportion and confidence interval of the two different "
+"values of your dichotomous variable."
+msgstr "Visar andelen och konfidensintervallet för den dikotoma variabelns två värden."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"The Bayesian binomial test allows you to test whether a proportion of a "
+"dichotomous variable is equal to a test value (presumed population value). "
+"The analysis returns a binomial test for each level of the dependent "
+"variable against all other levels, so it will also work for variables with "
+"more than two levels.\n"
+"## Assumptions\n"
+"- The variable should be a dichotomous scale.\n"
+"- Observations should be independent."
+msgstr "Med det bayesianska binomialtestet kan du pröva om en andel i en kategorisk variabel är lika med ett testvärde (antaget populationsvärde). För varje nivå i den beroende variabeln görs ett binomialtest mot alla övriga nivåer tillsammans, så analysen fungerar även för variabler med fler än två nivåer.\n## Antaganden\n- Utfallet ska kunna delas in i två kategorier.\n- Observationerna ska vara oberoende."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"The proportion of the variable under the null hypothesis - the baseline for "
+"comparison."
+msgstr "Variabelns andel enligt nollhypotesen, som används som jämförelsevärde."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion is not equal to test "
+"value."
+msgstr "Tvåsidig alternativhypotes: Andelen är inte lika med testvärdet."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is larger than the test "
+"value."
+msgstr "Ensidig alternativhypotes: Andelen är större än testvärdet."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is smaller than the "
+"test value."
+msgstr "Ensidig alternativhypotes: Andelen är mindre än testvärdet."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Sets how much prior belief you have in success. When a = b = 1, this "
+"corresponds to a uniform prior distribution."
+msgstr "Styr priorfördelningens vikt för lyckade utfall. När a = b = 1 är priorfördelningen likformig."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Sets how much prior belief you have in failure. When a = b = 1, this "
+"corresponds to a uniform prior distribution."
+msgstr "Styr priorfördelningens vikt för misslyckade utfall. När a = b = 1 är priorfördelningen likformig."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Displays the prior and posterior density of the population proportion under "
+"the alternative hypothesis."
+msgstr "Visar populationsandelens prior- och posteriortäthet under alternativhypotesen."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Shows the Bayes factor using the chosen prior, a probability wheel showing "
+"evidence for each hypothesis, and the median with 95% credible interval of "
+"the effect size."
+msgstr "Visar bayesfaktorn med den valda priorfördelningen, ett sannolikhetshjul med evidensen för varje hypotes samt medianen och ett trovärdighetsintervall på 95 % för populationsandelen."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor as the data come in using the "
+"user-defined prior."
+msgstr "Visar hur bayesfaktorn utvecklas när data tillkommer, med den användardefinierade priorfördelningen."
+
+msgctxt "BinomialTestBayesian|"
+msgid "Display descriptives plots."
+msgstr "Visa diagram för beskrivande statistik."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Display central credible intervals. A credible interval shows the "
+"probability that the true effect size lies within certain values. The "
+"default credible interval is set at 95%."
+msgstr "Visa centrala trovärdighetsintervall. Ett sådant intervall innehåller den angivna posteriora sannolikhetsmassan för populationsandelen, givet data och modellen. Standardnivån är 95 %."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Contingency tables allow the user to identify how the frequencies of one "
+"categorical variable relate to another, helping to determine associations "
+"between variables."
+msgstr "Kontingenstabeller visar hur frekvenserna för en kategorisk variabel hänger samman med en annan och hjälper dig att undersöka samband mellan variablerna."
+
+msgctxt "ContingencyTables|"
+msgid "Pearson’s chi-squared test for independence."
+msgstr "Pearsons chi-två-test av oberoende."
+
+msgctxt "ContingencyTables|"
+msgid "Applies Yates’ correction for continuity (for 2×2 tables)."
+msgstr "Använder Yates kontinuitetskorrektion (för 2×2-tabeller)."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Calculates the likelihood of the data under the alternative hypothesis "
+"divided by the likelihood of the data under the null hypothesis."
+msgstr "Beräknar likelihoodkvotstestets teststorhet: två gånger logaritmen av kvoten mellan likelihood under alternativhypotesen och likelihood under nollhypotesen."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "En övre gräns för evidensen till förmån för alternativhypotesen framför nollhypotesen, beräknad från p-värdet."
+
+msgctxt "ContingencyTables|"
+msgid "Displays the odds ratio for 2×2 tables (ad/bc)."
+msgstr "Visar oddskvoten för 2×2-tabeller (ad/bc)."
+
+msgctxt "ContingencyTables|"
+msgid "Shows the log-transformed odds ratio."
+msgstr "Visar den logaritmerade oddskvoten."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "Konfidensnivå i procent. Standardvärdet är 95."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Specify the direction of the alternative hypothesis for Fisher's exact test."
+msgstr "Ange alternativhypotesens riktning för Fishers exakta test."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion of group 1 is not equal "
+"to the proportion of group 2."
+msgstr "Tvåsidig alternativhypotes: Andelen i grupp 1 är inte lika med andelen i grupp 2."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is greater "
+"than the proportion of group 2."
+msgstr "Ensidig alternativhypotes: Andelen i grupp 1 är större än andelen i grupp 2."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is less than "
+"the proportion of group 2."
+msgstr "Ensidig alternativhypotes: Andelen i grupp 1 är mindre än andelen i grupp 2."
+
+msgctxt "ContingencyTables|"
+msgid "Measure of association for nominal variables (based on χ²)."
+msgstr "Sambandsmått för nominala variabler (baserat på χ²)."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Effect size for nominal association; Phi (2×2), Cramer’s V (larger tables)."
+msgstr "Effektstorlek för nominala samband: fi (2×2) och Cramérs V (större tabeller)."
+
+msgctxt "ContingencyTables|"
+msgid "Proportion reduction in error measure for nominal data."
+msgstr "Mått på den proportionella minskningen av prediktionsfel för nominala data."
+
+msgctxt "ContingencyTables|"
+msgid "Measure of ordinal association based on concordant/discordant pairs."
+msgstr "Mått på ordinala samband baserat på konkordanta och diskordanta par."
+
+msgctxt "ContingencyTables|"
+msgid "Ordinal correlation adjusting for ties."
+msgstr "Ordinal korrelation som tar hänsyn till lika rangtal."
+
+msgctxt "ContingencyTables|"
+msgid "Show actual counts from the data."
+msgstr "Visa observerade antal i data."
+
+msgctxt "ContingencyTables|"
+msgid "Show counts expected under the null hypothesis."
+msgstr "Visa förväntade antal under nollhypotesen."
+
+msgctxt "ContingencyTables|"
+msgid "Computed by (observed - expected)."
+msgstr "Beräknas som observerat minus förväntat."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Standardized residuals; computed by (observed - expected) / √(expected)."
+msgstr "Pearson-residualer, beräknade som (observerat − förväntat) / √(förväntat)."
+
+msgctxt "ContingencyTables|"
+msgid "Adjusted Pearson"
+msgstr "Justerade Pearson-residualer"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Accounts for row/column totals; computed by (observed - expected) / "
+"√(expected × (1 - row marginal proportion) × (1 - column marginal "
+"proportion))."
+msgstr "Tar hänsyn till rad- och kolumnsummor och beräknas som (observerat − förväntat) / √(förväntat × (1 − radens marginalandel) × (1 − kolumnens marginalandel))."
+
+msgctxt "ContingencyTables|"
+msgid "Shows row-wise percentages."
+msgstr "Visar procentandelar inom varje rad."
+
+msgctxt "ContingencyTables|"
+msgid "Shows column-wise percentages."
+msgstr "Visar procentandelar inom varje kolumn."
+
+msgctxt "ContingencyTables|"
+msgid "Shows percentages of total."
+msgstr "Visar procentandelar av totalen."
+
+msgctxt "ContingencyTables|"
+msgid "Shows row and column totals."
+msgstr "Visar rad- och kolumnsummor."
+
+msgctxt "ContingencyTables|"
+msgid "Rows sorted in numerical order."
+msgstr "Rader sorteras i stigande numerisk ordning."
+
+msgctxt "ContingencyTables|"
+msgid "Rows sorted in reverse numerical order."
+msgstr "Rader sorteras i fallande numerisk ordning."
+
+msgctxt "ContingencyTables|"
+msgid "Columns sorted in numerical order."
+msgstr "Kolumner sorteras i stigande numerisk ordning."
+
+msgctxt "ContingencyTables|"
+msgid "Columns sorted in reverse numerical order."
+msgstr "Kolumner sorteras i fallande numerisk ordning."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes independent Poisson-distributed counts for each cell."
+msgstr "Antar oberoende Poissonfördelade antal i varje cell."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes all cell counts come from one multinomial distribution."
+msgstr "Antar att alla cellantal kommer från en gemensam multinomialfördelning."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Each row is a separate multinomial distribution; row totals are fixed."
+msgstr "Varje rad har en separat multinomialfördelning; radsummorna är fasta."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Each column is a separate multinomial distribution; column totals are fixed."
+msgstr "Varje kolumn har en separat multinomialfördelning; kolumnsummorna är fasta."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes fixed row and column totals; suitable for exact tests."
+msgstr "Antar fasta rad- och kolumnsummor; lämplig för exakta test."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Displays the odds ratio for 2×2 tables (ad/bc) with a credible interval."
+msgstr "Visar oddskvoten för 2×2-tabeller (ad/bc) med ett trovärdighetsintervall."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Range where the true log odds ratio likely falls, given the data."
+msgstr "Intervall för den logaritmerade oddskvoten enligt posteriorfördelningen, givet data."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion of group 1 is not equal "
+"to the proportion of group 2."
+msgstr "Tvåsidig alternativhypotes: Andelen i grupp 1 är inte lika med andelen i grupp 2."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is greater "
+"than the proportion of group 2."
+msgstr "Ensidig alternativhypotes: Andelen i grupp 1 är större än andelen i grupp 2."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is less than "
+"the proportion of group 2."
+msgstr "Ensidig alternativhypotes: Andelen i grupp 1 är mindre än andelen i grupp 2."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Displays a graphical summary of the log odds ratio."
+msgstr "Visar en grafisk sammanfattning av den logaritmerade oddskvoten."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Controls how strongly the prior favours equal proportions."
+msgstr "Styr hur starkt priorfördelningen gynnar lika andelar."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show actual counts from the data."
+msgstr "Visa observerade antal i data."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show counts expected under the null hypothesis."
+msgstr "Visa förväntade antal under nollhypotesen."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows row-wise percentages."
+msgstr "Visar procentandelar inom varje rad."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows column-wise percentages."
+msgstr "Visar procentandelar inom varje kolumn."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows percentages of total."
+msgstr "Visar procentandelar av totalen."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows row and column totals."
+msgstr "Visar rad- och kolumnsummor."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows sorted in numerical order."
+msgstr "Rader sorteras i stigande numerisk ordning."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows sorted in reverse numerical order."
+msgstr "Rader sorteras i fallande numerisk ordning."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns sorted in numerical order."
+msgstr "Kolumner sorteras i stigande numerisk ordning."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns sorted in reverse numerical order."
+msgstr "Kolumner sorteras i fallande numerisk ordning."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Compares each model to an encompassing (broad) model that includes all "
+"others."
+msgstr "Jämför varje modell med en övergripande modell som omfattar alla övriga modeller."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Compares each model to the null (equal proportions)."
+msgstr "Jämför varje modell med nollmodellen (lika andelar)."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Compares each model against a specific selected model."
+msgstr "Jämför varje modell med en viss vald modell."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays a summary table of observed counts or proportions."
+msgstr "Visar en sammanfattande tabell med observerade antal eller andelar."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Shows a plot of observed counts or proportions."
+msgstr "Visar ett diagram med observerade antal eller andelar."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "Visar den beskrivande statistiken som antal."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Visar den beskrivande statistiken som andelar."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the posterior distribution with credible intervals."
+msgstr "Visar posteriorfördelningen med trovärdighetsintervall."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor or posterior probability as the "
+"data come in."
+msgstr "Visar hur bayesfaktorn eller den posteriora sannolikheten utvecklas när data tillkommer."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the progression of Bayes factor values."
+msgstr "Visar bayesfaktorns utveckling."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the progression of the posterior probability."
+msgstr "Visar den posteriora sannolikhetens utveckling."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Number of initial MCMC samples to discard before analysis begins, allowing "
+"the chain to stabilize."
+msgstr "Antal inledande MCMC-dragningar som utelämnas för att kedjan ska hinna stabiliseras."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Total number of MCMC samples used for estimating the posterior after burn-in."
+msgstr "Totalt antal MCMC-dragningar för att skatta posteriorfördelningen efter inkörningen."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Max number of samples used to estimate marginal likelihoods for computing "
+"Bayes factors."
+msgstr "Högsta antal dragningar för att skatta marginell likelihood vid beräkning av bayesfaktorer."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Number of data points at which the Bayes factor is updated during sequential "
+"analysis."
+msgstr "Antal datapunkter där bayesfaktorn uppdateras under den sekventiella analysen."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Compares each model to the null (equal proportions)."
+msgstr "Jämför varje modell med nollmodellen (lika andelar)."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Compares each model to an encompassing (broad) model that includes all "
+"others."
+msgstr "Jämför varje modell med en övergripande modell som omfattar alla övriga modeller."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Compares each model against a specific selected model."
+msgstr "Jämför varje modell med en viss vald modell."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays a summary table of observed counts or proportions."
+msgstr "Visar en sammanfattande tabell med observerade antal eller andelar."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Shows a plot of observed counts or proportions."
+msgstr "Visar ett diagram med observerade antal eller andelar."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "Visar den beskrivande statistiken som antal."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Visar den beskrivande statistiken som andelar."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the posterior distribution with credible intervals."
+msgstr "Visar posteriorfördelningen med trovärdighetsintervall."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor or posterior probability as the "
+"data come in."
+msgstr "Visar hur bayesfaktorn eller den posteriora sannolikheten utvecklas när data tillkommer."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the progression of Bayes factor values."
+msgstr "Visar bayesfaktorns utveckling."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the progression of the posterior probability."
+msgstr "Visar den posteriora sannolikhetens utveckling."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Number of initial MCMC samples to discard before analysis begins, allowing "
+"the chain to stabilize."
+msgstr "Antal inledande MCMC-dragningar som utelämnas för att kedjan ska hinna stabiliseras."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Total number of MCMC samples used for estimating the posterior after burn-in."
+msgstr "Totalt antal MCMC-dragningar för att skatta posteriorfördelningen efter inkörningen."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Max number of samples used to estimate marginal likelihoods for computing "
+"Bayes factors."
+msgstr "Högsta antal dragningar för att skatta marginell likelihood vid beräkning av bayesfaktorer."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Number of data points at which the Bayes factor is updated during sequential "
+"analysis."
+msgstr "Antal datapunkter där bayesfaktorn uppdateras under den sekventiella analysen."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"The multinomial test allows the user to test whether an observed "
+"distribution of cell counts corresponds to an expected distribution.\n"
+"## Assumptions\n"
+"- The variable of interest should be categorical."
+msgstr "Med multinomialtestet kan du pröva om en observerad fördelning av cellantal motsvarar en förväntad fördelning.\n## Antaganden\n- Den undersökta variabeln ska vara kategorisk."
+
+msgctxt "MultinomialTest|"
+msgid "**Input**"
+msgstr "**Indata**"
+
+msgctxt "MultinomialTest|"
+msgid "The categorical variable we are interested in."
+msgstr "Den kategoriska variabel du vill undersöka."
+
+msgctxt "MultinomialTest|"
+msgid "The variable that contains the count data."
+msgstr "Variabeln som innehåller antalsdata."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"If the data includes a variable representing expected cell counts, enter it "
+"here; its values define the null hypothesis."
+msgstr "Om datamängden innehåller en variabel med förväntade cellantal anger du den här. Dess värden bestämmer nollhypotesen."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Checks if observed counts across categories are uniformly distributed. It "
+"compares observed counts to what we'd expect by chance using a chi-squared "
+"test. A significant difference suggests the categories aren't equally likely."
+msgstr "Prövar om kategorierna har samma sannolikhet genom att jämföra observerade och förväntade antal med ett chi-två-test. Ett signifikant resultat talar mot lika sannolikheter."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Checks if observed counts match a specific expected distribution. By "
+"default, it tests for a uniform distribution, but you can set your own "
+"expectations. A significant difference suggests the actual distribution "
+"doesn’t fit the expected one."
+msgstr "Prövar om observerade antal stämmer med en viss förväntad fördelning. Som standard används en likformig fördelning, men du kan ange egna förväntade andelar. Ett signifikant resultat talar mot den förväntade fördelningen."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Displays the descriptives of the observed and expected counts as well as the "
+"confidence intervals of the observed values."
+msgstr "Visar beskrivande statistik för observerade och förväntade antal samt konfidensintervall för de observerade värdena."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "Konfidensnivå i procent. Standardvärdet är 95."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "En övre gräns för evidensen till förmån för alternativhypotesen framför nollhypotesen, beräknad från p-värdet."
+
+msgctxt "MultinomialTest|"
+msgid "Displays the descriptives as counts."
+msgstr "Visar den beskrivande statistiken som antal."
+
+msgctxt "MultinomialTest|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Visar den beskrivande statistiken som andelar."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Plots the frequencies and the confidence intervals of the observed counts."
+msgstr "Visar frekvenserna och konfidensintervallen för de observerade antalen."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"The Bayesian multinomial test allows the user to test whether an observed "
+"distribution of cell counts corresponds to an expected distribution.\n"
+"## Assumptions\n"
+"- The variable of interest should be categorical."
+msgstr "Med det bayesianska multinomialtestet kan du pröva om en observerad fördelning av cellantal motsvarar en förväntad fördelning.\n## Antaganden\n- Den undersökta variabeln ska vara kategorisk."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "**Input**"
+msgstr "**Indata**"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "The categorical variable we are interested in."
+msgstr "Den kategoriska variabel du vill undersöka."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "The variable that contains the count data."
+msgstr "Variabeln som innehåller antalsdata."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"If the data includes a variable representing expected cell counts, enter it "
+"here; its values define the null hypothesis."
+msgstr "Om datamängden innehåller en variabel med förväntade cellantal anger du den här. Dess värden bestämmer nollhypotesen."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Checks if observed counts across categories are uniformly distributed (the "
+"null hypothesis). A significant difference suggests the categories aren't "
+"equally likely."
+msgstr "Prövar nollhypotesen att kategorierna har samma sannolikhet. Evidensen för och emot hypotesen bedöms med en bayesfaktor."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Checks if observed counts match a specific expected distribution (the null "
+"hypothesis). By default, it tests for a uniform distribution, but you can "
+"set your own expectations. A significant difference suggests the actual "
+"distribution doesn’t fit the expected one."
+msgstr "Prövar nollhypotesen att observerade antal följer en viss förväntad fördelning. Som standard används en likformig fördelning, men du kan ange egna förväntade andelar. Evidensen bedöms med bayesfaktorer."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Displays a table containing the categories of interest, the observed values "
+"and the expected values under the specified hypotheses."
+msgstr "Visar en tabell med de valda kategorierna, observerade värden och förväntade värden under de angivna hypoteserna."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Display central credible intervals. A credible interval shows the "
+"probability that the true effect size lies within certain values. The "
+"default credible interval is set at 95%."
+msgstr "Visa centrala trovärdighetsintervall. Ett sådant intervall innehåller den angivna posteriora sannolikhetsmassan, givet data och modellen. Standardnivån är 95 %."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "Visar den beskrivande statistiken som antal."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Visar den beskrivande statistiken som andelar."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Displays the frequency of the reported counts and the corresponding credible "
+"intervals for every level of the variable of interest."
+msgstr "Visar de rapporterade antalen och motsvarande trovärdighetsintervall för varje nivå av den valda variabeln."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"A credible interval shows the probability that the true effect size lies "
+"within certain values. The default credible interval is set at 95%."
+msgstr "Ett trovärdighetsintervall innehåller den angivna posteriora sannolikhetsmassan, givet data och modellen. Standardnivån är 95 %."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Option to adjust the prior distribution for the vector of cell probabilities."
+msgstr "Inställning för att justera priorfördelningen för vektorn av cellsannolikheter."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Log-linear regression models the logarithm of the dependent variable as a "
+"linear combination of independent variables. It is useful for handling "
+"skewed data and multiplicative relationships."
+msgstr "Loglinjär regression modellerar logaritmen av de förväntade frekvenserna som en linjär kombination av oberoende variabler. Den används för antalsdata och multiplikativa samband."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Displays estimates of the regression coefficients along with their standard "
+"errors, Z-values, and associated p-values."
+msgstr "Visar skattade regressionskoefficienter med standardfel, z-värden och tillhörande p-värden."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "Konfidensnivå i procent. Standardvärdet är 95."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "En övre gräns för evidensen till förmån för alternativhypotesen framför nollhypotesen, beräknad från p-värdet."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Specifies the shape of the prior distribution on the effect size."
+msgstr "Anger priorfördelningens formparameter."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Controls how spread out the prior is; larger = more uncertainty."
+msgstr "Anger priorfördelningens skalparameter, som styr dess spridning."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shows the top N models ranked by posterior probability."
+msgstr "Visar de N modeller som har högst posterior sannolikhet."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Only models with posterior probability above this threshold are shown."
+msgstr "Bara modeller med posterior sannolikhet över detta gränsvärde visas."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Displays estimated regression coefficients for included terms."
+msgstr "Visar skattade regressionskoefficienter för de termer som ingår."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Adds a credible interval for each coefficient estimate."
+msgstr "Lägger till ett trovärdighetsintervall för varje koefficientskattning."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Displays statistics for a specific model index."
+msgstr "Visar statistik för ett visst modellindex."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shows credible intervals for the selected submodel's coefficients."
+msgstr "Visar trovärdighetsintervall för den valda delmodellens koefficienter."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Automatically chooses the number of samples for estimation."
+msgstr "Väljer automatiskt antalet dragningar för skattningen."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Allows you to set the number of posterior samples manually."
+msgstr "Låter dig ange antalet posteriordragningar manuellt."
+
+msgctxt "ContingencyTables|"
+msgid "McNemar's χ² test"
+msgstr "McNemars χ²-test"
+
+msgctxt "ContingencyTables|"
+msgid "Tests equality of two marginal proportions in paired nominal data."
+msgstr "Prövar om två marginalandelar är lika för parade nominala data."
+
+msgctxt "ContingencyTables|"
+msgid "McNemar's χ² continuity correction"
+msgstr "McNemars χ² med kontinuitetskorrektion"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Corrects for error introduced when approximating a discrete distribution "
+"with a continuous one in McNemar's test."
+msgstr "Korrigerar för felet som uppstår när en diskret fördelning approximeras med en kontinuerlig i McNemars test."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is "
+"95. The interval is the Clopper-Pearson interval from stats::binom.test. For "
+"two-sided tests, the p-value uses the minimum-likelihood method (summing the "
+"probabilities of all outcomes that are no more likely than the observed "
+"one), whereas the interval places equal probability in each tail. Because "
+"the interval does not invert the same test, the p-value and the interval can "
+"occasionally disagree about whether the test value is plausible. This can "
+"only happen for two-sided tests with a test value other than 0.5, where the "
+"binomial distribution is asymmetric."
+msgstr "Konfidensnivå i procent. Standardvärdet är 95. Intervallet är Clopper–Pearsons intervall från stats::binom.test. Vid tvåsidiga test beräknas p-värdet med metoden för minsta likelihood: sannolikheterna summeras för alla utfall som är högst lika sannolika som det observerade. Intervallet lämnar däremot lika stor sannolikhet i båda svansarna. Eftersom intervallet inte bygger på en invertering av samma test kan p-värdet och intervallet ibland ge olika besked om testvärdets rimlighet. Detta kan bara inträffa vid tvåsidiga test med ett annat testvärde än 0,5, då binomialfördelningen är asymmetrisk."
+
+msgctxt "DataLibrary|"
+msgid "Dancing Cats and Dogs"
+msgstr "Dansande katter och hundar"
+
+msgctxt "DataLibrary|"
+msgid ""
+"The number of cats and dogs who learned to dance, trained by one of two "
+"types of conditioning. <br><br> The example JASP file demonstrates the use "
+"of a log-linear analysis.<br><br> <i>Fictional data from Andy Field.</i>"
+msgstr "Antalet katter och hundar som lärde sig att dansa efter träning med en av två betingningsmetoder. <br><br> JASP-exempelfilen visar hur loglinjär analys används.<br><br> <i>Fiktiva data från Andy Field.</i>"
+
+msgctxt "DataLibrary|"
+msgid "Dancing Cats"
+msgstr "Dansande katter"
+
+msgctxt "DataLibrary|"
+msgid ""
+"The number of cats who learned to dance, trained by one of two types of "
+"conditioning. <br><br> The example JASP file demonstrates the use of a chi-"
+"squared test of independence.<br><br> <i>Fictional data from Andy Field.</i>"
+msgstr "Antalet katter som lärde sig att dansa efter träning med en av två betingningsmetoder. <br><br> JASP-exempelfilen visar hur chi-två-test av oberoende används.<br><br> <i>Fiktiva data från Andy Field.</i>"
+
+msgctxt "DataLibrary|"
+msgid "Death Penalty"
+msgstr "Dödsstraff"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Court decisions on a death penalty (i.e., yes or no) split by race of a "
+"defendant (i.e., White or Black) and the race of the victim (i.e., White or "
+"Black). <br><br> The example JASP file demonstrates the use of a Bayesian "
+"log-linear analysis.<br><br> <i>Data from Radelet & Pierce (1991).</i>"
+msgstr "Domstolsbeslut om dödsstraff (ja eller nej), uppdelade efter den tilltalades och offrets registrerade raskategori (vit eller svart). <br><br> JASP-exempelfilen visar hur bayesiansk loglinjär analys används.<br><br> <i>Data från Radelet & Pierce (1991).</i>"
+
+msgctxt "DataLibrary|"
+msgid "Emily Rosa"
+msgstr "Emily Rosa"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Correct and incorrect decisions from therapeutic touch practitioners in "
+"Emily Rosa's famous experiment. \"In the initial trial, the subjects stated "
+"the correct location of the investigator's hand in 70 (47%) of 150 tries.\" "
+"<br><br> The example JASP file demonstrates the use of a Bayesian binomial "
+"test.<br><br> <i>Data set reconstructed from the summary information in Rosa "
+"et al. (1998).</i>"
+msgstr "Korrekta och felaktiga bedömningar av utövare av terapeutisk beröring i Emily Rosas välkända experiment. ”I det första försöket angav deltagarna undersökarens hands korrekta placering i 70 (47 %) av 150 försök.” <br><br> JASP-exempelfilen visar hur ett bayesianskt binomialtest används.<br><br> <i>Datamängden är återskapad från sammanfattande uppgifter i Rosa et al. (1998).</i>"
+
+msgctxt "DataLibrary|"
+msgid "Health Habits"
+msgstr "Hälsovanor"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Physical activity and consumption of fruits of 1184 students. <br><br> The "
+"example JASP file demonstrates the use of a chi-squared test of independence."
+"<br><br> <i>Data from Moore, McCabe, & Craig.</i>"
+msgstr "Fysisk aktivitet och fruktkonsumtion hos 1 184 studenter. <br><br> JASP-exempelfilen visar hur chi-två-test av oberoende används.<br><br> <i>Data från Moore, McCabe och Craig.</i>"
+
+msgctxt "DataLibrary|"
+msgid "Hungry Zombies"
+msgstr "Hungriga zombier"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Answers of 12 zombies to the question: \"what is your appetitive state?\" "
+"<br><br> The example JASP file demonstrates the use of a Bayesian binomial "
+"test.<br><br> <i>Fictional data from E.J. Wagenmakers.</i>"
+msgstr "Tolv zombiers svar på frågan: ”Hur hungrig är du?” <br><br> JASP-exempelfilen visar hur ett bayesianskt binomialtest används.<br><br> <i>Fiktiva data från E.J. Wagenmakers.</i>"
+
+msgctxt "DataLibrary|"
+msgid "Listerism"
+msgstr "Listers metod"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Recovery status of patients treated with either Lister's method or ordinary "
+"dressings. <br><br> The example JASP file demonstrates the use of Bayesian "
+"contingency tables.<br><br> <i>Data set reconstructed from the summary "
+"information by MacAlister (1881) and reported in Jamil et al. (2017).</i>"
+msgstr "Tillfrisknande hos patienter som behandlades med Listers metod eller vanliga förband. <br><br> JASP-exempelfilen visar hur bayesianska kontingenstabeller används.<br><br> <i>Datamängden är återskapad från sammanfattande uppgifter i MacAlister (1881) och redovisas i Jamil et al. (2017).</i>"
+
+msgctxt "DataLibrary|"
+msgid "Memory of Life Stresses"
+msgstr "Minnen av stressande livshändelser"
+
+msgctxt "DataLibrary|"
+msgid ""
+"The number of reported life stresses (summed across participants) that "
+"occurred in specific months prior to an interview. <br><br> The example JASP "
+"file demonstrates the use of a multinomial test.<br><br> <i>Subset of the "
+"data reported in Uhleman et al. (1974) provided by Haberman (1978).</i>"
+msgstr "Antalet rapporterade stressande livshändelser, summerade över deltagarna, som inträffade under vissa månader före en intervju. <br><br> JASP-exempelfilen visar hur ett multinomialtest används.<br><br> <i>Ett urval av data från Uhleman et al. (1974), tillhandahållet av Haberman (1978).</i>"
+
+msgctxt "DataLibrary|"
+msgid "MOOC Bias"
+msgstr "Bias i nätkurser"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Response rate from MOOC lecturers to questions posed by eight constructed "
+"identities [i.e., gender (male, female) x race (White, Indian, Black, "
+"Chinese)]. <br><br> The example JASP file demonstrates the use of a chi-"
+"squared test of independence.<br><br> <i>Data from Baker et al. (2018).</i>"
+msgstr "Svarsfrekvens för MOOC-lärare på frågor från åtta konstruerade identiteter [kön (man, kvinna) × ras enligt studiens kategorier (vit, indisk, svart, kinesisk)]. <br><br> JASP-exempelfilen visar hur chi-två-test av oberoende används.<br><br> <i>Data från Baker et al. (2018).</i>"
+
+msgctxt "DataLibrary|"
+msgid "Sun Block Lotions"
+msgstr "Solskyddskrämer"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Responses of 20 participants to the question: \"Which of these two sun block "
+"lotions is better?\" <br><br> The example JASP file demonstrates the use of "
+"a binomial test.<br><br> <i>Fictional data from Moore, McCaib, & Craig "
+"(2012).</i>"
+msgstr "Tjugo deltagares svar på frågan: ”Vilken av dessa två solskyddskrämer är bäst?” <br><br> JASP-exempelfilen visar hur ett binomialtest används.<br><br> <i>Fiktiva data från Moore, McCabe och Craig (2012).</i>"
