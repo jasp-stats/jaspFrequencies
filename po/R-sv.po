@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspFrequencies 0.96.5.1\n"
 "POT-Creation-Date: 2026-12-26 03:33\n"
-"PO-Revision-Date: 2027-01-02 06:18+0000\n"
+"PO-Revision-Date: 2027-01-02 10:50+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -68,10 +68,10 @@ msgid "Sequential Analysis"
 msgstr "Sekventiell analys"
 
 msgid "Bayes Factor Robustness Check"
-msgstr "Robusthetskontroll av bayesfaktorn"
+msgstr "Robusthetskontroll av Bayesfaktorn"
 
 msgid "Prior"
-msgstr "Prior"
+msgstr "Priorfördelning"
 
 msgid "n"
 msgstr "n"
@@ -113,15 +113,13 @@ msgid "Upper"
 msgstr "Övre"
 
 msgid "For all tests, the alternative hypothesis specifies that the proportion is less than %s."
-msgstr ""
-"För samtliga test anger alternativhypotesen att andelen är mindre än %s."
+msgstr "För alla test anger alternativhypotesen att andelen är mindre än %s."
 
 msgid "For all tests, the alternative hypothesis specifies that the proportion is greater than %s."
-msgstr ""
-"För samtliga test anger alternativhypotesen att andelen är större än %s."
+msgstr "För alla test anger alternativhypotesen att andelen är större än %s."
 
 msgid "Proportions tested against value: %s."
-msgstr "Andelarna testas mot värdet %s."
+msgstr "Andelar som testas mot värdet: %s."
 
 msgid "Descriptives Plots"
 msgstr "Diagram för beskrivande statistik"
@@ -135,7 +133,7 @@ msgstr ""
 "%3$s)."
 
 msgid "Inferential Plots"
-msgstr "Diagram för statistisk inferens"
+msgstr "Inferensdiagram"
 
 msgid "Population proportion"
 msgstr "Populationsandel"
@@ -330,7 +328,7 @@ msgid "Bayesian Contingency Tables Tests"
 msgstr "Bayesianska test för kontingenstabeller"
 
 msgid "%.0f%% Credible Interval"
-msgstr "%.0f %% trovärdighetsintervall"
+msgstr "%.0f%% trovärdighetsintervall"
 
 msgid "Log Odds Ratio Plots"
 msgstr "Diagram över logaritmerad oddskvot"
@@ -388,7 +386,7 @@ msgid "Cramer's V for this model not yet implemented"
 msgstr "Cramérs V är ännu inte implementerat för denna modell"
 
 msgid "Posterior"
-msgstr "Posterior"
+msgstr "Posteriorfördelning"
 
 msgid "The `Success` must have two levels if the `Sample Size` is not specified."
 msgstr ""
@@ -532,7 +530,7 @@ msgid "%s%% Confidence Interval"
 msgstr "%s %% konfidensintervall"
 
 msgid "Descriptives Plot"
-msgstr "Diagram med beskrivande statistik"
+msgstr "Deskriptivt diagram"
 
 msgid "Bayesian Multinomial Test"
 msgstr "Bayesianskt multinomialtest"
